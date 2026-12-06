@@ -8,6 +8,7 @@
 - `last-mile-robot/`：《请不要攻击送餐机器人》
 - `robot-dream-ban/`：《机器人禁止做梦》
 - `hunt-yesterday-self/`：《猎杀昨日的我》
+- `wanxiang-store/`：《万象便利店》（一集 10 分钟、一个朝代，非 60 秒四段格式）
 
 ## 新增 story
 

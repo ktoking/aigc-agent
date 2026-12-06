@@ -1,0 +1,612 @@
+:root {
+  font:
+    14px "PingFang SC",
+    "Hiragino Sans GB",
+    system-ui,
+    sans-serif;
+  color: #34443b;
+  background: #eceee4;
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+button:focus-visible {
+  outline: 3px solid #bb832d;
+  outline-offset: 3px;
+}
+#farm {
+  height: 100svh;
+  width: 100%;
+  min-height: 300px;
+  overflow: hidden;
+  position: relative;
+  background: radial-gradient(
+    ellipse at 38% 35%,
+    #f6f3de 0%,
+    #edeee0 44%,
+    #dbe2d9 100%
+  );
+}
+#view,
+#view canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: none;
+}
+header {
+  position: absolute;
+  inset: 28px 36px auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.identity,
+.topActions {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+.brandIcon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 54px;
+  background: #44583e;
+  color: #f7edc7;
+  border-radius: 17px 17px 19px 19px;
+  box-shadow:
+    inset 0 0 0 1px #ffffff30,
+    0 3px 8px #364b3612;
+}
+.brandIcon svg {
+  width: 29px;
+  height: 29px;
+  stroke-width: 1.45;
+}
+h1 {
+  font:
+    600 29px/1.16 "Songti SC",
+    "STSong",
+    serif;
+  letter-spacing: 0.13em;
+  margin: 0;
+}
+.identity small {
+  display: block;
+  color: #697767;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  margin-top: 4px;
+}
+.topActions {
+  pointer-events: auto;
+  gap: 8px;
+}
+.topActions button,
+.inventory {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 1px solid #53684a28;
+  background: #fbfcf3b8;
+  border-radius: 22px;
+  height: 39px;
+  padding: 0 11px;
+  backdrop-filter: blur(12px);
+}
+.topActions button:hover,
+.tool:hover {
+  background: #fffef4;
+}
+.topActions svg,
+.inventory svg,
+.weather svg,
+.gesture svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.65;
+}
+#auto {
+  padding: 0 14px;
+  font-size: 13px;
+}
+#auto b {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #a6ada0;
+}
+#auto[aria-pressed="true"] {
+  background: #3d593e;
+  color: #fff;
+}
+#auto[aria-pressed="true"] b {
+  background: #cbdfa0;
+}
+.weather {
+  position: absolute;
+  top: 102px;
+  left: 37px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #616b58;
+  font-size: 12px;
+}
+.weather svg:first-child {
+  color: #a67e38;
+}
+.weather em {
+  margin: 0 4px;
+  width: 1px;
+  height: 11px;
+  background: #b7bfae;
+}
+.dock {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  pointer-events: none;
+}
+#tools {
+  pointer-events: auto;
+  display: flex;
+  gap: 4px;
+  padding: 6px;
+  background: rgba(249, 250, 239, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid #fff9;
+  border-radius: 22px;
+  box-shadow:
+    0 8px 28px #35413120,
+    0 1px 4px #3541311a;
+}
+.tool {
+  display: flex;
+  min-width: 65px;
+  height: 59px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 12px;
+  font-weight: 550;
+  letter-spacing: 0.06em;
+  background: transparent;
+  border: 0;
+  border-radius: 16px;
+}
+.tool svg {
+  height: 21px;
+  width: 21px;
+  stroke-width: 1.6;
+}
+.tool[aria-pressed="true"] {
+  background: #455c42;
+  color: #fcf9eb;
+  box-shadow: inset 0 1px 1px #ffffff30;
+}
+.tool:nth-child(4) {
+  margin-left: 8px;
+  position: relative;
+}
+.tool:nth-child(4):before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  height: 24px;
+  width: 1px;
+  background: #85977e46;
+}
+#status,
+#tip {
+  font-size: 12px;
+  letter-spacing: 0.035em;
+  border: 1px solid #f9fff084;
+  background: #f8faeee0;
+  border-radius: 15px;
+  padding: 6px 13px;
+  color: #44533b;
+  box-shadow: 0 2px 8px #30422b0f;
+  max-width: min(90vw, 470px);
+  text-align: center;
+}
+#status {
+  min-height: 29px;
+  width: max-content;
+}
+.inventory,
+.gesture {
+  position: absolute;
+  bottom: 37px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #66725f;
+  font-size: 12px;
+}
+.inventory {
+  left: 36px;
+  height: 34px;
+  padding: 0 12px;
+}
+.inventory strong {
+  color: #34452f;
+  font: 600 14px system-ui;
+}
+.gesture {
+  right: 36px;
+}
+.gesture span {
+  color: #8e9987;
+}
+#tip {
+  position: absolute;
+  pointer-events: none;
+  transform: translate(-50%, -100%);
+  white-space: nowrap;
+}
+#guidePanel {
+  position: absolute;
+  right: 36px;
+  top: 86px;
+  width: min(300px, 88vw);
+  background: #f9faedfa;
+  border: 1px solid #a4b19870;
+  box-shadow: 0 15px 40px #2e42282b;
+  padding: 23px;
+  border-radius: 18px;
+  z-index: 2;
+}
+#guidePanel h2 {
+  font:
+    600 22px "Songti SC",
+    serif;
+  margin: 0;
+}
+#guidePanel p,
+#guidePanel dd,
+#guidePanel footer {
+  color: #64705e;
+  line-height: 1.65;
+  font-size: 13px;
+}
+#guidePanel dt {
+  font-weight: 600;
+  margin-top: 13px;
+}
+#guidePanel dd {
+  margin: 3px 0;
+}
+#guidePanel footer {
+  border-top: 1px solid #c8d0bd;
+  padding-top: 11px;
+  font-size: 11px;
+}
+.close {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  background: transparent;
+  border: 0;
+  font-size: 22px;
+}
+#loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: #eaecdf;
+  font:
+    20px "Songti SC",
+    serif;
+  z-index: 5;
+}
+#loading[hidden],
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 700px) {
+  header {
+    inset: 16px 16px auto;
+  }
+  .brandIcon {
+    width: 38px;
+    height: 42px;
+    border-radius: 13px;
+  }
+  .identity {
+    gap: 8px;
+  }
+  h1 {
+    font-size: 22px;
+  }
+  .identity small {
+    font-size: 9px;
+  }
+  .weather {
+    left: 17px;
+    top: 75px;
+  }
+  .topActions {
+    gap: 4px;
+  }
+  .topActions button {
+    height: 34px;
+    padding: 0 8px;
+  }
+  #auto {
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .dock {
+    bottom: max(17px, env(safe-area-inset-bottom));
+  }
+  .tool {
+    min-width: 53px;
+    height: 53px;
+  }
+  .gesture {
+    display: none;
+  }
+  .inventory {
+    left: auto;
+    right: 18px;
+    top: 67px;
+    height: 27px;
+    padding: 0 9px;
+  }
+  .inventory svg {
+    width: 14px;
+  }
+  #guidePanel {
+    right: 16px;
+    top: 61px;
+  }
+}
+@media (max-height: 520px) {
+  header {
+    top: 10px;
+  }
+  .weather {
+    display: none;
+  }
+  .dock {
+    bottom: 8px;
+    gap: 3px;
+  }
+  .tool {
+    height: 42px;
+    flex-direction: row;
+    min-width: 62px;
+  }
+  .inventory,
+  .gesture {
+    bottom: 16px;
+  }
+}
+#letter {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #556348;
+  font-size: 12px;
+  background: transparent;
+  border: 0;
+  padding: 3px 0;
+}
+#letter.ready:after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 99px;
+  background: #bd8443;
+  position: absolute;
+  right: -7px;
+  top: 1px;
+}
+#dayPanel {
+  position: absolute;
+  left: 36px;
+  top: 140px;
+  width: min(308px, 91vw);
+  padding: 21px 23px 17px;
+  background: #fcf9ecf7;
+  border: 1px solid #b8bba0;
+  border-radius: 15px;
+  box-shadow: 0 12px 38px #33472b20;
+  backdrop-filter: blur(12px);
+  z-index: 3;
+  color: #46543e;
+}
+#dayPanel h2 {
+  font:
+    600 23px "Songti SC",
+    "STSong",
+    serif;
+  margin: 5px 0 12px;
+}
+.paperDate {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #78816b;
+}
+#letterNote {
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0 0 10px;
+}
+#orderGoods {
+  list-style: none;
+  border-block: 1px solid #b6b79b70;
+  padding: 8px 0;
+  margin: 0;
+}
+#orderGoods li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 3px 0;
+}
+#orderGoods strong {
+  font-size: 12px;
+  font-weight: 500;
+  color: #927b5f;
+}
+#orderGoods .enough strong {
+  color: #49653e;
+}
+.reward {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  margin: 12px 0;
+  color: #667454;
+}
+.reward svg {
+  width: 15px;
+  height: 15px;
+}
+#shipOrder,
+#nextDay {
+  display: block;
+  width: 100%;
+  padding: 9px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+#shipOrder {
+  background: #485e41;
+  color: #fffdf0;
+  border: 0;
+}
+#shipOrder:disabled {
+  background: #e2e2d3;
+  color: #7c806e;
+  cursor: default;
+}
+#nextDay {
+  margin-top: 5px;
+  background: transparent;
+  color: #5f6a54;
+  border: 0;
+}
+#seedChoice {
+  pointer-events: auto;
+  display: flex;
+  border: 1px solid #bbc5b1;
+  gap: 3px;
+  border-radius: 18px;
+  padding: 3px;
+  background: #fafaf0ef;
+}
+#seedChoice button {
+  background: transparent;
+  border: 0;
+  padding: 4px 12px;
+  border-radius: 14px;
+  color: #54614c;
+  font-size: 12px;
+}
+#seedChoice button[aria-pressed="true"] {
+  background: #e0e8d5;
+}
+#seedChoice button:disabled {
+  opacity: 0.5;
+}
+.inventory em {
+  width: 1px;
+  height: 12px;
+  background: #bcc5b3;
+  margin: 0 2px;
+}
+#guidePanel,
+#dayPanel {
+  max-height: calc(100svh - 160px);
+  overflow: auto;
+}
+#morning {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: #fff2cb;
+  opacity: 0;
+  z-index: 4;
+}
+#morning.sunrise {
+  animation: sunrise 1.3s ease-out;
+}
+@keyframes sunrise {
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@media (max-width: 700px) {
+  #dayPanel {
+    top: 104px;
+    left: 16px;
+  }
+  .tool {
+    min-width: clamp(42px, 13.1vw, 53px);
+  }
+  .inventory {
+    gap: 5px;
+  }
+  .inventory span {
+    display: none;
+  }
+  #tools {
+    gap: 2px;
+  }
+}
+@media (max-height: 520px) {
+  .weather {
+    display: flex;
+    left: 17px;
+    top: 65px;
+  }
+  .weather > i,
+  .weather > span,
+  .weather > em {
+    display: none;
+  }
+  #dayPanel {
+    left: 15px;
+    top: 93px;
+    max-height: calc(100svh - 104px);
+  }
+  #guidePanel {
+    max-height: calc(100svh - 85px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #morning.sunrise {
+    animation: none;
+  }
+}

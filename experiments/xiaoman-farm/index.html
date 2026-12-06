@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#eff0e6" />
+    <link rel="icon" href="data:," />
+    <title>小满田园 · 我的农场</title>
+  </head>
+  <body>
+    <main id="farm">
+      <div id="view" aria-label="可旋转的三维农场"></div>
+      <header>
+        <div class="identity">
+          <span class="brandIcon"><i data-lucide="wheat"></i></span>
+          <div>
+            <h1>小满田园</h1>
+            <small id="dayLabel">春日 · 第 1 天</small>
+          </div>
+        </div>
+        <div class="topActions">
+          <button id="guide" aria-label="打开玩法指南" title="玩法指南">
+            <i data-lucide="book-open"></i></button
+          ><button id="home" aria-label="恢复初始视角" title="恢复初始视角">
+            <i data-lucide="scan"></i></button
+          ><button id="auto" aria-pressed="false">
+            <i data-lucide="sprout"></i><span>自动照料</span><b></b>
+          </button>
+        </div>
+      </header>
+      <aside class="weather">
+        <i data-lucide="sun"></i><span>晴</span><em></em
+        ><i data-lucide="wind"></i><span>微风</span><em></em>
+        <button id="letter" aria-expanded="false" aria-controls="dayPanel">
+          <i data-lucide="mail"></i>今日委托
+        </button>
+      </aside>
+      <div id="tip" hidden></div>
+      <aside id="dayPanel" aria-label="今日委托与休息" hidden>
+        <div class="paperDate" id="dayHeading"></div>
+        <h2 id="letterSender"></h2>
+        <button id="dayClose" class="close" aria-label="收起委托">×</button>
+        <p id="letterNote"></p>
+        <ul id="orderGoods"></ul>
+        <div class="reward">
+          <i data-lucide="sprout"></i>回礼 · 樱桃萝卜种子 2 包
+        </div>
+        <button id="shipOrder" class="primary"></button
+        ><button id="nextDay"></button>
+      </aside>
+      <aside id="guidePanel" hidden>
+        <h2>农场手记</h2>
+        <button class="close" aria-label="关闭手记">×</button>
+        <p>选好工具，轻点农场就能开始。</p>
+        <dl>
+          <dt>播种、浇水、收割</dt>
+          <dd>在空地播种，浇水后菜叶会慢慢舒展。等菜心长满，再收进菜篮。</dd>
+          <dt>喂羊、赶羊</dt>
+          <dd>
+            点羊喂草料。选赶羊后点牧场集合，也可以沿草坡拖动，引羊边走边吃。
+          </dd>
+          <dt>钓鱼、交货、过夜</dt>
+          <dd>
+            选钓鱼后点水面抛竿，浮漂沉下时再点池塘收竿。点击屋旁交货箱或「今日委托」查看来信，交货可得新种子。点小屋可以选择休息到次日。
+          </dd>
+          <dt>自动照料</dt>
+          <dd>开启后，小助手会按田地和羊群的状态轮流照看。</dd>
+        </dl>
+        <footer>拖动旋转 · 滚轮或双指缩放 · 数字键 1–6 切换工具</footer>
+      </aside>
+      <section class="dock">
+        <div id="status" role="status" aria-live="polite">
+          选择一块空地，种下第一株菜
+        </div>
+        <div id="seedChoice" aria-label="选择种子" hidden>
+          <button id="basicSeed" aria-pressed="true">青菜</button
+          ><button id="radishSeed" aria-pressed="false">樱桃萝卜</button>
+        </div>
+        <nav id="tools" aria-label="农场工具"></nav>
+      </section>
+      <div class="inventory">
+        <i data-lucide="shopping-basket"></i><span>菜篮</span
+        ><strong id="count">0</strong><em></em><i data-lucide="fish"></i
+        ><span>鱼篓</span><strong id="fishCount">0</strong>
+      </div>
+      <div class="gesture">
+        <i data-lucide="rotate-3d"></i>拖动旋转<span>·</span>滚轮缩放
+      </div>
+      <div id="morning" aria-hidden="true"></div>
+      <div id="loading">正在走进田园…</div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
