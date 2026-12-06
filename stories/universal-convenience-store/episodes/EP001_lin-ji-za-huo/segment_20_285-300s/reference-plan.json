@@ -1,0 +1,165 @@
+{
+  "segment": "C01S020",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 0.73,
+      "image_path": "frames/c01s028-last-frame.png",
+      "prompt": "frames/source-notes/c01s028-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "32b0c0a1f9e6890872be80d5e741234509f5e26a56412872d72107e1a586f2d3",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S028",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_28_405-420s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 50mm knee-height medium toward lower aisle. Hero object a normal contemporary white toothpaste tube with matte mint-colored stripe and cap, lying horizontally by itself in the near corner of a lower metal shelf. Upper neighboring shelves carry replenished unopened snacks and one slender light-green clear floral-water bottle. Lin in dark teal only if softened at far end, peering toward it hands empty. No labels readable.",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-63fad81c-d631-4206-b4db-c6310e46e830.png"
+        }
+      },
+      "previous_segment": "C01S017",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_17_240-255s/frames/c01s028-last-frame.png",
+      "action": "近处薄荷牙膏原位。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 0.91,
+      "image_path": "frames/c01s029-first-frame.png",
+      "prompt": "frames/source-notes/c01s029-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "25eb461b3108a5f84060f86fe4ea30a28bbf0484887f294954e3f2ff5a92ab47",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S029",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_29_420-435s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 3 is the exact mint toothpaste and lower shelf already stocked. Recompose with Lin physically at least two meters away from that shelf, standing and turning toward the door.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. Wide low angle from near corner of shelf after automatic restock. Foreground far right: one solitary white mint-striped toothpaste tube, green cap, untouched repose on lower gray shelf. Middle distance: Lin Mo is standing upright two meters away, completely empty hands hanging low, his shoulders beginning to turn toward the wooden entrance from a momentary look at the shelf. No boxes on the floor, no carton, no handling or human restock, no kneeling; he stands meters apart from the toothpaste. Matte bright LED reflected on polished floor, cool cabinet on left, no current visitor, no one at door yet.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_28_405-420s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-d0f1923f-28dd-4f66-99ee-3153097c615f.png"
+        }
+      },
+      "previous_segment": "C01S017",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_17_240-255s/frames/c01s029-first-frame.png",
+      "action": "近处薄荷牙膏原位。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 7.4,
+      "image_path": "frames/c01s029-mid-frame.png",
+      "prompt": "frames/source-notes/c01s029-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "8c02087c079b607f19c8f2051489375334aaf6cdc48252bde9e0b813bf99f043",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S029",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_29_420-435s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. 50mm medium at the modern store's wooden threshold, front three-quarter camera from checkout. The incoming reference Zhang Smith is a muscular forty-year-old Ming blacksmith with broad square jaw, rough brown wrap pushed down off ONE shoulder, charcoal apron, charcoal headwrap and a single low work hammer attached at waist. One arm pushes aside the soft tan cotton door curtain, a few tiny iron specks on the upper back in sunlight. Only Zhang visible in center, no women or patrons. The steel counter and checkout at left mark the fully modern interior; warm Ming daylight through only this doorway.",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/mid-frame.png"
+          ],
+          "source_filename": "exec-20a7565a-5a43-4a37-b17b-dc133934afc2.png"
+        }
+      },
+      "previous_segment": "C01S017",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_17_240-255s/frames/c01s029-mid-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「门帘抬起露半边肩和少量铁屑」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且这一拍只读身体位移和目标的距离变化…",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 11.07,
+      "image_path": "frames/c01s029-last-frame.png",
+      "prompt": "frames/source-notes/c01s029-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "0a6ddd2b75e4826babe67e36604934f3698a5c8396050a89c4c88abc3f0e8ea9",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S029",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_29_420-435s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 75mm waist detail seen from just inside the door. Zhang Smith has crossed into the shop. Focus on a single ordinary worn carpenter-like iron short-head forging hammer with plain wooden handle hanging low in a dark belt loop. Only one arm and clothing cuts enter: rust-brown rough wrap and soot gray apron; no drawn tools or weapons in his hand. Old timber jamb soft in backdrop, cool LED highlights on hammer. His bare shoulder may be just out of frame.",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-32c935f4-320c-4f3d-a494-f0baafb4f2e7.png"
+        }
+      },
+      "previous_segment": "C01S018",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_18_255-270s/frames/c01s029-last-frame.png",
+      "action": "下走到腰悬铁锤的重量。",
+      "order": 4,
+      "input_order": 4
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 11.25,
+      "image_path": "frames/c01s030-first-frame.png",
+      "prompt": "frames/source-notes/c01s030-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "8c4a9ec262bb03a6f3c52fb88f766d549a13571d06f63916a55370569d6c69ea",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S030",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_30_435-450s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 2 is the exact worn work hammer and its ordinary belt loop. Change location and angle to the next step inside.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. Extreme single-detail INSERT at waist level, 75mm. Exact camera crop from just his lower waist down to just below his upper thigh. The single short-handled work hammer at Zhang's belt has just swung back during his next step. Emphasize the small worn iron head and plain wooden handle, dangling from its dark leather keeper, same charcoal apron and rust-brown fabric. A clean empty well-defined strip of gray aisle on left, one side of softly blurred modern shelf with LED sheen in far space. His midriff, face, shoulders and head stay completely out of shot. One low empty arm edge at most, no hand on hammer, no other people. Standalone detail, different framing from any reference.",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_29_420-435s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-36b22b5c-b8c2-429f-b136-f9b297631955.png"
+        }
+      },
+      "previous_segment": "C01S018",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_18_255-270s/frames/c01s030-first-frame.png",
+      "action": "下走到腰悬铁锤的重量。",
+      "order": 5,
+      "input_order": 5
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s028-last-frame.png",
+    "frames/c01s029-first-frame.png",
+    "frames/c01s029-mid-frame.png",
+    "frames/c01s029-last-frame.png",
+    "frames/c01s030-first-frame.png"
+  ]
+}

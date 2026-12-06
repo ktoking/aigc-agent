@@ -1,0 +1,137 @@
+{
+  "segment": "C01S011",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 0.78,
+      "image_path": "frames/c01s016-mid-frame.png",
+      "prompt": "frames/source-notes/c01s016-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "c44f2b023fddd555ec821a5060935a09c684078028839193773b365e2f48427e",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S016",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_16_225-240s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. Reverse medium over pink lady's near shoulder towards Lin Mo and the cool gray steel shelf. She has turned her shoulders fully towards Lin after asking about the shelf, and both empty hands are down by her own side. Lin looks down for half a beat at the common gray stamped steel rail, holding back a small private smile, hands still off all products. Top frame contains real flat rectangular white ceiling LEDs. Two adult female attendants only, one olive gray and the other slate blue, small and soft in far depth by the jamb if visible. No one carrying or touching any merchandise. Modern interior dominates, Ming outdoors only in a distant fragment through door.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/mid-frame.png"
+          ],
+          "source_filename": "exec-8cfcf214-05ed-4664-b005-c3ad23153496.png"
+        }
+      },
+      "previous_segment": "C01S010",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_10_135-150s/frames/c01s016-mid-frame.png",
+      "action": "同一冷轧钢架侧边。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 4.62,
+      "image_path": "frames/c01s016-last-frame.png",
+      "prompt": "frames/source-notes/c01s016-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "4f5eee5a65223cfa1fb893341260be70730e71734b9ee82c57c6010a9e44c69a",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S016",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_16_225-240s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 50mm medium portrait from the end of the modern retail aisle, Lin Mo is chest-up next to the checkout opening. He straightens off the steel rack, raising eyes back toward the customer and letting the amused mouth settle. Small pink silk edge on right foreground belongs to the customer now facing him, no other person needed in this close composition. The metal post has standard punched slots and small bolts, clearly ordinary manufactured store shelving. Both empty hands are relaxed near his sides or below crop. Keep snack products untouched on their shelf and upper frame cool with clean white LED.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-6d3231ef-756b-47ca-ad48-928fdd5e21c2.png"
+        }
+      },
+      "previous_segment": "C01S010",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_10_135-150s/frames/c01s016-last-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「同一冷轧钢架侧边」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且这一拍只读身体位移和目标的距离变化，结果留给…",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 4.81,
+      "image_path": "frames/c01s017-first-frame.png",
+      "prompt": "frames/source-notes/c01s017-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "4f990c7b2a37ad8c0ad64b4cc4f583a335c4510d56b1fb67f77e558895ca4773",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S017",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_17_240-255s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. Restrained continuation, 55mm slightly below eye level from pink lady's viewpoint across one corner of the shelf. Lin looks back at her and puts on a practiced, courteous almost-smile, chin level. Pink shoulder out of focus at right; cool modern convenience store shelves and one LED panel behind him. Only one man in focus, no products in the hands, no sale, do not see the outdoor canal through the solid shop wall.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-be3c6ae7-5b0e-47b8-a29e-554ff831cd7d.png"
+        }
+      },
+      "previous_segment": "C01S010",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_10_135-150s/frames/c01s017-first-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「同一冷轧钢架侧边」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且这一拍只读身体位移和目标的距离变化，结果留给…",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 11.38,
+      "image_path": "frames/c01s017-mid-frame.png",
+      "prompt": "frames/source-notes/c01s017-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "0002ce1c843bcc863f460547c71acae976153ad15e90230a253f0a55dd76c4ad",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S017",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_17_240-255s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. 50mm mid two-shot, side view across a corner of the existing checkout. Lin has taken a step to the open side of his checkout and speaks politely to the pink lady, using an empty relaxed open palm toward the aisle. She faces him to listen, forearms low, no merchandise. Only two attendants trail her, one plain olive gray and one slate blue, to opposite sides of the door jamb in far background. Lin, pink customer, and exactly two maids comprise the visitors and clerk, no other faces or copies. Three visible depth planes in a completely modern store, historic daylight only at far doorway.",
+          "references": [
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/mid-frame.png"
+          ],
+          "source_filename": "exec-cdba8061-814b-4462-a78a-b2fe2527d59a.png"
+        }
+      },
+      "previous_segment": "C01S010",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_10_135-150s/frames/c01s017-mid-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「起身站到柜台侧对答」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且这一拍只读身体位移和目标的距离变化，结果留…",
+      "order": 4,
+      "input_order": 4
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s016-mid-frame.png",
+    "frames/c01s016-last-frame.png",
+    "frames/c01s017-first-frame.png",
+    "frames/c01s017-mid-frame.png"
+  ]
+}

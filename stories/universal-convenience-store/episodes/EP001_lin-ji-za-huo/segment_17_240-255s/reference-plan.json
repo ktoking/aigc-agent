@@ -1,0 +1,174 @@
+{
+  "segment": "C01S017",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 1.69,
+      "image_path": "frames/c01s024-last-frame.png",
+      "prompt": "frames/source-notes/c01s024-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "12a2d28e5dd0e36854c0daac2c4690ccfac783c1e4bd3fd92c022d072795122e",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S024",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_24_345-360s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 4 is continuity for the thin floral-water glass bottle if it is visible there. Do not copy its framing or background figures.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 38mm diagonal inside store. Pink customer on one side of the dry reflective steel counter, one familiar tall clear floral bottle held near chest. Lin on his side glances down and starts to retrieve a single fingernail-sized square deep jade-green oil vial with simple dark cap, emerging low by his fingers from under the counter, not yet up for display. No money yet.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_24_345-360s/frames/mid-frame.png"
+          ],
+          "source_filename": "exec-f487124b-0646-48e3-9aea-270dc05605e1.png"
+        }
+      },
+      "previous_segment": "C01S015",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/c01s024-last-frame.png",
+      "action": "从清露上的握力推到林默取出小瓶。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 1.88,
+      "image_path": "frames/c01s025-first-frame.png",
+      "prompt": "frames/source-notes/c01s025-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "b3a4f09c282ef48bdf2b60eb0b892a4774b2610a005f46c2b839b78d0a67374c",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S025",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_25_360-375s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 4 is continuity for the thin floral-water glass bottle if it is visible there. Do not copy its framing or background figures.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. 35mm medium scene shallow angle from aisle into counter. Exact pink costume wearer cradles her familiar tall and slender faceted pale green clear glass floral-water bottle with off-white cap. Lin's wrist comes into frame below her bottle level; he retrieves one much smaller deep-green square glass oil vial with dark cap for his own demonstration. Both remain in the current owner's hands, no sale or extra bottles in foreground.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_24_345-360s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-2e5af581-175b-4551-a10d-06610308e2d7.png"
+        }
+      },
+      "previous_segment": "C01S015",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/c01s025-first-frame.png",
+      "action": "从清露上的握力推到林默取出小瓶。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 8.64,
+      "image_path": "frames/c01s025-mid-frame.png",
+      "prompt": "frames/source-notes/c01s025-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "5c675d69e8b307ff56e161ce4ade01a2c06ec3b1430bfe256b5563a147bf3c60",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S025",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_25_360-375s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 4 is continuity for the thin floral-water glass bottle if it is visible there. Do not copy its framing or background figures.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. 75mm insert from the side of Lin's hand. A single much smaller dark jade square glass wind-oil vial with a simple dark cap held delicately by two fingers near top, his dark teal sleeve in frame. Natural index and thumb spacing, not wearing rings. In left background lightly defocused visible the tall floral-water bottle still in girl's pink-cuffed hand. Both bottles properly proportioned and do not touch.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_25_360-375s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-62c7321a-f839-4be2-8982-f9c29844d4fc.png"
+        }
+      },
+      "previous_segment": "C01S015",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/c01s025-mid-frame.png",
+      "action": "接「他用两个手指捏瓶盖上方」已经发生后的状态。表演延伸到眼线去向、握紧或释放、脚位稳定与道具归属，保留当前机位的继续动作。在同一个动作末端改看对象的状态或当事人反应，最终保持身体朝向与物件…",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 12.04,
+      "image_path": "frames/c01s025-last-frame.png",
+      "prompt": "frames/source-notes/c01s025-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "0fa2165e604563d927c995187ddf0f29035b4e528f55e213c13ce153a3dd1731",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S025",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_25_360-375s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 3 is continuity for the thin floral-water glass bottle if it is visible there. Do not copy its framing or background figures.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 50mm medium relationship from the same side of the counter. Lin extends his left forearm slightly holding his little deep-green square vial below eye height; she has the tall pale-green clear glass bottle upright lower. Lin uses his free empty hand near his own temple to indicate use, doing no application. Calm restrained expressions, no money, no touching others, modern checkout with black screen and cool ceiling.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_25_360-375s/frames/mid-frame.png"
+          ],
+          "source_filename": "exec-90e73470-df7d-471e-b82a-e6628dd9a38d.png"
+        }
+      },
+      "previous_segment": "C01S015",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/c01s025-last-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「与清露在画面并排但不换手」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且这一拍只读身体位移和目标的距离变化…",
+      "order": 4,
+      "input_order": 4
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 12.4,
+      "image_path": "frames/c01s026-first-frame.png",
+      "prompt": "frames/source-notes/c01s026-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "35bd904eec08477a0a0ab69e47b64beaa3aed692c5de79cd5508ddae514bc0c4",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S026",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_26_375-390s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 4 is continuity for the thin floral-water glass bottle if it is visible there. Do not copy its framing or background figures.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. 55mm side mid two-shot across checkout. Lin and the noblewoman show the two bottles side by side, none touching: Lin owns the small dark-green square capped vial at left, customer at right holds the taller clear faceted pale green glass floral-water bottle. The two attendants behind her are one plain olive gray maid and one slate blue maid. No money on counter in this opening.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/mid-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_25_360-375s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-c23a76dd-910e-4cd4-9344-e1858190abef.png"
+        }
+      },
+      "previous_segment": "C01S015",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/c01s026-first-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「与清露在画面并排但不换手」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且这一拍只读身体位移和目标的距离变化…",
+      "order": 5,
+      "input_order": 5
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s024-last-frame.png",
+    "frames/c01s025-first-frame.png",
+    "frames/c01s025-mid-frame.png",
+    "frames/c01s025-last-frame.png",
+    "frames/c01s026-first-frame.png"
+  ]
+}

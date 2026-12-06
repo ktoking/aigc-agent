@@ -1,0 +1,94 @@
+{
+  "segment": "C01S004",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 4.52,
+      "image_path": "frames/c01s006-last-frame.png",
+      "prompt": "frames/source-notes/c01s006-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "c88c570eb4c57b6ab34b50821119a75c845db95bba4efbd58957f4ae217c090a",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S006",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_06_75-90s/frames/last-frame.png"
+      },
+      "action": "林默扶柜台向日光里的阊门街巷看，门线上仍有现代灯光。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 4.7,
+      "image_path": "frames/c01s007-first-frame.png",
+      "prompt": "frames/source-notes/c01s007-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "cb91737f6149e689798fdfeb6f3a40730ef68e352f6546652c73aad4798e9615",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S007",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_07_90-105s/frames/first-frame.png"
+      },
+      "action": "过肩给小幅回想，谯郡荒草、洛阳棚檐、汴梁州桥三块外景按已叙往昔快速切一次，柜台轮廓依次对准同一条边。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 10.92,
+      "image_path": "frames/c01s007-mid-frame.png",
+      "prompt": "frames/source-notes/c01s007-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "78d24b642f8ed307d98b0a367582bc1eb8350663fccb3d694e7bd0871d6b8219",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S007",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_07_90-105s/frames/mid-frame.png"
+      },
+      "action": "极短主观回忆，匿名成年手的投影逼近旧门线，到界处停住，人体和受力点在两侧有界，无可识别对手。",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 14.8,
+      "image_path": "frames/c01s007-last-frame.png",
+      "prompt": "frames/source-notes/c01s007-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "0d7878eee92fe423be6734127b39ac23f6da5d4ff7345ba7fe986c08fcde658d",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S007",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_07_90-105s/frames/last-frame.png"
+      },
+      "action": "侧向回柜台，门槛退成后景，靠近一排留有空位的货架。",
+      "order": 4,
+      "input_order": 4
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s006-last-frame.png",
+    "frames/c01s007-first-frame.png",
+    "frames/c01s007-mid-frame.png",
+    "frames/c01s007-last-frame.png"
+  ]
+}

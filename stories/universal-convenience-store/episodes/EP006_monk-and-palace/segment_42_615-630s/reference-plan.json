@@ -1,0 +1,33 @@
+{
+  "segment": "C06S042",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "首帧",
+      "time_seconds": 0.0,
+      "image_path": "frames/first-frame.png",
+      "prompt": "first-frame.md",
+      "status": "PENDING_IMAGE",
+      "order": 1
+    },
+    {
+      "role": "动作转折帧",
+      "time_seconds": 8.5,
+      "image_path": "frames/mid-frame.png",
+      "prompt": "mid-frame.md",
+      "status": "PENDING_IMAGE",
+      "order": 2
+    },
+    {
+      "role": "尾帧",
+      "time_seconds": 14.8,
+      "image_path": "frames/last-frame.png",
+      "prompt": "last-frame.md",
+      "status": "PENDING_IMAGE",
+      "order": 3
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": []
+}

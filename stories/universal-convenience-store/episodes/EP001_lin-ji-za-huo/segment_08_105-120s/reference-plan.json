@@ -1,0 +1,125 @@
+{
+  "segment": "C01S008",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 0.0,
+      "image_path": "frames/c01s012-first-frame.png",
+      "prompt": "frames/source-notes/c01s012-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "c070fb8639f3f9ce1bbdf4dd39a4e924319d950d4958dd3ca2f3a768b283025a",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S012",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_12_165-180s/frames/first-frame.png"
+      },
+      "previous_segment": "C01S007",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_07_90-105s/frames/c01s012-first-frame.png",
+      "action": "横移到半箱盐汽水、已经售掉一部分的红烧牛肉面排场；不在架上虚构二十包都是存货。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 6.56,
+      "image_path": "frames/c01s012-mid-frame.png",
+      "prompt": "frames/source-notes/c01s012-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "f11a5e839fa6e6198983e815a9f12653eacd9856e7e18be632ef24112e13948e",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S012",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_12_165-180s/frames/mid-frame.png"
+      },
+      "previous_segment": "C01S007",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_07_90-105s/frames/c01s012-mid-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「用两个读得懂的商品空位过到货架新添两瓶花露水，深处冷架留空间」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且…",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 7.47,
+      "image_path": "frames/c01s012-last-frame.png",
+      "prompt": "frames/source-notes/c01s012-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "504e21cc7c544ab672f00e9789f7d1f8331135874cd6ecf00d05aef89e60a5ad",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S012",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_12_165-180s/frames/last-frame.png"
+      },
+      "previous_segment": "C01S007",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_07_90-105s/frames/c01s012-last-frame.png",
+      "action": "续住「用两个读得懂的商品空位过到货架新添两瓶花露水，深处冷架留空间」的空间位置。接完成后的重心，手或视线继续落定。留出下一段进画方向和商品所在位置。",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 7.65,
+      "image_path": "frames/c01s013-first-frame.png",
+      "prompt": "frames/source-notes/c01s013-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "6ac7232201711199d844299a52c490ff9a7045c23d7ecfc26bf2d7b2861ca053",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S013",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_13_180-195s/frames/first-frame.png"
+      },
+      "previous_segment": "C01S008",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/c01s013-first-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「用两个读得懂的商品空位过到货架新添两瓶花露水，深处冷架留空间」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且…",
+      "order": 4,
+      "input_order": 4
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 14.37,
+      "image_path": "frames/c01s013-mid-frame.png",
+      "prompt": "frames/source-notes/c01s013-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "f78412603602225a4893882fca11f5d3aa32e28a4b860101a05a126707d92f24",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S013",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_13_180-195s/frames/mid-frame.png"
+      },
+      "previous_segment": "C01S008",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/c01s013-mid-frame.png",
+      "action": "手掌压布沿台走半道，门帘下沿先起，林默抬眼，镜头腰高从抹布移到门。",
+      "order": 5,
+      "input_order": 5
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s012-first-frame.png",
+    "frames/c01s012-mid-frame.png",
+    "frames/c01s012-last-frame.png",
+    "frames/c01s013-first-frame.png",
+    "frames/c01s013-mid-frame.png"
+  ]
+}

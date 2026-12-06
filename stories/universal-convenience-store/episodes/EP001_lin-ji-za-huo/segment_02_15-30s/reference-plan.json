@@ -1,0 +1,134 @@
+{
+  "segment": "C01S002",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 1.22,
+      "image_path": "frames/c01s002-last-frame.png",
+      "prompt": "frames/source-notes/c01s002-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "037046dae16b9ce04b57096133779a7b94dcc8da7d7589fcdc409e7d3c00eea9",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S002",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_02_15-30s/frames/last-frame.png"
+      },
+      "action": "低幅抬至木门上方横匾，再用脚步轻换重心落回林默侧脸，字样固定「林记杂货」。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "现代连锁便利店・深夜／首帧",
+      "time_seconds": 1.39,
+      "image_path": "frames/c01s003-first-frame.png",
+      "prompt": "frames/source-notes/c01s003-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "da5df2eb53c068291114a3fa745afe81292d82e5c5af821c17d2b63bec2bdca1",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S003",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_03_30-45s/frames/first-frame.png"
+      },
+      "action": "低角度穿过现代连锁店货架边缘，林默蹲在第二层以下，左前是地板上的临期零食，右后是上一段熟悉的柜台。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "现代连锁便利店・深夜／动作转折帧",
+      "time_seconds": 7.3,
+      "image_path": "frames/c01s003-mid-frame.png",
+      "prompt": "frames/source-notes/c01s003-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "8420e538459bec16098e878d8dc560021ae5e541476a62bacb52de0112033d22",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S003",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_03_30-45s/frames/mid-frame.png"
+      },
+      "action": "半身近景沿他的肩抬镜，他的手停在将要落下的位置，LED投出的直边逐渐被一瞬纯白洗掉，货架脚并不先移动。",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "三国谯郡・郊外荒地／首帧",
+      "time_seconds": 8.98,
+      "image_path": "frames/c01s004-first-frame.png",
+      "prompt": "frames/source-notes/c01s004-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "01e154a11753fb6ff2488f9986114bca52b83489efaf1e386023f11133dbfa24",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S004",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_04_45-60s/frames/first-frame.png"
+      },
+      "action": "白后原机位透一条边，林默以一手撑住柜面从腿脚发软的姿势站起，手背的反光和现代同一灯色。",
+      "order": 4,
+      "input_order": 4
+    },
+    {
+      "role": "三国谯郡・郊外荒地／动作转折帧",
+      "time_seconds": 13.88,
+      "image_path": "frames/c01s004-mid-frame.png",
+      "prompt": "frames/source-notes/c01s004-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "90f38c6b0f81091ea4d57fb31cb8e7255502968e2d0692af490670e050e70898",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S004",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_04_45-60s/frames/mid-frame.png"
+      },
+      "action": "林默从现代收银台望向门外的荒地，郊野首次进入完整画面。",
+      "order": 5,
+      "input_order": 5
+    }
+  ],
+  "alternate_references": [
+    {
+      "role": "现代连锁便利店・深夜／尾帧",
+      "time_seconds": 8.81,
+      "image_path": "frames/alternate/c01s003-last-frame.png",
+      "prompt": "frames/source-notes/c01s003-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "d8e9b333ab047d9faf0827b2e76c65f263e6d2c3162f9ee8376361f163a38223",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S003",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_03_30-45s/frames/last-frame.png"
+      },
+      "action": "眼前过曝迅速回落，镜头小幅偏斜跟眩晕，手仍停在那只商品边；切点前留下冷柜的一条直线。"
+    }
+  ],
+  "ready_image_paths": [
+    "frames/c01s002-last-frame.png",
+    "frames/c01s003-first-frame.png",
+    "frames/c01s003-mid-frame.png",
+    "frames/c01s004-first-frame.png",
+    "frames/c01s004-mid-frame.png"
+  ]
+}

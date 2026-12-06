@@ -1,0 +1,106 @@
+{
+  "segment": "C01S021",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 3.99,
+      "image_path": "frames/c01s030-mid-frame.png",
+      "prompt": "frames/source-notes/c01s030-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "492fc532dad61021ef98a5de216064032664827a8c87fb94a088dd5b6518ee46",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S030",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_30_435-450s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 3 is the established current props and lighting, especially the thermos if visible. Do not copy shot framing.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. 50mm front three-quarter medium at the modern counter toward Zhang Smith with exact brown shoulder-baring wrap, charcoal apron, charcoal cloth headwrap, mustache and square jaw. Zhang's hands hang low and he scans contemporary steel shelves and glass coolers with eyes, shoulders turning toward the left-side checkout. One brushed steel silver thermos bottle in soft foreground, standing unattached at counter edge. An ordinary straight cylinder 21cm x 6.5cm, removable same-diameter cup-shaped steel screw cap, no handle, no brand, a thin graphite collar directly beneath cap. Lin may be cropped off. Exactly one customer in scene.",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_30_435-450s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-450cf4ac-b1af-4ec2-9c36-a3df4b5a013b.png"
+        }
+      },
+      "previous_segment": "C01S018",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_18_255-270s/frames/c01s030-mid-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「拉焦至他扫货头部，眼钉在台角」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作，且这一拍只读身体位移和目标的距离变…",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 7.58,
+      "image_path": "frames/c01s030-last-frame.png",
+      "prompt": "frames/source-notes/c01s030-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "59b7e255da222af860e5300de363ee70254df41c1448b6b84478ea72e3577445",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S030",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_30_435-450s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 3 is the established current props and lighting, especially the thermos if visible. Do not copy shot framing.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 50mm near counter highly oblique downward view. The same one personal brushed-steel straight cylindrical thermos with round metal cup cap and slim graphite collar stands upright at dry counter edge. A dark teal Lin sleeve and relaxed hand rest palm down a clear 15 cm away. Zhang's brown bare-sided torso is out of focus across the counter, eyes off screen. Black POS monitor corner left and cool flat LED reflected in ordinary stainless steel, historic doorway out of crop.",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/mid-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_30_435-450s/frames/mid-frame.png"
+          ],
+          "source_filename": "exec-357b2848-61cb-4f5f-9961-220278374700.png"
+        }
+      },
+      "previous_segment": "C01S018",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_18_255-270s/frames/c01s030-last-frame.png",
+      "action": "接「斜俯给不锈钢保温杯与老板手之间距离」已经发生后的状态。表演延伸到眼线去向、握紧或释放、脚位稳定与道具归属，保留当前机位的继续动作。在同一个动作末端改看对象的状态或当事人反应，最终保持身…",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 8.0,
+      "image_path": "frames/c01s031-first-frame.png",
+      "prompt": "frames/source-notes/c01s031-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "8fee479bc66ffaddc5ff2cbcef049e2ff4153c1e7ccc028ed80b51d20eff2ed0",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S031",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_31_450-465s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 3 is the established current props and lighting, especially the thermos if visible. Do not copy shot framing.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. Overhead 55mm object insert distinct from previous medium. One shut brushed stainless silver straight cylindrical personal vacuum thermos, with existing rounded flat metal cup-shaped screw cap and thin dark graphite ring, stands vertical on same shop checkout edge. Ceiling LED forms a simple soft line in cap. No transparent view of drink. Lin's empty fingers and a black checkout corner at opposite edges, no hand touches cup.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_30_435-450s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-a33ea011-1293-494f-88cb-7fe421fdad16.png"
+        }
+      },
+      "previous_segment": "C01S018",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_18_255-270s/frames/c01s031-first-frame.png",
+      "action": "台角90度斜俯看合上的杯盖。",
+      "order": 3,
+      "input_order": 3
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s030-mid-frame.png",
+    "frames/c01s030-last-frame.png",
+    "frames/c01s031-first-frame.png"
+  ]
+}

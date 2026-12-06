@@ -1,0 +1,102 @@
+{
+  "segment": "C01S009",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 1.45,
+      "image_path": "frames/c01s013-last-frame.png",
+      "prompt": "frames/source-notes/c01s013-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "c03cbf945b44a79bca68c425940527ff34805eefbea71538bd0cdccbb548f66b",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S013",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_13_180-195s/frames/last-frame.png"
+      },
+      "previous_segment": "C01S008",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/alternate/c01s013-last-frame.png",
+      "action": "续住「手掌压布沿台走半道，门帘下沿先起，林默抬眼，镜头腰高从抹布移到门」的空间位置。接完成后的重心，手或视线继续落定。留出下一段进画方向和商品所在位置。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 1.87,
+      "image_path": "frames/c01s014-first-frame.png",
+      "prompt": "frames/source-notes/c01s014-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "ee3ab10780d890a591ee12e35dd24010d0648420d934667961ba0d90c52889bf",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S014",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/first-frame.png"
+      },
+      "previous_segment": "C01S008",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/c01s014-first-frame.png",
+      "action": "手掌压布沿台走半道，门帘下沿先起，林默抬眼，镜头腰高从抹布移到门。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 8.95,
+      "image_path": "frames/c01s014-mid-frame.png",
+      "prompt": "frames/source-notes/c01s014-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "9b6e0271cc3f8663dc3069404105732d708d7a94cdff274bdfa831014876ccc4",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S014",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/mid-frame.png"
+      },
+      "previous_segment": "C01S008",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/c01s014-mid-frame.png",
+      "action": "接「门内横构，粉裙第一人迈进，后面两个丫鬟收着手一前一后各站门侧，帘在身后下落」已经发生后的状态。表演延伸到眼线去向、握紧或释放、脚位稳定与道具归属，保留当前机位的继续动作。在同一个动作末…",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 14.8,
+      "image_path": "frames/c01s014-last-frame.png",
+      "prompt": "frames/source-notes/c01s014-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "1830810efd7ee55f47716660bbd3eaa069c9b5b1d00d83e1b66e9703db3e0df6",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S014",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/last-frame.png"
+      },
+      "previous_segment": "C01S008",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/c01s014-last-frame.png",
+      "action": "续住「门内横构，粉裙第一人迈进，后面两个丫鬟收着手一前一后各站门侧，帘在身后下落」的空间位置。接完成后的重心，手或视线继续落定。留出下一段进画方向和商品所在位置。",
+      "order": 4,
+      "input_order": 4
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s013-last-frame.png",
+    "frames/c01s014-first-frame.png",
+    "frames/c01s014-mid-frame.png",
+    "frames/c01s014-last-frame.png"
+  ]
+}

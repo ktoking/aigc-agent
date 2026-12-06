@@ -1,0 +1,115 @@
+{
+  "segment": "C01S001",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "现代连锁便利店・深夜／首帧",
+      "time_seconds": 0.0,
+      "image_path": "frames/c01s001-first-frame.png",
+      "prompt": "frames/source-notes/c01s001-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "150bcd7d87da2b6fc115b4b5f1155c9a800ccc98715d7cba265d262f2159d495",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S001",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png"
+      },
+      "action": "贴玻璃边看窗上林默的侧影与远窗稀疏车光，冷柜缝亮着，黑玻璃半透明而不是白天镜子。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "现代连锁便利店・深夜／动作转折帧",
+      "time_seconds": 5.68,
+      "image_path": "frames/c01s001-mid-frame.png",
+      "prompt": "frames/source-notes/c01s001-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "b5d4c7983f1ea6eb2da2c38191a561ec03d2bdf52671f027b78b2a4dd4db79e3",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S001",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/mid-frame.png"
+      },
+      "action": "插账纸、笔和收银台边角，纸上保持字形虚化，城市夜景只在玻璃饱和度最低的反射里。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "现代连锁便利店・深夜／尾帧",
+      "time_seconds": 6.97,
+      "image_path": "frames/c01s001-last-frame.png",
+      "prompt": "frames/source-notes/c01s001-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "6048e8a4c7aa3df438d2da041ef2c64b5da45ba9272fdaff519da3dd3d46da70",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S001",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/last-frame.png"
+      },
+      "action": "低机位移到他抬眼看门，冷柜不熄灭，用门框右竖线和脸的角度切至苏州。",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 7.13,
+      "image_path": "frames/c01s002-first-frame.png",
+      "prompt": "frames/source-notes/c01s002-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "f992cc95099905623d6397e5d23a0bd3ee0cb4e9c567119d09550856f0d2dcdb",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S002",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_02_15-30s/frames/first-frame.png"
+      },
+      "action": "接上一段同一肩高与同一道门竖线，暖白石路接走现代蓝窗；林默右边脸在门内LED补光中，脚留在木门内沿。",
+      "order": 4,
+      "input_order": 4
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 13.1,
+      "image_path": "frames/c01s002-mid-frame.png",
+      "prompt": "frames/source-notes/c01s002-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "afe3523bcd8ce938dacfb1b76ee246cf110d94dd6afa7d3768008d05a3125798",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S002",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_02_15-30s/frames/mid-frame.png"
+      },
+      "action": "拉向同一过街方向，摇团扇仕女留在街的中层，团扇和袖角随一步一停摆，保持其视向跟路。",
+      "order": 5,
+      "input_order": 5
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s001-first-frame.png",
+    "frames/c01s001-mid-frame.png",
+    "frames/c01s001-last-frame.png",
+    "frames/c01s002-first-frame.png",
+    "frames/c01s002-mid-frame.png"
+  ]
+}

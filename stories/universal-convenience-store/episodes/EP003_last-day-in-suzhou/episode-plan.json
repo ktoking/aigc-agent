@@ -1,0 +1,4524 @@
+{
+  "chapter": 3,
+  "title": "第三章 清货日与跳转时",
+  "duration_seconds": 1005,
+  "segments": [
+    {
+      "id": "C03S001",
+      "title": "第七天早上盘货／第七天早上盘货／营业中，清货特惠",
+      "path": "segment_01_00-15s",
+      "chapter_start_seconds": 0,
+      "chapter_end_seconds": 15,
+      "global_start_seconds": 1560,
+      "global_end_seconds": 1575,
+      "source_ranges": [
+        [
+          359,
+          0,
+          31
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "第七天的晨光透过木门缝照进来的时候，我正蹲在货架底下清点存货。",
+          "line": 359,
+          "column_start": 1,
+          "column_end": 31,
+          "recording_id": "359:0-100",
+          "start": 0.2,
+          "end": 6.83,
+          "pace": 4.5,
+          "id": "C03S001-D01"
+        }
+      ],
+      "spoken_characters": 29,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3154,
+      "previous_segment_ids": [
+        "C03S001"
+      ],
+      "continuity": {
+        "in": "C02S061末句收完，落在「整理动作末端到可接状态。苏州夜段收在奶糖，下一段以第七天晨光硬切」。按原文转场到苏州府阊门・林记杂货，以「贴地28mm从木门缝抽回室内，晨光铺上一层浅暖，老板已蹲在货架底下把存货分出前后排」起镜，光向和环境声随场景切换。",
+        "out": "C03S001先收完「低位侧移跟指节按过盒脊，他把待售的挪靠前，留出几个真实空位；视线去向门光」，用当前人物朝向、视线和道具归属接C03S002的「低位侧移跟指节按过盒脊，他把待售的挪靠前，留出几个真实空位；视线去向门光」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S002",
+      "title": "第七天早上盘货／第七天早上盘货／营业中，清货特惠／第七天早上盘货／营业中，清货特惠／营业中，清货特惠／罗盘针在门内乱转",
+      "path": "segment_02_15-30s",
+      "chapter_start_seconds": 15,
+      "chapter_end_seconds": 30,
+      "global_start_seconds": 1575,
+      "global_end_seconds": 1590,
+      "source_ranges": [
+        [
+          359,
+          31,
+          100
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "还有不到十二个时辰就要跳往下一个地方，按惯例得把能卖的都清掉 —— 毕竟穿越的时候带不走卖剩的零碎，占地方，不如换成实打实的银子揣着稳妥。",
+          "line": 359,
+          "column_start": 32,
+          "column_end": 100,
+          "recording_id": "359:0-100",
+          "start": 0.2,
+          "end": 14.18,
+          "pace": 4.5,
+          "id": "C03S002-D01"
+        }
+      ],
+      "spoken_characters": 61,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3360,
+      "previous_segment_ids": [
+        "C03S001",
+        "C03S002"
+      ],
+      "continuity": {
+        "in": "C03S001先收完「低位侧移跟指节按过盒脊，他把待售的挪靠前，留出几个真实空位；视线去向门光」，用当前人物朝向、视线和道具归属接C03S002的「低位侧移跟指节按过盒脊，他把待售的挪靠前，留出几个真实空位；视线去向门光」。下一段在同侧轴进入新动作。",
+        "out": "C03S002先收完「柜台50mm中景，他把待卖零碎搁到台后，手掌顺手按平揉皱的包装角」，用当前人物朝向、视线和道具归属接C03S003的「拉到门内向外的侧景，木牌在路人可见的高度，老板回柜台抹去手边炭屑」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S003",
+      "title": "第七天早上盘货／营业中，清货特惠／营业中，清货特惠／罗盘针在门内乱转",
+      "path": "segment_03_30-45s",
+      "chapter_start_seconds": 30,
+      "chapter_end_seconds": 45,
+      "global_start_seconds": 1590,
+      "global_end_seconds": 1605,
+      "source_ranges": [
+        [
+          361,
+          0,
+          71
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我把木牌翻到 “营业中”，又在旁边用木炭添了 “清货特惠” 四个字。古人未必懂 “清货” 是什么意思，但架不住好奇心，总有人愿意进来凑个热闹。",
+          "line": 361,
+          "column_start": 1,
+          "column_end": 71,
+          "recording_id": "361:0-71",
+          "start": 0.2,
+          "end": 12.85,
+          "pace": 4.5,
+          "id": "C03S003-D01"
+        }
+      ],
+      "spoken_characters": 55,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3171,
+      "previous_segment_ids": [
+        "C03S002"
+      ],
+      "continuity": {
+        "in": "C03S002先收完「柜台50mm中景，他把待卖零碎搁到台后，手掌顺手按平揉皱的包装角」，用当前人物朝向、视线和道具归属接C03S003的「拉到门内向外的侧景，木牌在路人可见的高度，老板回柜台抹去手边炭屑」。下一段在同侧轴进入新动作。",
+        "out": "C03S003先收完「35mm台面横移从抹布跟到门帘，门外先响几声轻脚步，青袍道士勾帘踏入，桃木剑斜在背后」，用当前人物朝向、视线和道具归属接C03S004的「35mm台面横移从抹布跟到门帘，门外先响几声轻脚步，青袍道士勾帘踏入，桃木剑斜在背后」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S004",
+      "title": "第七天早上盘货／营业中，清货特惠／营业中，清货特惠／罗盘针在门内乱转／营业中，清货特惠／罗盘针在门内乱转／罗盘针在门内乱转",
+      "path": "segment_04_45-60s",
+      "chapter_start_seconds": 45,
+      "chapter_end_seconds": 60,
+      "global_start_seconds": 1605,
+      "global_end_seconds": 1620,
+      "source_ranges": [
+        [
+          363,
+          0,
+          67
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "刚擦完收银台，门外就传来轻缓的脚步声。门帘被小心翼翼掀开，走进来个穿青布道袍的游方道士，留着山羊胡，背上斜挎桃木剑，手里攥着个铜罗盘。",
+          "line": 363,
+          "column_start": 1,
+          "column_end": 67,
+          "recording_id": "363:0-125",
+          "start": 0.2,
+          "end": 14.09,
+          "pace": 4.5,
+          "id": "C03S004-D01"
+        }
+      ],
+      "spoken_characters": 60,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3377,
+      "previous_segment_ids": [
+        "C03S002",
+        "C03S003"
+      ],
+      "continuity": {
+        "in": "C03S003先收完「35mm台面横移从抹布跟到门帘，门外先响几声轻脚步，青袍道士勾帘踏入，桃木剑斜在背后」，用当前人物朝向、视线和道具归属接C03S004的「35mm台面横移从抹布跟到门帘，门外先响几声轻脚步，青袍道士勾帘踏入，桃木剑斜在背后」。下一段在同侧轴进入新动作。",
+        "out": "C03S004先收完「切罗盘俯近，铜壳仍稳在掌上，跨槛后针开始绕轴乱转，手指攥紧罗盘边缘」，用当前人物朝向、视线和道具归属接C03S005的「切罗盘俯近，铜壳仍稳在掌上，跨槛后针开始绕轴乱转，手指攥紧罗盘边缘」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S005",
+      "title": "营业中，清货特惠／罗盘针在门内乱转／罗盘针在门内乱转／罗盘针在门内乱转／灯阵，还是寻常光／把道士领到货架前",
+      "path": "segment_05_60-75s",
+      "chapter_start_seconds": 60,
+      "chapter_end_seconds": 75,
+      "global_start_seconds": 1620,
+      "global_end_seconds": 1635,
+      "source_ranges": [
+        [
+          363,
+          67,
+          125
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他刚跨进门，罗盘指针就跟疯了似的原地打转，他脸色猛地一变，抬头死死盯住头顶的 LED 平板灯，捻胡子的手指都停住了。",
+          "line": 363,
+          "column_start": 68,
+          "column_end": 125,
+          "recording_id": "363:0-125",
+          "start": 0.2,
+          "end": 11.91,
+          "pace": 4.5,
+          "id": "C03S005-D01"
+        }
+      ],
+      "spoken_characters": 51,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3218,
+      "previous_segment_ids": [
+        "C03S003",
+        "C03S004"
+      ],
+      "continuity": {
+        "in": "C03S004先收完「切罗盘俯近，铜壳仍稳在掌上，跨槛后针开始绕轴乱转，手指攥紧罗盘边缘」，用当前人物朝向、视线和道具归属接C03S005的「切罗盘俯近，铜壳仍稳在掌上，跨槛后针开始绕轴乱转，手指攥紧罗盘边缘」。下一段在同侧轴进入新动作。",
+        "out": "C03S005先收完「整理动作末端到可接状态。道士站门内一步，铜罗盘在掌心，目光钉在灯上」，用当前人物朝向、视线和道具归属接C03S006的「50mm沿门轴侧看道士，他用短句试探店主，视线仍在天花板，松了一点腕才朝前探。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S006",
+      "title": "罗盘针在门内乱转／灯阵，还是寻常光／把道士领到货架前",
+      "path": "segment_06_75-90s",
+      "chapter_start_seconds": 75,
+      "chapter_end_seconds": 90,
+      "global_start_seconds": 1635,
+      "global_end_seconds": 1650,
+      "source_ranges": [
+        [
+          365,
+          0,
+          70
+        ]
+      ],
+      "audio": [
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "施主这店…… 好生古怪的气场。",
+          "line": 365,
+          "column_start": 2,
+          "column_end": 16,
+          "recording_id": "365q1",
+          "start": 0.2,
+          "end": 2.88,
+          "pace": 4.5,
+          "id": "C03S006-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 他往前挪了半步，又退回去，像是怕惊扰了什么，",
+          "line": 365,
+          "column_start": 18,
+          "column_end": 40,
+          "recording_id": "365:17-40",
+          "start": 3.0,
+          "end": 7.42,
+          "pace": 4.5,
+          "id": "C03S006-D02"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "这顶上的光，无火无烟，亮如白昼，莫非是夜明珠嵌成的灯阵？",
+          "line": 365,
+          "column_start": 42,
+          "column_end": 69,
+          "recording_id": "365q2",
+          "start": 7.54,
+          "end": 13.18,
+          "pace": 4.5,
+          "id": "C03S006-D03"
+        }
+      ],
+      "spoken_characters": 54,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3311,
+      "previous_segment_ids": [
+        "C03S004"
+      ],
+      "continuity": {
+        "in": "C03S005先收完「整理动作末端到可接状态。道士站门内一步，铜罗盘在掌心，目光钉在灯上」，用当前人物朝向、视线和道具归属接C03S006的「50mm沿门轴侧看道士，他用短句试探店主，视线仍在天花板，松了一点腕才朝前探。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S006先收完「切过肩近景，道士把罗盘压低，盯着光源完整问完；林默眉眼末尾才入焦」，用当前人物朝向、视线和道具归属接C03S007的「柜台内侧中景，林默收好抹布腰背立定，装得若无其事地介绍，手势落向日用品区」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S007",
+      "title": "灯阵，还是寻常光／把道士领到货架前／把道士领到货架前",
+      "path": "segment_07_90-105s",
+      "chapter_start_seconds": 90,
+      "chapter_end_seconds": 105,
+      "global_start_seconds": 1650,
+      "global_end_seconds": 1665,
+      "source_ranges": [
+        [
+          367,
+          0,
+          55
+        ],
+        [
+          369,
+          0,
+          33
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我心里暗笑，面上却摆出一副高深莫测的样子：",
+          "line": 367,
+          "column_start": 1,
+          "column_end": 21,
+          "recording_id": "367:0-21",
+          "start": 0.2,
+          "end": 3.63,
+          "pace": 5.76,
+          "id": "C03S007-D01"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "道长好眼力，不过是些寻常照明的小玩意儿，不足挂齿。您想看点什么？",
+          "line": 367,
+          "column_start": 23,
+          "column_end": 54,
+          "recording_id": "367q1",
+          "start": 3.75,
+          "end": 8.97,
+          "pace": 5.76,
+          "id": "C03S007-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他顺着货架缓步走，脚步放得极轻，目光扫过花花绿绿的包装时满是惊疑。",
+          "line": 369,
+          "column_start": 1,
+          "column_end": 33,
+          "recording_id": "369:0-94",
+          "start": 9.09,
+          "end": 14.55,
+          "pace": 5.76,
+          "id": "C03S007-D03"
+        }
+      ],
+      "spoken_characters": 77,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3400,
+      "previous_segment_ids": [
+        "C03S005"
+      ],
+      "continuity": {
+        "in": "C03S006先收完「切过肩近景，道士把罗盘压低，盯着光源完整问完；林默眉眼末尾才入焦」，用当前人物朝向、视线和道具归属接C03S007的「柜台内侧中景，林默收好抹布腰背立定，装得若无其事地介绍，手势落向日用品区」。下一段在同侧轴进入新动作。",
+        "out": "C03S007先收完「35mm以挂钩为前景跟上道士，鲜红、绿色塑料打火机切过眼线，他停在挂钩旁，罗盘手垂下来」，用当前人物朝向、视线和道具归属接C03S008的「35mm以挂钩为前景跟上道士，鲜红、绿色塑料打火机切过眼线，他停在挂钩旁，罗盘手垂下来」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S008",
+      "title": "把道士领到货架前／按一下的淡蓝火苗",
+      "path": "segment_08_105-120s",
+      "chapter_start_seconds": 105,
+      "chapter_end_seconds": 120,
+      "global_start_seconds": 1665,
+      "global_end_seconds": 1680,
+      "source_ranges": [
+        [
+          369,
+          33,
+          94
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "走到日用品区的时候，他的视线突然钉在了货架挂钩上 —— 那里挂着一排一块钱一个的塑料打火机，红的绿的，还印着白酒厂的广告。",
+          "line": 369,
+          "column_start": 34,
+          "column_end": 94,
+          "recording_id": "369:0-94",
+          "start": 0.2,
+          "end": 12.41,
+          "pace": 4.5,
+          "id": "C03S008-D01"
+        }
+      ],
+      "spoken_characters": 53,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3367,
+      "previous_segment_ids": [
+        "C03S006"
+      ],
+      "continuity": {
+        "in": "C03S007先收完「35mm以挂钩为前景跟上道士，鲜红、绿色塑料打火机切过眼线，他停在挂钩旁，罗盘手垂下来」，用当前人物朝向、视线和道具归属接C03S008的「35mm以挂钩为前景跟上道士，鲜红、绿色塑料打火机切过眼线，他停在挂钩旁，罗盘手垂下来」。下一段在同侧轴进入新动作。",
+        "out": "C03S008先收完「延续「整理动作末端到可接状态。红绿打火机还在挂钩，道士收稳罗盘准备取一只」所在的位置和受力关系。此处换到同侧近景，仅看接触、目光接住对方或道具状态变化，保持手上的东西原位。保持上一拍的动作因果，摄影靠近接触点或发力的肩线；已经完成的动作只作为当前状态出现」，用当前人物朝向、视线和道具归属接C03S009的「货架侧近，道士用空手捏起红壳打火机，把铜罗盘压在另一掌边，转两面细看重量和光泽」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S009",
+      "title": "把道士领到货架前／按一下的淡蓝火苗／按一下的淡蓝火苗／纯阳火种？！／随身火折子",
+      "path": "segment_09_120-135s",
+      "chapter_start_seconds": 120,
+      "chapter_end_seconds": 135,
+      "global_start_seconds": 1680,
+      "global_end_seconds": 1695,
+      "source_ranges": [
+        [
+          371,
+          0,
+          43
+        ],
+        [
+          373,
+          0,
+          33
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "道士伸手小心翼翼捏起一个，翻来覆去地摩挲：",
+          "line": 371,
+          "column_start": 1,
+          "column_end": 21,
+          "recording_id": "371:0-21",
+          "start": 0.2,
+          "end": 4.47,
+          "pace": 4.59,
+          "id": "C03S009-D01"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "这是何物？似玉非玉，似石非石，竟这般轻？",
+          "line": 371,
+          "column_start": 23,
+          "column_end": 42,
+          "recording_id": "371q1",
+          "start": 4.59,
+          "end": 8.45,
+          "pace": 4.59,
+          "id": "C03S009-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我拿过来，拇指一按，“咔嚓” 一声，一簇淡蓝色的火苗稳稳跳了出来。",
+          "line": 373,
+          "column_start": 1,
+          "column_end": 33,
+          "recording_id": "373:0-33",
+          "start": 8.57,
+          "end": 14.55,
+          "pace": 4.59,
+          "id": "C03S009-D03"
+        }
+      ],
+      "spoken_characters": 61,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3493,
+      "previous_segment_ids": [
+        "C03S006",
+        "C03S007"
+      ],
+      "continuity": {
+        "in": "C03S008先收完「延续「整理动作末端到可接状态。红绿打火机还在挂钩，道士收稳罗盘准备取一只」所在的位置和受力关系。此处换到同侧近景，仅看接触、目光接住对方或道具状态变化，保持手上的东西原位。保持上一拍的动作因果，摄影靠近接触点或发力的肩线；已经完成的动作只作为当前状态出现」，用当前人物朝向、视线和道具归属接C03S009的「货架侧近，道士用空手捏起红壳打火机，把铜罗盘压在另一掌边，转两面细看重量和光泽」。下一段在同侧轴进入新动作。",
+        "out": "C03S009先收完「85mm极近只看拇指、塑料肩和淡蓝小火苗在离货架较远的空间立住，暖光只小幅照亮手」，用当前人物朝向、视线和道具归属接C03S010的「前景保留老板熄灭后的红壳轮廓，道士从后脚慢慢掂回前脚上，把眼睛睁大盯着那一点」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S010",
+      "title": "按一下的淡蓝火苗／纯阳火种？！／随身火折子／纯阳火种？！／随身火折子／随身火折子／一只卖十两",
+      "path": "segment_10_135-150s",
+      "chapter_start_seconds": 135,
+      "chapter_end_seconds": 150,
+      "global_start_seconds": 1695,
+      "global_end_seconds": 1710,
+      "source_ranges": [
+        [
+          375,
+          0,
+          52
+        ],
+        [
+          377,
+          0,
+          10
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "道士吓得往后缩了半步，眼睛瞪得比铜铃还大：",
+          "line": 375,
+          "column_start": 1,
+          "column_end": 21,
+          "recording_id": "375:0-21",
+          "start": 0.2,
+          "end": 4.55,
+          "pace": 4.5,
+          "id": "C03S010-D01"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "火！不用火石，不用火绒，一按便出火？这是…… 纯阳火种？！",
+          "line": 375,
+          "column_start": 23,
+          "column_end": 51,
+          "recording_id": "375q1",
+          "start": 4.67,
+          "end": 9.83,
+          "pace": 4.5,
+          "id": "C03S010-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "好家伙，比我还能编。",
+          "line": 377,
+          "column_start": 1,
+          "column_end": 10,
+          "recording_id": "377:0-20",
+          "start": 9.95,
+          "end": 11.91,
+          "pace": 4.5,
+          "id": "C03S010-D03"
+        }
+      ],
+      "spoken_characters": 47,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3405,
+      "previous_segment_ids": [
+        "C03S007",
+        "C03S008"
+      ],
+      "continuity": {
+        "in": "C03S009先收完「85mm极近只看拇指、塑料肩和淡蓝小火苗在离货架较远的空间立住，暖光只小幅照亮手」，用当前人物朝向、视线和道具归属接C03S010的「前景保留老板熄灭后的红壳轮廓，道士从后脚慢慢掂回前脚上，把眼睛睁大盯着那一点」。下一段在同侧轴进入新动作。",
+        "out": "C03S010先收完「50mm老板半身，先给一个眼角的短反应，嘴保持闭合，内心落完才抬手开口」，用当前人物朝向、视线和道具归属接C03S011的「50mm老板半身，先给一个眼角的短反应，嘴保持闭合，内心落完才抬手开口」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S011",
+      "title": "纯阳火种？！／随身火折子／随身火折子／一只卖十两",
+      "path": "segment_11_150-165s",
+      "chapter_start_seconds": 150,
+      "chapter_end_seconds": 165,
+      "global_start_seconds": 1710,
+      "global_end_seconds": 1725,
+      "source_ranges": [
+        [
+          377,
+          10,
+          76
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我顺着他的话往下说：",
+          "line": 377,
+          "column_start": 11,
+          "column_end": 20,
+          "recording_id": "377:0-20",
+          "start": 0.2,
+          "end": 2.27,
+          "pace": 4.5,
+          "id": "C03S011-D01"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "差不多吧，这叫随身火折子。不用吹不用引，按一下就着，防风防雨，揣兜里不占地方。炼丹、赶路、夜行宿营，都好用。",
+          "line": 377,
+          "column_start": 22,
+          "column_end": 75,
+          "recording_id": "377q1",
+          "start": 2.39,
+          "end": 12.89,
+          "pace": 4.5,
+          "id": "C03S011-D02"
+        }
+      ],
+      "spoken_characters": 53,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3311,
+      "previous_segment_ids": [
+        "C03S008"
+      ],
+      "continuity": {
+        "in": "C03S010先收完「50mm老板半身，先给一个眼角的短反应，嘴保持闭合，内心落完才抬手开口」，用当前人物朝向、视线和道具归属接C03S011的「50mm老板半身，先给一个眼角的短反应，嘴保持闭合，内心落完才抬手开口」。下一段在同侧轴进入新动作。",
+        "out": "C03S011先收完「回双人，道士顺手势靠近，双手准备接，老板说完才将熄灭物递过去」，用当前人物朝向、视线和道具归属接C03S012的「50mm道士胸前，他把右手托到打火机正下，左手护外侧，腰重新挺直，眼睛仍没离开货」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S012",
+      "title": "纯阳火种？！／随身火折子／随身火折子／一只卖十两／随身火折子／一只卖十两／一只卖十两／要三个，碎银倒在桌上",
+      "path": "segment_12_165-180s",
+      "chapter_start_seconds": 165,
+      "chapter_end_seconds": 180,
+      "global_start_seconds": 1725,
+      "global_end_seconds": 1740,
+      "source_ranges": [
+        [
+          379,
+          0,
+          41
+        ],
+        [
+          381,
+          0,
+          32
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他捧着打火机，跟捧着刚出炉的仙丹似的，声音都发颤：",
+          "line": 379,
+          "column_start": 1,
+          "column_end": 25,
+          "recording_id": "379:0-25",
+          "start": 0.2,
+          "end": 5.28,
+          "pace": 4.5,
+          "id": "C03S012-D01"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "这等仙家宝物，施主竟摆着卖？",
+          "line": 379,
+          "column_start": 27,
+          "column_end": 40,
+          "recording_id": "379q1",
+          "start": 5.4,
+          "end": 8.25,
+          "pace": 4.5,
+          "id": "C03S012-D02"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "开门做生意，自然是卖的。",
+          "line": 381,
+          "column_start": 2,
+          "column_end": 13,
+          "recording_id": "381q1",
+          "start": 8.37,
+          "end": 10.78,
+          "pace": 4.5,
+          "id": "C03S012-D03"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我伸出一根手指，",
+          "line": 381,
+          "column_start": 16,
+          "column_end": 23,
+          "recording_id": "381:14-23",
+          "start": 10.9,
+          "end": 12.52,
+          "pace": 4.5,
+          "id": "C03S012-D04"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "十两银子一个。",
+          "line": 381,
+          "column_start": 25,
+          "column_end": 31,
+          "recording_id": "381q2",
+          "start": 12.64,
+          "end": 14.09,
+          "pace": 4.5,
+          "id": "C03S012-D05"
+        }
+      ],
+      "spoken_characters": 57,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3512,
+      "previous_segment_ids": [
+        "C03S008",
+        "C03S009"
+      ],
+      "continuity": {
+        "in": "C03S011先收完「回双人，道士顺手势靠近，双手准备接，老板说完才将熄灭物递过去」，用当前人物朝向、视线和道具归属接C03S012的「50mm道士胸前，他把右手托到打火机正下，左手护外侧，腰重新挺直，眼睛仍没离开货」。下一段在同侧轴进入新动作。",
+        "out": "C03S012先收完「整理动作末端到可接状态。样品在道士手中，整排待售，老板已报价。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S013的「整理动作末端到可接状态。样品在道士手中，整排待售，老板已报价。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S013",
+      "title": "随身火折子／一只卖十两／一只卖十两／要三个，碎银倒在桌上／一只卖十两／要三个，碎银倒在桌上／要三个，碎银倒在桌上／二十三两和一张平安符",
+      "path": "segment_13_180-195s",
+      "chapter_start_seconds": 180,
+      "chapter_end_seconds": 195,
+      "global_start_seconds": 1740,
+      "global_end_seconds": 1755,
+      "source_ranges": [
+        [
+          383,
+          0,
+          29
+        ],
+        [
+          385,
+          0,
+          51
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "货架上还挂着二十多个，全卖出去就是二百多两。想想都觉得爽。",
+          "line": 383,
+          "column_start": 1,
+          "column_end": 29,
+          "recording_id": "383:0-29",
+          "start": 0.2,
+          "end": 5.62,
+          "pace": 5.07,
+          "id": "C03S013-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "道士半点不觉得贵，连连点头：",
+          "line": 385,
+          "column_start": 1,
+          "column_end": 14,
+          "recording_id": "385:0-14",
+          "start": 5.62,
+          "end": 8.12,
+          "pace": 5.07,
+          "id": "C03S013-D02"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "值！太值了！贫道云游四海，寻了十年便携火种，竟在此处得见！给我拿三个！",
+          "line": 385,
+          "column_start": 16,
+          "column_end": 50,
+          "recording_id": "385q1",
+          "start": 8.24,
+          "end": 14.55,
+          "pace": 5.07,
+          "id": "C03S013-D03"
+        }
+      ],
+      "spoken_characters": 67,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3361,
+      "previous_segment_ids": [
+        "C03S009",
+        "C03S010"
+      ],
+      "continuity": {
+        "in": "C03S012先收完「整理动作末端到可接状态。样品在道士手中，整排待售，老板已报价。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S013的「整理动作末端到可接状态。样品在道士手中，整排待售，老板已报价。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S013先收完「话说到三个时，把打火机轻搁柜台空位，两手转去找道袍内怀，身子向台前靠」，用当前人物朝向、视线和道具归属接C03S014的「整理动作末端到可接状态。红壳样品和摊开的钱都在柜台上」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S014",
+      "title": "一只卖十两／要三个，碎银倒在桌上／要三个，碎银倒在桌上／二十三两和一张平安符",
+      "path": "segment_14_195-210s",
+      "chapter_start_seconds": 195,
+      "chapter_end_seconds": 210,
+      "global_start_seconds": 1755,
+      "global_end_seconds": 1770,
+      "source_ranges": [
+        [
+          387,
+          0,
+          44
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他说着就往怀里掏银子，掏出来的都是碎银和铜钱，叮铃当啷倒在柜台上，数了半天只有二十三两，",
+          "line": 387,
+          "column_start": 1,
+          "column_end": 44,
+          "recording_id": "387:0-50",
+          "start": 0.2,
+          "end": 9.35,
+          "pace": 4.5,
+          "id": "C03S014-D01"
+        }
+      ],
+      "spoken_characters": 40,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3178,
+      "previous_segment_ids": [
+        "C03S010"
+      ],
+      "continuity": {
+        "in": "C03S013先收完「话说到三个时，把打火机轻搁柜台空位，两手转去找道袍内怀，身子向台前靠」，用当前人物朝向、视线和道具归属接C03S014的「整理动作末端到可接状态。红壳样品和摊开的钱都在柜台上」。下一段在同侧轴进入新动作。",
+        "out": "C03S014先收完「50mm抬到道士脸与手同时可读，他从袖里取黄纸符，先在自己身前展一下，再推到柜台中线」，用当前人物朝向、视线和道具归属接C03S015的「50mm抬到道士脸与手同时可读，他从袖里取黄纸符，先在自己身前展一下，再推到柜台中线」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S015",
+      "title": "一只卖十两／要三个，碎银倒在桌上／要三个，碎银倒在桌上／二十三两和一张平安符／二十三两和一张平安符／符纸留在道士手里／也许真是感知者",
+      "path": "segment_15_210-225s",
+      "chapter_start_seconds": 210,
+      "chapter_end_seconds": 225,
+      "global_start_seconds": 1770,
+      "global_end_seconds": 1785,
+      "source_ranges": [
+        [
+          387,
+          44,
+          98
+        ],
+        [
+          389,
+          0,
+          34
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "脸都涨红了：",
+          "line": 387,
+          "column_start": 45,
+          "column_end": 50,
+          "recording_id": "387:0-50",
+          "start": 0.2,
+          "end": 1.16,
+          "pace": 5.61,
+          "id": "C03S015-D01"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "施主，贫道此番云游带的银两不多，只有二十三两…… 再加我这张亲手画的平安符，能不能通融一下？",
+          "line": 387,
+          "column_start": 52,
+          "column_end": 97,
+          "recording_id": "387q1",
+          "start": 1.28,
+          "end": 8.66,
+          "pace": 5.61,
+          "id": "C03S015-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我瞥了眼他手里的黄纸符，心里清楚这玩意儿触发不了系统刷新，要来没用。",
+          "line": 389,
+          "column_start": 1,
+          "column_end": 34,
+          "recording_id": "389:0-90",
+          "start": 8.78,
+          "end": 14.55,
+          "pace": 5.61,
+          "id": "C03S015-D03"
+        }
+      ],
+      "spoken_characters": 75,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3442,
+      "previous_segment_ids": [
+        "C03S010",
+        "C03S011"
+      ],
+      "continuity": {
+        "in": "C03S014先收完「50mm抬到道士脸与手同时可读，他从袖里取黄纸符，先在自己身前展一下，再推到柜台中线」，用当前人物朝向、视线和道具归属接C03S015的「50mm抬到道士脸与手同时可读，他从袖里取黄纸符，先在自己身前展一下，再推到柜台中线」。下一段在同侧轴进入新动作。",
+        "out": "C03S015先收完「过肩低机位看铜罗盘和道士侧脸，店主注意到他视线还会掠过门框与LED」，用当前人物朝向、视线和道具归属接C03S016的「过肩低机位看铜罗盘和道士侧脸，店主注意到他视线还会掠过门框与LED」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S016",
+      "title": "二十三两和一张平安符／符纸留在道士手里／也许真是感知者／符纸留在道士手里／也许真是感知者／三个装袋，火油有数",
+      "path": "segment_16_225-240s",
+      "chapter_start_seconds": 225,
+      "chapter_end_seconds": 240,
+      "global_start_seconds": 1785,
+      "global_end_seconds": 1800,
+      "source_ranges": [
+        [
+          389,
+          34,
+          90
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "但转念一想，这道士对异常气息感知这么敏锐，搞不好就是之前猜测的 “感知者”，反正最后一天清货，卖个人情也没坏处。",
+          "line": 389,
+          "column_start": 35,
+          "column_end": 90,
+          "recording_id": "389:0-90",
+          "start": 0.2,
+          "end": 11.24,
+          "pace": 4.5,
+          "id": "C03S016-D01"
+        }
+      ],
+      "spoken_characters": 48,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3116,
+      "previous_segment_ids": [
+        "C03S011",
+        "C03S012"
+      ],
+      "continuity": {
+        "in": "C03S015先收完「过肩低机位看铜罗盘和道士侧脸，店主注意到他视线还会掠过门框与LED」，用当前人物朝向、视线和道具归属接C03S016的「过肩低机位看铜罗盘和道士侧脸，店主注意到他视线还会掠过门框与LED」。下一段在同侧轴进入新动作。",
+        "out": "C03S016先收完「柜台斜拍，老板第一句落完数额，手部把黄纸符向道士推回；道士自己收走」，用当前人物朝向、视线和道具归属接C03S017的「柜台斜拍，老板第一句落完数额，手部把黄纸符向道士推回；道士自己收走」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S017",
+      "title": "符纸留在道士手里／也许真是感知者／三个装袋，火油有数／三个装袋，火油有数／透明冰蚕丝与万粘带",
+      "path": "segment_17_240-255s",
+      "chapter_start_seconds": 240,
+      "chapter_end_seconds": 255,
+      "global_start_seconds": 1800,
+      "global_end_seconds": 1815,
+      "source_ranges": [
+        [
+          391,
+          0,
+          71
+        ]
+      ],
+      "audio": [
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "行吧，二十三两就二十三两，符就不用了。",
+          "line": 391,
+          "column_start": 2,
+          "column_end": 20,
+          "recording_id": "391q1",
+          "start": 0.2,
+          "end": 4.0,
+          "pace": 4.5,
+          "id": "C03S017-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 我拿了三个打火机，用纸袋装好递给他，",
+          "line": 391,
+          "column_start": 22,
+          "column_end": 40,
+          "recording_id": "391:21-40",
+          "start": 4.12,
+          "end": 7.81,
+          "pace": 4.5,
+          "id": "C03S017-D02"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "提前说清楚，这里面的火油有限，大概能用百八十次，省着点用。",
+          "line": 391,
+          "column_start": 42,
+          "column_end": 70,
+          "recording_id": "391q2",
+          "start": 7.93,
+          "end": 13.8,
+          "pace": 4.5,
+          "id": "C03S017-D03"
+        }
+      ],
+      "spoken_characters": 57,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3381,
+      "previous_segment_ids": [
+        "C03S012",
+        "C03S013"
+      ],
+      "continuity": {
+        "in": "C03S016先收完「柜台斜拍，老板第一句落完数额，手部把黄纸符向道士推回；道士自己收走」，用当前人物朝向、视线和道具归属接C03S017的「柜台斜拍，老板第一句落完数额，手部把黄纸符向道士推回；道士自己收走」。下一段在同侧轴进入新动作。",
+        "out": "C03S017先收完「跟老板把样品与另两只排齐，三只红绿塑料打火机逐件下入纸袋，纸口直立」，用当前人物朝向、视线和道具归属接C03S018的「柜台中景，道士先将纸袋贴胸塞进内兜，回身指向柜台那卷透明胶带，眼睛追到亮边」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S018",
+      "title": "三个装袋，火油有数／透明冰蚕丝与万粘带／透明冰蚕丝与万粘带／五两一卷／二十八两，门框不在八卦里",
+      "path": "segment_18_255-270s",
+      "chapter_start_seconds": 255,
+      "chapter_end_seconds": 270,
+      "global_start_seconds": 1815,
+      "global_end_seconds": 1830,
+      "source_ranges": [
+        [
+          393,
+          0,
+          65
+        ],
+        [
+          395,
+          0,
+          9
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他如获至宝，小心翼翼塞进道袍最里面的兜，又指着我柜台上那卷拆箱子剩下的透明胶带问：",
+          "line": 393,
+          "column_start": 1,
+          "column_end": 41,
+          "recording_id": "393:0-41",
+          "start": 0.2,
+          "end": 8.54,
+          "pace": 4.67,
+          "id": "C03S018-D01"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "这又是什么奇物？看着像透明冰蚕丝，还泛着光。",
+          "line": 393,
+          "column_start": 43,
+          "column_end": 64,
+          "recording_id": "393q1",
+          "start": 8.66,
+          "end": 13.03,
+          "pace": 4.67,
+          "id": "C03S018-D02"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "这个叫万粘带。",
+          "line": 395,
+          "column_start": 2,
+          "column_end": 8,
+          "recording_id": "395q1",
+          "start": 13.15,
+          "end": 14.55,
+          "pace": 4.67,
+          "id": "C03S018-D03"
+        }
+      ],
+      "spoken_characters": 63,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3539,
+      "previous_segment_ids": [
+        "C03S013",
+        "C03S014"
+      ],
+      "continuity": {
+        "in": "C03S017先收完「跟老板把样品与另两只排齐，三只红绿塑料打火机逐件下入纸袋，纸口直立」，用当前人物朝向、视线和道具归属接C03S018的「柜台中景，道士先将纸袋贴胸塞进内兜，回身指向柜台那卷透明胶带，眼睛追到亮边」。下一段在同侧轴进入新动作。",
+        "out": "C03S018先收完「切至架边双人，老板边说名称边扯出一截，让透明薄片贴在货架外边再拉离，胶卷不走样」，用当前人物朝向、视线和道具归属接C03S019的「切至架边双人，老板边说名称边扯出一截，让透明薄片贴在货架外边再拉离，胶卷不走样」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S019",
+      "title": "透明冰蚕丝与万粘带／五两一卷／二十八两，门框不在八卦里",
+      "path": "segment_19_270-285s",
+      "chapter_start_seconds": 270,
+      "chapter_end_seconds": 285,
+      "global_start_seconds": 1830,
+      "global_end_seconds": 1845,
+      "source_ranges": [
+        [
+          395,
+          9,
+          74
+        ],
+        [
+          397,
+          0,
+          22
+        ],
+        [
+          399,
+          0,
+          7
+        ],
+        [
+          401,
+          0,
+          5
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 我扯出一截，“啪” 地粘在货架边缘，又猛地扯下来，",
+          "line": 395,
+          "column_start": 10,
+          "column_end": 35,
+          "recording_id": "395:9-35",
+          "start": 0.2,
+          "end": 3.78,
+          "pace": 5.6,
+          "id": "C03S019-D01"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "木头、瓷器、布料，破了都能粘，粘得牢还防水。补书、补衣裳、补器皿，都好用。",
+          "line": 395,
+          "column_start": 37,
+          "column_end": 73,
+          "recording_id": "395q3",
+          "start": 3.9,
+          "end": 9.43,
+          "pace": 5.6,
+          "id": "C03S019-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "道士看呆了：",
+          "line": 397,
+          "column_start": 1,
+          "column_end": 6,
+          "recording_id": "397:0-6",
+          "start": 9.55,
+          "end": 10.51,
+          "pace": 5.6,
+          "id": "C03S019-D03"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "竟有这等神物！这个多少银子？",
+          "line": 397,
+          "column_start": 8,
+          "column_end": 21,
+          "recording_id": "397q1",
+          "start": 10.63,
+          "end": 13.01,
+          "pace": 5.6,
+          "id": "C03S019-D04"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "五两一卷。",
+          "line": 399,
+          "column_start": 2,
+          "column_end": 6,
+          "recording_id": "399q1",
+          "start": 13.13,
+          "end": 13.96,
+          "pace": 5.6,
+          "id": "C03S019-D05"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "要了！",
+          "line": 401,
+          "column_start": 2,
+          "column_end": 4,
+          "recording_id": "401q1",
+          "start": 14.08,
+          "end": 14.55,
+          "pace": 5.6,
+          "id": "C03S019-D06"
+        }
+      ],
+      "spoken_characters": 70,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3781,
+      "previous_segment_ids": [
+        "C03S014"
+      ],
+      "continuity": {
+        "in": "C03S018先收完「切至架边双人，老板边说名称边扯出一截，让透明薄片贴在货架外边再拉离，胶卷不走样」，用当前人物朝向、视线和道具归属接C03S019的「切至架边双人，老板边说名称边扯出一截，让透明薄片贴在货架外边再拉离，胶卷不走样」。下一段在同侧轴进入新动作。",
+        "out": "C03S019先收完「台面斜俯，老板侧归好本次银钱，道士把胶带与斗篷内的袋分手护好，转向木门」，用当前人物朝向、视线和道具归属接C03S020的「台面斜俯，老板侧归好本次银钱，道士把胶带与斗篷内的袋分手护好，转向木门」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S020",
+      "title": "五两一卷／二十八两，门框不在八卦里／二十八两，门框不在八卦里",
+      "path": "segment_20_285-300s",
+      "chapter_start_seconds": 285,
+      "chapter_end_seconds": 300,
+      "global_start_seconds": 1845,
+      "global_end_seconds": 1860,
+      "source_ranges": [
+        [
+          403,
+          0,
+          91
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "最后他掏光了身上所有银子，一共二十八两，拿走三个打火机加一卷透明胶带。临走前一步三回头，盯着店铺门框看了半天，嘴里念念有词：",
+          "line": 403,
+          "column_start": 1,
+          "column_end": 62,
+          "recording_id": "403:0-62",
+          "start": 0.2,
+          "end": 10.54,
+          "pace": 5.66,
+          "id": "C03S020-D01"
+        },
+        {
+          "role": "D",
+          "channel": "游方道士／原文现场声",
+          "text": "怪哉…… 此店竟不在八卦方位之中…… 莫非是仙家洞府？",
+          "line": 403,
+          "column_start": 64,
+          "column_end": 90,
+          "recording_id": "403q1",
+          "start": 10.66,
+          "end": 14.55,
+          "pace": 5.66,
+          "id": "C03S020-D02"
+        }
+      ],
+      "spoken_characters": 76,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3357,
+      "previous_segment_ids": [
+        "C03S015"
+      ],
+      "continuity": {
+        "in": "C03S019先收完「台面斜俯，老板侧归好本次银钱，道士把胶带与斗篷内的袋分手护好，转向木门」，用当前人物朝向、视线和道具归属接C03S020的「台面斜俯，老板侧归好本次银钱，道士把胶带与斗篷内的袋分手护好，转向木门」。下一段在同侧轴进入新动作。",
+        "out": "C03S020先收完「整理动作末端到可接状态。道士带三个打火机和一卷胶带离街，店内无客」，用当前人物朝向、视线和道具归属接C03S021的「从门口远处离开的青袍收回到柜台，老板抬手从抽屉取出先前那本小本子」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S021",
+      "title": "笔记添了感知者／笔记添了感知者／做粮米生意，姓王",
+      "path": "segment_21_300-315s",
+      "chapter_start_seconds": 300,
+      "chapter_end_seconds": 315,
+      "global_start_seconds": 1860,
+      "global_end_seconds": 1875,
+      "source_ranges": [
+        [
+          405,
+          0,
+          27
+        ],
+        [
+          407,
+          0,
+          41
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "等他的背影消失在巷口，我掏出小本子，用圆珠笔添了一行：",
+          "line": 405,
+          "column_start": 1,
+          "column_end": 27,
+          "recording_id": "405:0-27",
+          "start": 0.2,
+          "end": 5.73,
+          "pace": 4.5,
+          "id": "C03S021-D01"
+        },
+        {
+          "role": "book",
+          "channel": "林默／原文笔记画外",
+          "text": "道士、修士类人物对空间异常感知极强，疑似 “感知者”，记忆留存时长待后续验证。",
+          "line": 407,
+          "column_start": 3,
+          "column_end": 41,
+          "recording_id": "407:2-41",
+          "start": 5.85,
+          "end": 13.23,
+          "pace": 4.5,
+          "id": "C03S021-D02"
+        }
+      ],
+      "spoken_characters": 56,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3211,
+      "previous_segment_ids": [
+        "C03S016"
+      ],
+      "continuity": {
+        "in": "C03S020先收完「整理动作末端到可接状态。道士带三个打火机和一卷胶带离街，店内无客」，用当前人物朝向、视线和道具归属接C03S021的「从门口远处离开的青袍收回到柜台，老板抬手从抽屉取出先前那本小本子」。下一段在同侧轴进入新动作。",
+        "out": "C03S021先收完「他写完把笔压横在纸上，视线从门处听回早市声音，笔本移到柜台内侧」，用当前人物朝向、视线和道具归属接C03S022的「他写完把笔压横在纸上，视线从门处听回早市声音，笔本移到柜台内侧」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S022",
+      "title": "笔记添了感知者／笔记添了感知者／做粮米生意，姓王／笔记添了感知者／做粮米生意，姓王／做粮米生意，姓王／想带干粮往南逃",
+      "path": "segment_22_315-330s",
+      "chapter_start_seconds": 315,
+      "chapter_end_seconds": 330,
+      "global_start_seconds": 1875,
+      "global_end_seconds": 1890,
+      "source_ranges": [
+        [
+          409,
+          0,
+          61
+        ],
+        [
+          411,
+          0,
+          10
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "道士走了没半个时辰，店里撞进来个穿绸缎袍子的胖子，满头是汗，一脸惶急，刚进门就四处扫，看见货架上封得严实的包装就眼睛发亮。",
+          "line": 409,
+          "column_start": 1,
+          "column_end": 61,
+          "recording_id": "409:0-61",
+          "start": 0.2,
+          "end": 12.86,
+          "pace": 4.5,
+          "id": "C03S022-D01"
+        },
+        {
+          "role": "W",
+          "channel": "王粮商／原文现场声",
+          "text": "老板，打听个事。",
+          "line": 411,
+          "column_start": 2,
+          "column_end": 9,
+          "recording_id": "411q1",
+          "start": 12.98,
+          "end": 14.5,
+          "pace": 4.5,
+          "id": "C03S022-D02"
+        }
+      ],
+      "spoken_characters": 61,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3285,
+      "previous_segment_ids": [
+        "C03S016",
+        "C03S017"
+      ],
+      "continuity": {
+        "in": "C03S021先收完「他写完把笔压横在纸上，视线从门处听回早市声音，笔本移到柜台内侧」，用当前人物朝向、视线和道具归属接C03S022的「他写完把笔压横在纸上，视线从门处听回早市声音，笔本移到柜台内侧」。下一段在同侧轴进入新动作。",
+        "out": "C03S022先收完「切柜台斜侧，他靠近老板，手先撑住桌角，把打听的第一句话说出来才降低音量。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S023的「轻推半身，他说明身份与粮囤遭劫，老板没有打断，把身体从立直转成略向他倾听。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S023",
+      "title": "笔记添了感知者／做粮米生意，姓王／做粮米生意，姓王／想带干粮往南逃／做粮米生意，姓王／想带干粮往南逃／想带干粮往南逃／不用生火也能吃",
+      "path": "segment_23_330-345s",
+      "chapter_start_seconds": 330,
+      "chapter_end_seconds": 345,
+      "global_start_seconds": 1890,
+      "global_end_seconds": 1905,
+      "source_ranges": [
+        [
+          411,
+          10,
+          88
+        ],
+        [
+          413,
+          0,
+          9
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 他凑到柜台前，压低声音，",
+          "line": 411,
+          "column_start": 11,
+          "column_end": 23,
+          "recording_id": "411:10-23",
+          "start": 0.2,
+          "end": 2.2,
+          "pace": 5.34,
+          "id": "C03S023-D01"
+        },
+        {
+          "role": "W",
+          "channel": "王粮商／原文现场声",
+          "text": "我是做粮米生意的，姓王。昨天倭寇闹得凶，我城外的粮囤被抢了一半，想找点耐放、轻便的干粮，带着家小往南边逃。您这儿…… 有没有？",
+          "line": 411,
+          "column_start": 25,
+          "column_end": 87,
+          "recording_id": "411q2",
+          "start": 2.32,
+          "end": 12.81,
+          "pace": 5.34,
+          "id": "C03S023-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "原来是逃难的粮商。",
+          "line": 413,
+          "column_start": 1,
+          "column_end": 9,
+          "recording_id": "413:0-23",
+          "start": 12.93,
+          "end": 14.55,
+          "pace": 5.34,
+          "id": "C03S023-D03"
+        }
+      ],
+      "spoken_characters": 70,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3492,
+      "previous_segment_ids": [
+        "C03S017",
+        "C03S018"
+      ],
+      "continuity": {
+        "in": "C03S022先收完「切柜台斜侧，他靠近老板，手先撑住桌角，把打听的第一句话说出来才降低音量。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S023的「轻推半身，他说明身份与粮囤遭劫，老板没有打断，把身体从立直转成略向他倾听。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S023先收完「眼神匹配到食品区最深处的密封箱罐，老板回眼看粮商，右手从桌上抬起来」，用当前人物朝向、视线和道具归属接C03S024的「眼神匹配到食品区最深处的密封箱罐，老板回眼看粮商，右手从桌上抬起来」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S024",
+      "title": "做粮米生意，姓王／想带干粮往南逃／想带干粮往南逃／不用生火也能吃／不用生火也能吃／掂罐头，问价／掂罐头，问价",
+      "path": "segment_24_345-360s",
+      "chapter_start_seconds": 345,
+      "chapter_end_seconds": 360,
+      "global_start_seconds": 1905,
+      "global_end_seconds": 1920,
+      "source_ranges": [
+        [
+          413,
+          9,
+          23
+        ],
+        [
+          415,
+          0,
+          65
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "赶上倭乱，粮食比银子还金贵。",
+          "line": 413,
+          "column_start": 10,
+          "column_end": 23,
+          "recording_id": "413:0-23",
+          "start": 0.2,
+          "end": 2.84,
+          "pace": 4.88,
+          "id": "C03S024-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我指了指食品区最里面：",
+          "line": 415,
+          "column_start": 1,
+          "column_end": 11,
+          "recording_id": "415:0-11",
+          "start": 2.84,
+          "end": 4.96,
+          "pace": 4.88,
+          "id": "C03S024-D02"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "那边，压缩干粮，一块顶一顿饭，放三五年都坏不了。还有肉罐头、水果罐头，开了就能吃，不用生火，赶路最方便。",
+          "line": 415,
+          "column_start": 13,
+          "column_end": 64,
+          "recording_id": "415q1",
+          "start": 5.08,
+          "end": 14.55,
+          "pace": 4.88,
+          "id": "C03S024-D03"
+        }
+      ],
+      "spoken_characters": 65,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3317,
+      "previous_segment_ids": [
+        "C03S018",
+        "C03S019"
+      ],
+      "continuity": {
+        "in": "C03S023先收完「眼神匹配到食品区最深处的密封箱罐，老板回眼看粮商，右手从桌上抬起来」，用当前人物朝向、视线和道具归属接C03S024的「眼神匹配到食品区最深处的密封箱罐，老板回眼看粮商，右手从桌上抬起来」。下一段在同侧轴进入新动作。",
+        "out": "C03S024先收完「50mm架侧，王粮商握铁盒掂重，向窗光转动包装，看过不识的字，再把盒放稳」，用当前人物朝向、视线和道具归属接C03S025的「50mm架侧，王粮商握铁盒掂重，向窗光转动包装，看过不识的字，再把盒放稳」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S025",
+      "title": "不用生火也能吃／掂罐头，问价／掂罐头，问价",
+      "path": "segment_25_360-375s",
+      "chapter_start_seconds": 360,
+      "chapter_end_seconds": 375,
+      "global_start_seconds": 1920,
+      "global_end_seconds": 1935,
+      "source_ranges": [
+        [
+          417,
+          0,
+          54
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他走过去掂了掂压缩饼干的铁盒，又摸了摸罐头的金属罐体，看不懂包装上的简体字，却凭着商人的直觉觉得这东西靠谱。",
+          "line": 417,
+          "column_start": 1,
+          "column_end": 54,
+          "recording_id": "417:0-54",
+          "start": 0.2,
+          "end": 11.62,
+          "pace": 4.5,
+          "id": "C03S025-D01"
+        }
+      ],
+      "spoken_characters": 50,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3211,
+      "previous_segment_ids": [
+        "C03S019"
+      ],
+      "continuity": {
+        "in": "C03S024先收完「50mm架侧，王粮商握铁盒掂重，向窗光转动包装，看过不识的字，再把盒放稳」，用当前人物朝向、视线和道具归属接C03S025的「50mm架侧，王粮商握铁盒掂重，向窗光转动包装，看过不识的字，再把盒放稳」。下一段在同侧轴进入新动作。",
+        "out": "C03S025先收完「85mm沿指尖从罐顶移到压缩饼干封口，他用食指弹一下罐壁，转头问价，铁盒未离货架」，用当前人物朝向、视线和道具归属接C03S026的「切老板在同轴方向靠近答价，视线与手指给两组货留出画面；老板说到一箱时粮商又扫货」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S026",
+      "title": "掂罐头，问价／掂罐头，问价／九十五两买一程口粮",
+      "path": "segment_26_375-390s",
+      "chapter_start_seconds": 375,
+      "chapter_end_seconds": 390,
+      "global_start_seconds": 1935,
+      "global_end_seconds": 1950,
+      "source_ranges": [
+        [
+          419,
+          0,
+          12
+        ],
+        [
+          421,
+          0,
+          30
+        ],
+        [
+          423,
+          0,
+          29
+        ]
+      ],
+      "audio": [
+        {
+          "role": "W",
+          "channel": "王粮商／原文现场声",
+          "text": "老板，这干粮怎么卖？",
+          "line": 419,
+          "column_start": 2,
+          "column_end": 11,
+          "recording_id": "419q1",
+          "start": 0.2,
+          "end": 2.16,
+          "pace": 4.5,
+          "id": "C03S026-D01"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "压缩饼干，十两银子一箱，一箱二十包。罐头，五两银子一罐。",
+          "line": 421,
+          "column_start": 2,
+          "column_end": 29,
+          "recording_id": "421q1",
+          "start": 2.28,
+          "end": 7.82,
+          "pace": 4.5,
+          "id": "C03S026-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "这价钱翻了几百倍，但战乱年间，能保命的东西，再贵也有人买。",
+          "line": 423,
+          "column_start": 1,
+          "column_end": 29,
+          "recording_id": "423:0-29",
+          "start": 7.94,
+          "end": 13.81,
+          "pace": 4.5,
+          "id": "C03S026-D03"
+        }
+      ],
+      "spoken_characters": 56,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3514,
+      "previous_segment_ids": [
+        "C03S020"
+      ],
+      "continuity": {
+        "in": "C03S025先收完「85mm沿指尖从罐顶移到压缩饼干封口，他用食指弹一下罐壁，转头问价，铁盒未离货架」，用当前人物朝向、视线和道具归属接C03S026的「切老板在同轴方向靠近答价，视线与手指给两组货留出画面；老板说到一箱时粮商又扫货」。下一段在同侧轴进入新动作。",
+        "out": "C03S026先收完「食品架前斜侧，从老板的视线移过去，王粮商手压腰包，眼神从罐头到另外的干粮箱。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S027的「切他半身，咬牙下单时腰背挺直，手指指过两类货，自然说齐三种数量」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S027",
+      "title": "掂罐头，问价／掂罐头，问价／九十五两买一程口粮／九十五两买一程口粮／九十五两买一程口粮／别走吴江官道",
+      "path": "segment_27_390-405s",
+      "chapter_start_seconds": 390,
+      "chapter_end_seconds": 405,
+      "global_start_seconds": 1950,
+      "global_end_seconds": 1965,
+      "source_ranges": [
+        [
+          425,
+          0,
+          42
+        ],
+        [
+          427,
+          0,
+          41
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "王胖子咬了咬牙，肉疼得脸都皱成了包子：",
+          "line": 425,
+          "column_start": 1,
+          "column_end": 19,
+          "recording_id": "425:0-19",
+          "start": 0.2,
+          "end": 3.49,
+          "pace": 5.39,
+          "id": "C03S027-D01"
+        },
+        {
+          "role": "W",
+          "channel": "王粮商／原文现场声",
+          "text": "给我来两箱干粮，十罐肉罐头，五罐果子罐头！",
+          "line": 425,
+          "column_start": 21,
+          "column_end": 41,
+          "recording_id": "425q1",
+          "start": 3.61,
+          "end": 7.2,
+          "pace": 5.39,
+          "id": "C03S027-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "算下来一共九十五两。他掏银票的时候手都在抖，估计是心疼得厉害，但也知道命比钱重要。",
+          "line": 427,
+          "column_start": 1,
+          "column_end": 41,
+          "recording_id": "427:0-41",
+          "start": 7.32,
+          "end": 14.55,
+          "pace": 5.39,
+          "id": "C03S027-D03"
+        }
+      ],
+      "spoken_characters": 72,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3404,
+      "previous_segment_ids": [
+        "C03S020",
+        "C03S021"
+      ],
+      "continuity": {
+        "in": "C03S026先收完「食品架前斜侧，从老板的视线移过去，王粮商手压腰包，眼神从罐头到另外的干粮箱。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S027的「切他半身，咬牙下单时腰背挺直，手指指过两类货，自然说齐三种数量」。下一段在同侧轴进入新动作。",
+        "out": "C03S027先收完「整理动作末端到可接状态。银票付出，须装两箱干粮、十罐肉、五罐水果」，用当前人物朝向、视线和道具归属接C03S028的「镜头抬到肩脸，店主说到吴江时只望了一眼王粮商，不停手；王粮商扶着箱盖听」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S028",
+      "title": "九十五两买一程口粮／九十五两买一程口粮／别走吴江官道／九十五两买一程口粮／别走吴江官道／改走震泽水路／官府没说的消息",
+      "path": "segment_28_405-420s",
+      "chapter_start_seconds": 405,
+      "chapter_end_seconds": 420,
+      "global_start_seconds": 1965,
+      "global_end_seconds": 1980,
+      "source_ranges": [
+        [
+          429,
+          0,
+          83
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我蹲下来给他装货，一边装一边随口说：",
+          "line": 429,
+          "column_start": 1,
+          "column_end": 18,
+          "recording_id": "429:0-18",
+          "start": 0.2,
+          "end": 3.31,
+          "pace": 5.36,
+          "id": "C03S028-D01"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "王老板要是往南边逃，别走吴江那条官道。昨天后晌有股倭寇往那边去了，专劫逃难的商户。走震泽那边的水路，绕个弯，虽然慢半天，但安全。",
+          "line": 429,
+          "column_start": 20,
+          "column_end": 83,
+          "recording_id": "429q1",
+          "start": 3.43,
+          "end": 14.55,
+          "pace": 5.36,
+          "id": "C03S028-D02"
+        }
+      ],
+      "spoken_characters": 72,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3515,
+      "previous_segment_ids": [
+        "C03S021",
+        "C03S022"
+      ],
+      "continuity": {
+        "in": "C03S027先收完「整理动作末端到可接状态。银票付出，须装两箱干粮、十罐肉、五罐水果」，用当前人物朝向、视线和道具归属接C03S028的「镜头抬到肩脸，店主说到吴江时只望了一眼王粮商，不停手；王粮商扶着箱盖听」。下一段在同侧轴进入新动作。",
+        "out": "C03S028先收完「短切老板脑中水网印象：低平河道、小船穿过芦苇和临水村镇；焦点贴水面，声音仍在当下便利店」，用当前人物朝向、视线和道具归属接C03S029的「短切老板脑中水网印象：低平河道、小船穿过芦苇和临水村镇；焦点贴水面，声音仍在当下便利店」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S029",
+      "title": "九十五两买一程口粮／别走吴江官道／改走震泽水路／官府没说的消息／改走震泽水路／官府没说的消息／官府没说的消息／脑中浮过震泽",
+      "path": "segment_29_420-435s",
+      "chapter_start_seconds": 420,
+      "chapter_end_seconds": 435,
+      "global_start_seconds": 1980,
+      "global_end_seconds": 1995,
+      "source_ranges": [
+        [
+          429,
+          83,
+          101
+        ],
+        [
+          431,
+          0,
+          36
+        ],
+        [
+          433,
+          0,
+          38
+        ]
+      ],
+      "audio": [
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "那边镇上乡勇抱团，倭寇还没摸过去。",
+          "line": 429,
+          "column_start": 84,
+          "column_end": 100,
+          "recording_id": "429q1",
+          "start": 0.2,
+          "end": 3.0,
+          "pace": 5.74,
+          "id": "C03S029-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "王胖子猛地抬头，眼睛都直了：",
+          "line": 431,
+          "column_start": 1,
+          "column_end": 14,
+          "recording_id": "431:0-14",
+          "start": 3.12,
+          "end": 5.34,
+          "pace": 5.74,
+          "id": "C03S029-D02"
+        },
+        {
+          "role": "W",
+          "channel": "王粮商／原文现场声",
+          "text": "老板你怎么知道？！这消息官府都没放出来！",
+          "line": 431,
+          "column_start": 16,
+          "column_end": 35,
+          "recording_id": "431q1",
+          "start": 5.46,
+          "end": 8.77,
+          "pace": 5.74,
+          "id": "C03S029-D03"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "听往来的客人说的。",
+          "line": 433,
+          "column_start": 2,
+          "column_end": 10,
+          "recording_id": "433q1",
+          "start": 8.89,
+          "end": 10.4,
+          "pace": 5.74,
+          "id": "C03S029-D04"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 我轻描淡写，",
+          "line": 433,
+          "column_start": 12,
+          "column_end": 18,
+          "recording_id": "433:11-18",
+          "start": 10.52,
+          "end": 11.46,
+          "pace": 5.74,
+          "id": "C03S029-D05"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "反正我也不出门，准不准的你自己掂量。",
+          "line": 433,
+          "column_start": 20,
+          "column_end": 37,
+          "recording_id": "433q2",
+          "start": 11.58,
+          "end": 14.55,
+          "pace": 5.74,
+          "id": "C03S029-D06"
+        }
+      ],
+      "spoken_characters": 73,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3580,
+      "previous_segment_ids": [
+        "C03S022",
+        "C03S023"
+      ],
+      "continuity": {
+        "in": "C03S028先收完「短切老板脑中水网印象：低平河道、小船穿过芦苇和临水村镇；焦点贴水面，声音仍在当下便利店」，用当前人物朝向、视线和道具归属接C03S029的「短切老板脑中水网印象：低平河道、小船穿过芦苇和临水村镇；焦点贴水面，声音仍在当下便利店」。下一段在同侧轴进入新动作。",
+        "out": "C03S029先收完「柜台侧近盯老板脸，他把将落下的手停在盖口，听粮商呼吸，内心从托词转向实情」，用当前人物朝向、视线和道具归属接C03S030的「柜台侧近盯老板脸，他把将落下的手停在盖口，听粮商呼吸，内心从托词转向实情」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S030",
+      "title": "改走震泽水路／官府没说的消息／官府没说的消息／脑中浮过震泽／脑中浮过震泽／王某记下这份人情／王某记下这份人情／顺手多送两瓶水",
+      "path": "segment_30_435-450s",
+      "chapter_start_seconds": 435,
+      "chapter_end_seconds": 450,
+      "global_start_seconds": 1995,
+      "global_end_seconds": 2010,
+      "source_ranges": [
+        [
+          435,
+          0,
+          75
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "其实我哪是听人说的。嘉靖年间东南倭乱，震泽一带水网密布，乡勇又据险而守，确实比官道沿线安稳得多。这点上班摸鱼看纪录片攒的常识，这会儿倒成了救命的情报。",
+          "line": 435,
+          "column_start": 1,
+          "column_end": 75,
+          "recording_id": "435:0-75",
+          "start": 0.2,
+          "end": 14.55,
+          "pace": 4.95,
+          "id": "C03S030-D01"
+        }
+      ],
+      "spoken_characters": 68,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3204,
+      "previous_segment_ids": [
+        "C03S023",
+        "C03S024"
+      ],
+      "continuity": {
+        "in": "C03S029先收完「柜台侧近盯老板脸，他把将落下的手停在盖口，听粮商呼吸，内心从托词转向实情」，用当前人物朝向、视线和道具归属接C03S030的「柜台侧近盯老板脸，他把将落下的手停在盖口，听粮商呼吸，内心从托词转向实情」。下一段在同侧轴进入新动作。",
+        "out": "C03S030先收完「35mm斜侧双人，王粮商先吸气，随后小退半步，双手在身前一合，腰背往下弯。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S031的「35mm斜侧双人，王粮商先吸气，随后小退半步，双手在身前一合，腰背往下弯。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S031",
+      "title": "脑中浮过震泽／王某记下这份人情／王某记下这份人情／顺手多送两瓶水／王某记下这份人情／顺手多送两瓶水／顺手多送两瓶水／补货多了两盒麻辣火锅",
+      "path": "segment_31_450-465s",
+      "chapter_start_seconds": 450,
+      "chapter_end_seconds": 465,
+      "global_start_seconds": 2010,
+      "global_end_seconds": 2025,
+      "source_ranges": [
+        [
+          437,
+          0,
+          43
+        ],
+        [
+          439,
+          0,
+          40
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他愣了半天，突然朝我深深作了个揖：",
+          "line": 437,
+          "column_start": 1,
+          "column_end": 17,
+          "recording_id": "437:0-17",
+          "start": 0.2,
+          "end": 3.24,
+          "pace": 5.15,
+          "id": "C03S031-D01"
+        },
+        {
+          "role": "W",
+          "channel": "王粮商／原文现场声",
+          "text": "多谢老板指点！若是能平安过去，王某日后必有重谢！",
+          "line": 437,
+          "column_start": 19,
+          "column_end": 42,
+          "recording_id": "437q1",
+          "start": 3.36,
+          "end": 7.74,
+          "pace": 5.15,
+          "id": "C03S031-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我摆摆手：",
+          "line": 439,
+          "column_start": 1,
+          "column_end": 5,
+          "recording_id": "439:0-5",
+          "start": 7.86,
+          "end": 8.7,
+          "pace": 5.15,
+          "id": "C03S031-D03"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "谢就不用了，银子给够就行。再送你两瓶水，路上喝，干净，不会闹肚子。",
+          "line": 439,
+          "column_start": 7,
+          "column_end": 39,
+          "recording_id": "439q1",
+          "start": 8.82,
+          "end": 14.55,
+          "pace": 5.15,
+          "id": "C03S031-D04"
+        }
+      ],
+      "spoken_characters": 67,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3446,
+      "previous_segment_ids": [
+        "C03S024",
+        "C03S025"
+      ],
+      "continuity": {
+        "in": "C03S030先收完「35mm斜侧双人，王粮商先吸气，随后小退半步，双手在身前一合，腰背往下弯。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S031的「35mm斜侧双人，王粮商先吸气，随后小退半步，双手在身前一合，腰背往下弯。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S031先收完「双人中景，老板摆手，伸另手把柜台后备好的两瓶水依次摆到包裹旁」，用当前人物朝向、视线和道具归属接C03S032的「跟向门口，粮商护住两瓶水并带好成组货包，点头致谢后挪出门，空货架入口重新露出来」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S032",
+      "title": "王某记下这份人情／顺手多送两瓶水／顺手多送两瓶水／补货多了两盒麻辣火锅／顺手多送两瓶水／补货多了两盒麻辣火锅／补货多了两盒麻辣火锅／路况也算对价",
+      "path": "segment_32_465-480s",
+      "chapter_start_seconds": 465,
+      "chapter_end_seconds": 480,
+      "global_start_seconds": 2025,
+      "global_end_seconds": 2040,
+      "source_ranges": [
+        [
+          441,
+          0,
+          45
+        ],
+        [
+          443,
+          0,
+          32
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我递给他两瓶瓶装矿泉水，他接过透明塑料瓶，跟捧着稀世琉璃盏似的，连声道谢，扛着货匆匆走了。",
+          "line": 441,
+          "column_start": 1,
+          "column_end": 45,
+          "recording_id": "441:0-45",
+          "start": 0.2,
+          "end": 9.4,
+          "pace": 4.53,
+          "id": "C03S032-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他刚出门，货架深处就传来熟悉的 “嗡” 声 —— 食品区刷新了。",
+          "line": 443,
+          "column_start": 1,
+          "column_end": 32,
+          "recording_id": "443:0-65",
+          "start": 9.4,
+          "end": 14.55,
+          "pace": 4.53,
+          "id": "C03S032-D02"
+        }
+      ],
+      "spoken_characters": 62,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3342,
+      "previous_segment_ids": [
+        "C03S025",
+        "C03S026"
+      ],
+      "continuity": {
+        "in": "C03S031先收完「双人中景，老板摆手，伸另手把柜台后备好的两瓶水依次摆到包裹旁」，用当前人物朝向、视线和道具归属接C03S032的「跟向门口，粮商护住两瓶水并带好成组货包，点头致谢后挪出门，空货架入口重新露出来」。下一段在同侧轴进入新动作。",
+        "out": "C03S032先收完「沿店主步伐缓推空格，缩小到缺货格：压缩饼干和罐头已经补齐，前面新增两只麻辣自热火锅盒」，用当前人物朝向、视线和道具归属接C03S033的「沿店主步伐缓推空格，缩小到缺货格：压缩饼干和罐头已经补齐，前面新增两只麻辣自热火锅盒」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S033",
+      "title": "顺手多送两瓶水／补货多了两盒麻辣火锅／补货多了两盒麻辣火锅／路况也算对价／补货多了两盒麻辣火锅／路况也算对价／张铁匠回来报喜",
+      "path": "segment_33_480-495s",
+      "chapter_start_seconds": 480,
+      "chapter_end_seconds": 495,
+      "global_start_seconds": 2040,
+      "global_end_seconds": 2055,
+      "source_ranges": [
+        [
+          443,
+          32,
+          65
+        ],
+        [
+          445,
+          0,
+          42
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "这次不仅补了压缩饼干和罐头，最显眼的位置还多了两盒麻辣味自热火锅。",
+          "line": 443,
+          "column_start": 33,
+          "column_end": 65,
+          "recording_id": "443:0-65",
+          "start": 0.2,
+          "end": 6.65,
+          "pace": 4.95,
+          "id": "C03S033-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我挑了挑眉。刚才那番路况情报，算是交易的附加对价，居然也被算作有效交易，触发了补货。",
+          "line": 445,
+          "column_start": 1,
+          "column_end": 42,
+          "recording_id": "445:0-78",
+          "start": 6.65,
+          "end": 14.55,
+          "pace": 4.95,
+          "id": "C03S033-D02"
+        }
+      ],
+      "spoken_characters": 68,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3309,
+      "previous_segment_ids": [
+        "C03S026",
+        "C03S027"
+      ],
+      "continuity": {
+        "in": "C03S032先收完「沿店主步伐缓推空格，缩小到缺货格：压缩饼干和罐头已经补齐，前面新增两只麻辣自热火锅盒」，用当前人物朝向、视线和道具归属接C03S033的「沿店主步伐缓推空格，缩小到缺货格：压缩饼干和罐头已经补齐，前面新增两只麻辣自热火锅盒」。下一段在同侧轴进入新动作。",
+        "out": "C03S033先收完「回到老板侧面，他把盒推回完全正对货架线，眼睛望向粮商走后的门口」，用当前人物朝向、视线和道具归属接C03S034的「回到老板侧面，他把盒推回完全正对货架线，眼睛望向粮商走后的门口」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S034",
+      "title": "补货多了两盒麻辣火锅／路况也算对价／张铁匠回来报喜",
+      "path": "segment_34_495-510s",
+      "chapter_start_seconds": 495,
+      "chapter_end_seconds": 510,
+      "global_start_seconds": 2055,
+      "global_end_seconds": 2070,
+      "source_ranges": [
+        [
+          445,
+          42,
+          78
+        ],
+        [
+          447,
+          0,
+          9
+        ],
+        [
+          449,
+          0,
+          13
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "看来规则比我想的灵活，只要是双方认可的交换，不管是银子还是信息，都算数。",
+          "line": 445,
+          "column_start": 43,
+          "column_end": 78,
+          "recording_id": "445:0-78",
+          "start": 0.2,
+          "end": 7.62,
+          "pace": 4.5,
+          "id": "C03S034-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "又一条规则实锤了。",
+          "line": 447,
+          "column_start": 1,
+          "column_end": 9,
+          "recording_id": "447:0-9",
+          "start": 7.62,
+          "end": 9.52,
+          "pace": 4.5,
+          "id": "C03S034-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "午后的时候，张铁匠又来了。",
+          "line": 449,
+          "column_start": 1,
+          "column_end": 13,
+          "recording_id": "449:0-42",
+          "start": 9.52,
+          "end": 12.14,
+          "pace": 4.5,
+          "id": "C03S034-D03"
+        }
+      ],
+      "spoken_characters": 51,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3299,
+      "previous_segment_ids": [
+        "C03S027"
+      ],
+      "continuity": {
+        "in": "C03S033先收完「回到老板侧面，他把盒推回完全正对货架线，眼睛望向粮商走后的门口」，用当前人物朝向、视线和道具归属接C03S034的「回到老板侧面，他把盒推回完全正对货架线，眼睛望向粮商走后的门口」。下一段在同侧轴进入新动作。",
+        "out": "C03S034先收完「35mm柜台侧跟张铁匠跨门，衣服比上回整洁，手中的牛皮布包平托到客侧，包落桌后双手还搭住」，用当前人物朝向、视线和道具归属接C03S035的「35mm柜台侧跟张铁匠跨门，衣服比上回整洁，手中的牛皮布包平托到客侧，包落桌后双手还搭住」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S035",
+      "title": "补货多了两盒麻辣火锅／路况也算对价／张铁匠回来报喜／张铁匠回来报喜／牛皮鞘、铜护手",
+      "path": "segment_35_510-525s",
+      "chapter_start_seconds": 510,
+      "chapter_end_seconds": 525,
+      "global_start_seconds": 2070,
+      "global_end_seconds": 2085,
+      "source_ranges": [
+        [
+          449,
+          13,
+          42
+        ],
+        [
+          451,
+          0,
+          55
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "这次他穿得整整齐齐，手里捧着个牛皮布包，进门就往柜台上放。",
+          "line": 449,
+          "column_start": 14,
+          "column_end": 42,
+          "recording_id": "449:0-42",
+          "start": 0.2,
+          "end": 5.23,
+          "pace": 5.43,
+          "id": "C03S035-D01"
+        },
+        {
+          "role": "T",
+          "channel": "张铁匠／原文现场声",
+          "text": "老板！多亏了您那精钢碗！我融了一小块打了两个刀头，给都司老爷送去，老爷赞不绝口，当场又加了二十把刀的订单！",
+          "line": 451,
+          "column_start": 2,
+          "column_end": 54,
+          "recording_id": "451q1",
+          "start": 5.35,
+          "end": 14.55,
+          "pace": 5.43,
+          "id": "C03S035-D02"
+        }
+      ],
+      "spoken_characters": 73,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3540,
+      "previous_segment_ids": [
+        "C03S027",
+        "C03S028"
+      ],
+      "continuity": {
+        "in": "C03S034先收完「35mm柜台侧跟张铁匠跨门，衣服比上回整洁，手中的牛皮布包平托到客侧，包落桌后双手还搭住」，用当前人物朝向、视线和道具归属接C03S035的「35mm柜台侧跟张铁匠跨门，衣服比上回整洁，手中的牛皮布包平托到客侧，包落桌后双手还搭住」。下一段在同侧轴进入新动作。",
+        "out": "C03S035先收完「从铁匠手边向下移，包摊开露出巴掌长小匕首，牛皮鞘与铜护手在同一清楚光区」，用当前人物朝向、视线和道具归属接C03S036的「从铁匠手边向下移，包摊开露出巴掌长小匕首，牛皮鞘与铜护手在同一清楚光区」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S036",
+      "title": "张铁匠回来报喜／牛皮鞘、铜护手／牛皮鞘、铜护手",
+      "path": "segment_36_525-540s",
+      "chapter_start_seconds": 525,
+      "chapter_end_seconds": 540,
+      "global_start_seconds": 2085,
+      "global_end_seconds": 2100,
+      "source_ranges": [
+        [
+          451,
+          55,
+          120
+        ],
+        [
+          453,
+          0,
+          28
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 他笑得满脸褶子，打开布包，里面是一把巴掌长的小匕首，牛皮鞘，铜护手，刀刃磨得雪亮，",
+          "line": 451,
+          "column_start": 56,
+          "column_end": 97,
+          "recording_id": "451:55-97",
+          "start": 0.2,
+          "end": 6.57,
+          "pace": 5.85,
+          "id": "C03S036-D01"
+        },
+        {
+          "role": "T",
+          "channel": "张铁匠／原文现场声",
+          "text": "这是我亲手打的，不值什么钱，您留着防身用。",
+          "line": 451,
+          "column_start": 99,
+          "column_end": 119,
+          "recording_id": "451q2",
+          "start": 6.69,
+          "end": 10.02,
+          "pace": 5.85,
+          "id": "C03S036-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我拔出来看了看，手感沉，刃口利，搁古代算是把不错的短刀。",
+          "line": 453,
+          "column_start": 1,
+          "column_end": 28,
+          "recording_id": "453:0-28",
+          "start": 10.14,
+          "end": 14.55,
+          "pace": 5.85,
+          "id": "C03S036-D03"
+        }
+      ],
+      "spoken_characters": 77,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3357,
+      "previous_segment_ids": [
+        "C03S028",
+        "C03S029"
+      ],
+      "continuity": {
+        "in": "C03S035先收完「从铁匠手边向下移，包摊开露出巴掌长小匕首，牛皮鞘与铜护手在同一清楚光区」，用当前人物朝向、视线和道具归属接C03S036的「从铁匠手边向下移，包摊开露出巴掌长小匕首，牛皮鞘与铜护手在同一清楚光区」。下一段在同侧轴进入新动作。",
+        "out": "C03S036先收完「整理动作末端到可接状态。同一匕首连牛皮鞘放柜台内侧，老板准备取去后仓」，用当前人物朝向、视线和道具归属接C03S037的「整理动作末端到可接状态。同一匕首连牛皮鞘放柜台内侧，老板准备取去后仓」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S037",
+      "title": "牛皮鞘、铜护手／后仓门挡住古物／后仓门挡住古物／巡检司的人来了",
+      "path": "segment_37_540-555s",
+      "chapter_start_seconds": 540,
+      "chapter_end_seconds": 555,
+      "global_start_seconds": 2100,
+      "global_end_seconds": 2115,
+      "source_ranges": [
+        [
+          455,
+          0,
+          20
+        ],
+        [
+          457,
+          0,
+          71
+        ]
+      ],
+      "audio": [
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "有心了。",
+          "line": 455,
+          "column_start": 2,
+          "column_end": 5,
+          "recording_id": "455q1",
+          "start": 0.2,
+          "end": 0.84,
+          "pace": 5.79,
+          "id": "C03S037-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 我收下，随手放在柜台边上。",
+          "line": 455,
+          "column_start": 7,
+          "column_end": 20,
+          "recording_id": "455:6-20",
+          "start": 0.96,
+          "end": 3.04,
+          "pace": 5.79,
+          "id": "C03S037-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我试着往后仓拿，刚走到后仓门口，就感觉到一股无形的阻力，匕首直接被挡在了外面。果然，古代人工打造的器物，和字画瓷器一样，进不了后仓的系统空间。",
+          "line": 457,
+          "column_start": 1,
+          "column_end": 71,
+          "recording_id": "457:0-71",
+          "start": 3.04,
+          "end": 14.55,
+          "pace": 5.79,
+          "id": "C03S037-D03"
+        }
+      ],
+      "spoken_characters": 77,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3315,
+      "previous_segment_ids": [
+        "C03S029",
+        "C03S030"
+      ],
+      "continuity": {
+        "in": "C03S036先收完「整理动作末端到可接状态。同一匕首连牛皮鞘放柜台内侧，老板准备取去后仓」，用当前人物朝向、视线和道具归属接C03S037的「整理动作末端到可接状态。同一匕首连牛皮鞘放柜台内侧，老板准备取去后仓」。下一段在同侧轴进入新动作。",
+        "out": "C03S037先收完「柜台斜侧中景，张铁匠把头从门的方向拧过来，腰背向前，抬起一只手靠近自己领口」，用当前人物朝向、视线和道具归属接C03S038的「柜台斜侧中景，张铁匠把头从门的方向拧过来，腰背向前，抬起一只手靠近自己领口」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S038",
+      "title": "后仓门挡住古物／后仓门挡住古物／巡检司的人来了／后仓门挡住古物／巡检司的人来了／知道了，多谢提醒",
+      "path": "segment_38_555-570s",
+      "chapter_start_seconds": 555,
+      "chapter_end_seconds": 570,
+      "global_start_seconds": 2115,
+      "global_end_seconds": 2130,
+      "source_ranges": [
+        [
+          459,
+          0,
+          13
+        ],
+        [
+          461,
+          0,
+          74
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我也不意外，又放回了柜台。",
+          "line": 459,
+          "column_start": 1,
+          "column_end": 13,
+          "recording_id": "459:0-13",
+          "start": 0.2,
+          "end": 2.39,
+          "pace": 5.48,
+          "id": "C03S038-D01"
+        },
+        {
+          "role": "T",
+          "channel": "张铁匠／原文现场声",
+          "text": "对了老板，",
+          "line": 461,
+          "column_start": 2,
+          "column_end": 6,
+          "recording_id": "461q1",
+          "start": 2.51,
+          "end": 3.3,
+          "pace": 5.48,
+          "id": "C03S038-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 张铁匠压低声音，",
+          "line": 461,
+          "column_start": 8,
+          "column_end": 16,
+          "recording_id": "461:7-16",
+          "start": 3.42,
+          "end": 4.76,
+          "pace": 5.48,
+          "id": "C03S038-D03"
+        },
+        {
+          "role": "T",
+          "channel": "张铁匠／原文现场声",
+          "text": "刚才我过来的时候，看见巡检司的人带着兵往这边来了，说是搜倭寇余党。您这铺子显眼，估计一会儿就得过来查。您小心点。",
+          "line": 461,
+          "column_start": 18,
+          "column_end": 73,
+          "recording_id": "461q2",
+          "start": 4.88,
+          "end": 14.55,
+          "pace": 5.48,
+          "id": "C03S038-D04"
+        }
+      ],
+      "spoken_characters": 72,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3680,
+      "previous_segment_ids": [
+        "C03S030",
+        "C03S031"
+      ],
+      "continuity": {
+        "in": "C03S037先收完「柜台斜侧中景，张铁匠把头从门的方向拧过来，腰背向前，抬起一只手靠近自己领口」，用当前人物朝向、视线和道具归属接C03S038的「柜台斜侧中景，张铁匠把头从门的方向拧过来，腰背向前，抬起一只手靠近自己领口」。下一段在同侧轴进入新动作。",
+        "out": "C03S038先收完「保持上段侧近，铁匠说完后半段提醒，放开压领口的手，店主点头给回应」，用当前人物朝向、视线和道具归属接C03S039的「柜台内看门，他起身整理前襟，转出门前再看店里一回；午光留下门口空位」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S039",
+      "title": "后仓门挡住古物／巡检司的人来了／知道了，多谢提醒／知道了，多谢提醒／四个兵丁和捕头",
+      "path": "segment_39_570-585s",
+      "chapter_start_seconds": 570,
+      "chapter_end_seconds": 585,
+      "global_start_seconds": 2130,
+      "global_end_seconds": 2145,
+      "source_ranges": [
+        [
+          463,
+          0,
+          16
+        ],
+        [
+          465,
+          0,
+          48
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我点点头：",
+          "line": 463,
+          "column_start": 1,
+          "column_end": 5,
+          "recording_id": "463:0-5",
+          "start": 0.2,
+          "end": 1.15,
+          "pace": 4.5,
+          "id": "C03S039-D01"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "知道了，多谢提醒。",
+          "line": 463,
+          "column_start": 7,
+          "column_end": 15,
+          "recording_id": "463q1",
+          "start": 1.27,
+          "end": 3.01,
+          "pace": 4.5,
+          "id": "C03S039-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他又坐了会儿，翻来覆去问下次能不能再遇上我这铺子，我只说 ",
+          "line": 465,
+          "column_start": 1,
+          "column_end": 29,
+          "recording_id": "465:0-29",
+          "start": 3.13,
+          "end": 9.04,
+          "pace": 4.5,
+          "id": "C03S039-D03"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "看缘分",
+          "line": 465,
+          "column_start": 31,
+          "column_end": 33,
+          "recording_id": "465q1",
+          "start": 9.16,
+          "end": 9.83,
+          "pace": 4.5,
+          "id": "C03S039-D04"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "，他才恋恋不舍地回去打铁了。",
+          "line": 465,
+          "column_start": 35,
+          "column_end": 48,
+          "recording_id": "465:34-48",
+          "start": 9.95,
+          "end": 12.79,
+          "pace": 4.5,
+          "id": "C03S039-D05"
+        }
+      ],
+      "spoken_characters": 52,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3440,
+      "previous_segment_ids": [
+        "C03S031",
+        "C03S032"
+      ],
+      "continuity": {
+        "in": "C03S038先收完「保持上段侧近，铁匠说完后半段提醒，放开压领口的手，店主点头给回应」，用当前人物朝向、视线和道具归属接C03S039的「柜台内看门，他起身整理前襟，转出门前再看店里一回；午光留下门口空位」。下一段在同侧轴进入新动作。",
+        "out": "C03S039先收完「整理动作末端到可接状态。铁匠已走，小匕首仍在老板侧台边」，用当前人物朝向、视线和道具归属接C03S040的「28mm门内低机位，整齐靴音先停到门外，门帘被四个兵丁仰手掀开，钢刀随腰身进画」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S040",
+      "title": "知道了，多谢提醒／四个兵丁和捕头／四个兵丁和捕头／四个兵丁和捕头／货品是用来卖的",
+      "path": "segment_40_585-600s",
+      "chapter_start_seconds": 585,
+      "chapter_end_seconds": 600,
+      "global_start_seconds": 2145,
+      "global_end_seconds": 2160,
+      "source_ranges": [
+        [
+          467,
+          0,
+          74
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "果然，没过半个时辰，外面就传来整齐的脚步声。门帘 “哗啦” 一声被猛地掀开，进来四个挎着钢刀的兵丁，后面跟着个穿捕头衣服的壮汉，一脸横肉，气焰嚣张。",
+          "line": 467,
+          "column_start": 1,
+          "column_end": 74,
+          "recording_id": "467:0-74",
+          "start": 0.2,
+          "end": 14.55,
+          "pace": 4.52,
+          "id": "C03S040-D01"
+        }
+      ],
+      "spoken_characters": 62,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3457,
+      "previous_segment_ids": [
+        "C03S032",
+        "C03S033"
+      ],
+      "continuity": {
+        "in": "C03S039先收完「整理动作末端到可接状态。铁匠已走，小匕首仍在老板侧台边」，用当前人物朝向、视线和道具归属接C03S040的「28mm门内低机位，整齐靴音先停到门外，门帘被四个兵丁仰手掀开，钢刀随腰身进画」。下一段在同侧轴进入新动作。",
+        "out": "C03S040先收完「切柜台侧中景，捕头指货架再指里屋，四人暂时站成内外两组，老板靠在柜台没起身。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S041的「切柜台侧中景，捕头指货架再指里屋，四人暂时站成内外两组，老板靠在柜台没起身。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S041",
+      "title": "四个兵丁和捕头／四个兵丁和捕头／货品是用来卖的",
+      "path": "segment_41_600-615s",
+      "chapter_start_seconds": 600,
+      "chapter_end_seconds": 615,
+      "global_start_seconds": 2160,
+      "global_end_seconds": 2175,
+      "source_ranges": [
+        [
+          469,
+          0,
+          56
+        ]
+      ],
+      "audio": [
+        {
+          "role": "C",
+          "channel": "苏州捕头／原文现场声",
+          "text": "店家！",
+          "line": 469,
+          "column_start": 2,
+          "column_end": 4,
+          "recording_id": "469q1",
+          "start": 0.2,
+          "end": 0.76,
+          "pace": 4.5,
+          "id": "C03S041-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 捕头嗓门震得货架都发颤，",
+          "line": 469,
+          "column_start": 6,
+          "column_end": 18,
+          "recording_id": "469:5-18",
+          "start": 0.88,
+          "end": 3.39,
+          "pace": 4.5,
+          "id": "C03S041-D02"
+        },
+        {
+          "role": "C",
+          "channel": "苏州捕头／原文现场声",
+          "text": "奉命搜查倭寇余党！把你店里的人都叫出来！货架后面、里屋，都打开让我们搜！",
+          "line": 469,
+          "column_start": 20,
+          "column_end": 55,
+          "recording_id": "469q2",
+          "start": 3.51,
+          "end": 10.84,
+          "pace": 4.5,
+          "id": "C03S041-D03"
+        }
+      ],
+      "spoken_characters": 44,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3401,
+      "previous_segment_ids": [
+        "C03S033"
+      ],
+      "continuity": {
+        "in": "C03S040先收完「切柜台侧中景，捕头指货架再指里屋，四人暂时站成内外两组，老板靠在柜台没起身。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S041的「切柜台侧中景，捕头指货架再指里屋，四人暂时站成内外两组，老板靠在柜台没起身。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S041先收完「柜台侧面50mm，老板背还靠台，平着声说第一句，捕头和一名士兵作前景肩影。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S042的「柜台侧面50mm，老板背还靠台，平着声说第一句，捕头和一名士兵作前景肩影。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S042",
+      "title": "四个兵丁和捕头／四个兵丁和捕头／货品是用来卖的／四个兵丁和捕头／货品是用来卖的／老子的话就是规矩",
+      "path": "segment_42_615-630s",
+      "chapter_start_seconds": 615,
+      "chapter_end_seconds": 630,
+      "global_start_seconds": 2175,
+      "global_end_seconds": 2190,
+      "source_ranges": [
+        [
+          471,
+          0,
+          67
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我靠在收银台上，慢悠悠地说：",
+          "line": 471,
+          "column_start": 1,
+          "column_end": 14,
+          "recording_id": "471:0-14",
+          "start": 0.2,
+          "end": 3.0,
+          "pace": 4.5,
+          "id": "C03S042-D01"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "官爷，小店就我一个人，地方也小。要查可以，站在门口看几眼就行。货品是用来卖的，外人乱碰，弄坏了算谁的？",
+          "line": 471,
+          "column_start": 16,
+          "column_end": 66,
+          "recording_id": "471q1",
+          "start": 3.12,
+          "end": 13.35,
+          "pace": 4.5,
+          "id": "C03S042-D02"
+        }
+      ],
+      "spoken_characters": 55,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3357,
+      "previous_segment_ids": [
+        "C03S033",
+        "C03S034"
+      ],
+      "continuity": {
+        "in": "C03S041先收完「柜台侧面50mm，老板背还靠台，平着声说第一句，捕头和一名士兵作前景肩影。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S042的「柜台侧面50mm，老板背还靠台，平着声说第一句，捕头和一名士兵作前景肩影。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S042先收完「整理动作末端到可接状态。老板靠台，捕头手已近刀柄，四兵还没冲」，用当前人物朝向、视线和道具归属接C03S043的「整理动作末端到可接状态。老板靠台，捕头手已近刀柄，四兵还没冲」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S043",
+      "title": "四个兵丁和捕头／货品是用来卖的／老子的话就是规矩／老子的话就是规矩／两名兵丁撞上空处",
+      "path": "segment_43_630-645s",
+      "chapter_start_seconds": 630,
+      "chapter_end_seconds": 645,
+      "global_start_seconds": 2190,
+      "global_end_seconds": 2205,
+      "source_ranges": [
+        [
+          473,
+          0,
+          40
+        ],
+        [
+          475,
+          0,
+          30
+        ],
+        [
+          477,
+          0,
+          4
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "那捕头冷笑一声，手按在刀柄上：",
+          "line": 473,
+          "column_start": 1,
+          "column_end": 15,
+          "recording_id": "473:0-15",
+          "start": 0.2,
+          "end": 3.09,
+          "pace": 4.72,
+          "id": "C03S043-D01"
+        },
+        {
+          "role": "C",
+          "channel": "苏州捕头／原文现场声",
+          "text": "规矩？老子的话就是规矩！给我搜！出了事我担着！",
+          "line": 473,
+          "column_start": 17,
+          "column_end": 39,
+          "recording_id": "473q1",
+          "start": 3.21,
+          "end": 7.7,
+          "pace": 4.72,
+          "id": "C03S043-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "他一挥手，两个兵丁提着刀就往货架后面冲，伸手就要去扒拉货物。",
+          "line": 475,
+          "column_start": 1,
+          "column_end": 30,
+          "recording_id": "475:0-30",
+          "start": 7.82,
+          "end": 13.8,
+          "pace": 4.72,
+          "id": "C03S043-D03"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我没动。",
+          "line": 477,
+          "column_start": 1,
+          "column_end": 4,
+          "recording_id": "477:0-4",
+          "start": 13.8,
+          "end": 14.55,
+          "pace": 4.72,
+          "id": "C03S043-D04"
+        }
+      ],
+      "spoken_characters": 62,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3492,
+      "previous_segment_ids": [
+        "C03S034",
+        "C03S035"
+      ],
+      "continuity": {
+        "in": "C03S042先收完「整理动作末端到可接状态。老板靠台，捕头手已近刀柄，四兵还没冲」，用当前人物朝向、视线和道具归属接C03S043的「整理动作末端到可接状态。老板靠台，捕头手已近刀柄，四兵还没冲」。下一段在同侧轴进入新动作。",
+        "out": "C03S043先收完「整理动作末端到可接状态。两名兵的指尖将碰货，店主仍靠柜台」，用当前人物朝向、视线和道具归属接C03S044的「整理动作末端到可接状态。两名兵的指尖将碰货，店主仍靠柜台」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S044",
+      "title": "老子的话就是规矩／两名兵丁撞上空处／两名兵丁撞上空处／站在门口看",
+      "path": "segment_44_645-660s",
+      "chapter_start_seconds": 645,
+      "chapter_end_seconds": 660,
+      "global_start_seconds": 2205,
+      "global_end_seconds": 2220,
+      "source_ranges": [
+        [
+          479,
+          0,
+          68
+        ],
+        [
+          481,
+          0,
+          8
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "就在他们的指尖快要碰到货架的瞬间，两个人像是结结实实撞在了一堵墙上，“砰” 地一声弹了回去，一屁股摔在地上，钢刀 “哐当” 飞出去老远。",
+          "line": 479,
+          "column_start": 1,
+          "column_end": 68,
+          "recording_id": "479:0-68",
+          "start": 0.2,
+          "end": 12.89,
+          "pace": 4.55,
+          "id": "C03S044-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "店里瞬间安静了。",
+          "line": 481,
+          "column_start": 1,
+          "column_end": 8,
+          "recording_id": "481:0-8",
+          "start": 12.89,
+          "end": 14.55,
+          "pace": 4.55,
+          "id": "C03S044-D02"
+        }
+      ],
+      "spoken_characters": 63,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3401,
+      "previous_segment_ids": [
+        "C03S035",
+        "C03S036"
+      ],
+      "continuity": {
+        "in": "C03S043先收完「整理动作末端到可接状态。两名兵的指尖将碰货，店主仍靠柜台」，用当前人物朝向、视线和道具归属接C03S044的「整理动作末端到可接状态。两名兵的指尖将碰货，店主仍靠柜台」。下一段在同侧轴进入新动作。",
+        "out": "C03S044先收完「50mm捕头回反应，他震住半拍，手不由自主抽出半截刀，空场声音落下，只剩落地刀的余响。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S045的「整理动作末端到可接状态。两人摔坐地上，捕头刀出半截，另外两兵留后边。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S045",
+      "title": "两名兵丁撞上空处／站在门口看／站在门口看／打扰了，去别处搜",
+      "path": "segment_45_660-675s",
+      "chapter_start_seconds": 660,
+      "chapter_end_seconds": 675,
+      "global_start_seconds": 2220,
+      "global_end_seconds": 2235,
+      "source_ranges": [
+        [
+          483,
+          0,
+          30
+        ],
+        [
+          485,
+          0,
+          61
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "剩下两个兵丁脸都白了，那捕头也愣住了，下意识地拔出了半截刀。",
+          "line": 483,
+          "column_start": 1,
+          "column_end": 30,
+          "recording_id": "483:0-30",
+          "start": 0.2,
+          "end": 5.17,
+          "pace": 5.72,
+          "id": "C03S045-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我站起身，指了指门口：",
+          "line": 485,
+          "column_start": 1,
+          "column_end": 11,
+          "recording_id": "485:0-11",
+          "start": 5.17,
+          "end": 6.87,
+          "pace": 5.72,
+          "id": "C03S045-D02"
+        },
+        {
+          "role": "L",
+          "channel": "林默／原文现场声",
+          "text": "官爷，我说了，小店有规矩。禁止乱动货品，禁止动手斗殴。要查，站在门口看；要闯，别怪我没提前提醒。",
+          "line": 485,
+          "column_start": 13,
+          "column_end": 60,
+          "recording_id": "485q1",
+          "start": 6.99,
+          "end": 14.55,
+          "pace": 5.72,
+          "id": "C03S045-D03"
+        }
+      ],
+      "spoken_characters": 75,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3453,
+      "previous_segment_ids": [
+        "C03S036",
+        "C03S037"
+      ],
+      "continuity": {
+        "in": "C03S044先收完「50mm捕头回反应，他震住半拍，手不由自主抽出半截刀，空场声音落下，只剩落地刀的余响。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S045的「整理动作末端到可接状态。两人摔坐地上，捕头刀出半截，另外两兵留后边。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S045先收完「从手回到老板正侧脸，对方没有抬刀，他将指门的手收回柜台边，给捕头留出退路」，用当前人物朝向、视线和道具归属接C03S046的「50mm捕头半身先向下看，镜头焦点掠过两兵扶地起来，他们龇牙咧嘴但身上无创伤；他肩垮下来」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S046",
+      "title": "站在门口看／打扰了，去别处搜",
+      "path": "segment_46_675-690s",
+      "chapter_start_seconds": 675,
+      "chapter_end_seconds": 690,
+      "global_start_seconds": 2235,
+      "global_end_seconds": 2250,
+      "source_ranges": [
+        [
+          487,
+          0,
+          74
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "捕头脸色变了又变，盯着地上爬起来的两个兵丁 —— 他们身上半点伤都没有，就是摔得龇牙咧嘴。他也是老油子，立刻就知道遇上邪乎事儿了，硬闯肯定讨不到好。",
+          "line": 487,
+          "column_start": 1,
+          "column_end": 74,
+          "recording_id": "487:0-74",
+          "start": 0.2,
+          "end": 14.55,
+          "pace": 4.66,
+          "id": "C03S046-D01"
+        }
+      ],
+      "spoken_characters": 64,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3453,
+      "previous_segment_ids": [
+        "C03S037"
+      ],
+      "continuity": {
+        "in": "C03S045先收完「从手回到老板正侧脸，对方没有抬刀，他将指门的手收回柜台边，给捕头留出退路」，用当前人物朝向、视线和道具归属接C03S046的「50mm捕头半身先向下看，镜头焦点掠过两兵扶地起来，他们龇牙咧嘴但身上无创伤；他肩垮下来」。下一段在同侧轴进入新动作。",
+        "out": "C03S046先收完「桌沿高度望捕头，他嘴角生硬一抬，边说边把露出的刀送回鞘，刀鞘始终在同一腰侧」，用当前人物朝向、视线和道具归属接C03S047的「桌沿高度望捕头，他嘴角生硬一抬，边说边把露出的刀送回鞘，刀鞘始终在同一腰侧」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S047",
+      "title": "打扰了，去别处搜／打扰了，去别处搜／刀扔回门外",
+      "path": "segment_47_690-705s",
+      "chapter_start_seconds": 690,
+      "chapter_end_seconds": 705,
+      "global_start_seconds": 2250,
+      "global_end_seconds": 2265,
+      "source_ranges": [
+        [
+          489,
+          0,
+          52
+        ],
+        [
+          491,
+          0,
+          24
+        ]
+      ],
+      "audio": [
+        {
+          "role": "C",
+          "channel": "苏州捕头／原文现场声",
+          "text": "…… 既然店家说没有，那想必是没有。",
+          "line": 489,
+          "column_start": 2,
+          "column_end": 19,
+          "recording_id": "489q1",
+          "start": 0.2,
+          "end": 3.39,
+          "pace": 4.5,
+          "id": "C03S047-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": " 他干笑两声，把刀塞回鞘里，拱了拱手，",
+          "line": 489,
+          "column_start": 21,
+          "column_end": 39,
+          "recording_id": "489:20-39",
+          "start": 3.51,
+          "end": 7.04,
+          "pace": 4.5,
+          "id": "C03S047-D02"
+        },
+        {
+          "role": "C",
+          "channel": "苏州捕头／原文现场声",
+          "text": "打扰了，我们去别处搜。",
+          "line": 489,
+          "column_start": 41,
+          "column_end": 51,
+          "recording_id": "489q2",
+          "start": 7.16,
+          "end": 9.34,
+          "pace": 4.5,
+          "id": "C03S047-D03"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "说完带着人灰溜溜地走了，连地上的刀都差点忘了捡。",
+          "line": 491,
+          "column_start": 1,
+          "column_end": 24,
+          "recording_id": "491:0-24",
+          "start": 9.46,
+          "end": 14.53,
+          "pace": 4.5,
+          "id": "C03S047-D04"
+        }
+      ],
+      "spoken_characters": 59,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3530,
+      "previous_segment_ids": [
+        "C03S038"
+      ],
+      "continuity": {
+        "in": "C03S046先收完「桌沿高度望捕头，他嘴角生硬一抬，边说边把露出的刀送回鞘，刀鞘始终在同一腰侧」，用当前人物朝向、视线和道具归属接C03S047的「桌沿高度望捕头，他嘴角生硬一抬，边说边把露出的刀送回鞘，刀鞘始终在同一腰侧」。下一段在同侧轴进入新动作。",
+        "out": "C03S047先收完「柜台向门斜拍，他把刀扔到外面空处，落在无人的石边，手中随即空了，门边人群远去。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S048的「柜台向门斜拍，他把刀扔到外面空处，落在无人的石边，手中随即空了，门边人群远去。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S048",
+      "title": "打扰了，去别处搜／打扰了，去别处搜／刀扔回门外／刀扔回门外／身份再高也不管用／硬糖和绣针",
+      "path": "segment_48_705-720s",
+      "chapter_start_seconds": 705,
+      "chapter_end_seconds": 720,
+      "global_start_seconds": 2265,
+      "global_end_seconds": 2280,
+      "source_ranges": [
+        [
+          493,
+          0,
+          19
+        ],
+        [
+          495,
+          0,
+          43
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我嗤笑一声，蹲下来把刀捡起来扔出门外。",
+          "line": 493,
+          "column_start": 1,
+          "column_end": 19,
+          "recording_id": "493:0-19",
+          "start": 0.2,
+          "end": 4.16,
+          "pace": 4.5,
+          "id": "C03S048-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "又一条规则摸透了：不管是地痞、倭寇还是官府兵丁，只要在店里动手，一视同仁，全给弹出去。",
+          "line": 495,
+          "column_start": 1,
+          "column_end": 43,
+          "recording_id": "495:0-63",
+          "start": 4.16,
+          "end": 12.79,
+          "pace": 4.5,
+          "id": "C03S048-D02"
+        }
+      ],
+      "spoken_characters": 54,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3248,
+      "previous_segment_ids": [
+        "C03S038",
+        "C03S039"
+      ],
+      "continuity": {
+        "in": "C03S047先收完「柜台向门斜拍，他把刀扔到外面空处，落在无人的石边，手中随即空了，门边人群远去。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S048的「柜台向门斜拍，他把刀扔到外面空处，落在无人的石边，手中随即空了，门边人群远去。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S048先收完「整理动作末端到可接状态。官兵全走，货仍整齐，柜台边匕首仍留」，用当前人物朝向、视线和道具归属接C03S049的「35mm走廊侧跟老板回身，他经过原先两人摔倒的位置，没碰倒一件货」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S049",
+      "title": "刀扔回门外／身份再高也不管用／硬糖和绣针／身份再高也不管用／硬糖和绣针／二两三支不用蘸墨的笔",
+      "path": "segment_49_720-735s",
+      "chapter_start_seconds": 720,
+      "chapter_end_seconds": 735,
+      "global_start_seconds": 2280,
+      "global_end_seconds": 2295,
+      "source_ranges": [
+        [
+          495,
+          43,
+          63
+        ],
+        [
+          497,
+          0,
+          18
+        ],
+        [
+          499,
+          0,
+          19
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "身份再高，在这便利店的规则里，都不好使。",
+          "line": 495,
+          "column_start": 44,
+          "column_end": 63,
+          "recording_id": "495:0-63",
+          "start": 0.2,
+          "end": 4.22,
+          "pace": 4.5,
+          "id": "C03S049-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "这安全感，比现代带保安的超市还靠谱。",
+          "line": 497,
+          "column_start": 1,
+          "column_end": 18,
+          "recording_id": "497:0-18",
+          "start": 4.22,
+          "end": 7.96,
+          "pace": 4.5,
+          "id": "C03S049-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "傍晚的时候，又陆陆续续来了些零散客人。",
+          "line": 499,
+          "column_start": 1,
+          "column_end": 19,
+          "recording_id": "499:0-98",
+          "start": 7.96,
+          "end": 11.92,
+          "pace": 4.5,
+          "id": "C03S049-D03"
+        }
+      ],
+      "spoken_characters": 50,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3400,
+      "previous_segment_ids": [
+        "C03S039",
+        "C03S040"
+      ],
+      "continuity": {
+        "in": "C03S048先收完「整理动作末端到可接状态。官兵全走，货仍整齐，柜台边匕首仍留」，用当前人物朝向、视线和道具归属接C03S049的「35mm走廊侧跟老板回身，他经过原先两人摔倒的位置，没碰倒一件货」。下一段在同侧轴进入新动作。",
+        "out": "C03S049先收完「用相同交货位置匹配切换绣娘，店主把钢针纸包和卷好的尼龙线滑到台边，她拿起观察线的光泽」，用当前人物朝向、视线和道具归属接C03S050的「斜俯，一针包一线卷被合进同一只小包，起身从门口离开。镜头沿柜台末端滑回圆珠笔架」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S050",
+      "title": "身份再高也不管用／硬糖和绣针／二两三支不用蘸墨的笔／二两三支不用蘸墨的笔／拉上门，账过五百两",
+      "path": "segment_50_735-750s",
+      "chapter_start_seconds": 735,
+      "chapter_end_seconds": 750,
+      "global_start_seconds": 2295,
+      "global_end_seconds": 2310,
+      "source_ranges": [
+        [
+          499,
+          19,
+          98
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "有买水果硬糖哄孩子的妇人，有买钢针和尼龙线的绣娘，还有个穷酸书生，盯着货架上的圆珠笔看了半天，以为是不用蘸墨的新式毛笔，花二两银子买走三支，宝贝似的揣在怀里。",
+          "line": 499,
+          "column_start": 20,
+          "column_end": 98,
+          "recording_id": "499:0-98",
+          "start": 0.2,
+          "end": 14.55,
+          "pace": 5.2,
+          "id": "C03S050-D01"
+        }
+      ],
+      "spoken_characters": 72,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3365,
+      "previous_segment_ids": [
+        "C03S040",
+        "C03S041"
+      ],
+      "continuity": {
+        "in": "C03S049先收完「用相同交货位置匹配切换绣娘，店主把钢针纸包和卷好的尼龙线滑到台边，她拿起观察线的光泽」，用当前人物朝向、视线和道具归属接C03S050的「斜俯，一针包一线卷被合进同一只小包，起身从门口离开。镜头沿柜台末端滑回圆珠笔架」。下一段在同侧轴进入新动作。",
+        "out": "C03S050先收完「回书生三分脸，他把装笔这边护住走开；林默看一眼银钱，随手把台面归齐」，用当前人物朝向、视线和道具归属接C03S051的「回书生三分脸，他把装笔这边护住走开；林默看一眼银钱，随手把台面归齐」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S051",
+      "title": "二两三支不用蘸墨的笔／拉上门，账过五百两",
+      "path": "segment_51_750-765s",
+      "chapter_start_seconds": 750,
+      "chapter_end_seconds": 765,
+      "global_start_seconds": 2310,
+      "global_end_seconds": 2325,
+      "source_ranges": [
+        [
+          501,
+          0,
+          17
+        ],
+        [
+          503,
+          0,
+          27
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我也懒得纠正，能用就行，给钱就行。",
+          "line": 501,
+          "column_start": 1,
+          "column_end": 17,
+          "recording_id": "501:0-17",
+          "start": 0.2,
+          "end": 3.56,
+          "pace": 4.5,
+          "id": "C03S051-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "等天色彻底暗下来，街上没了人声，我拉上木门，插好插销。",
+          "line": 503,
+          "column_start": 1,
+          "column_end": 27,
+          "recording_id": "503:0-27",
+          "start": 3.56,
+          "end": 8.98,
+          "pace": 4.5,
+          "id": "C03S051-D02"
+        }
+      ],
+      "spoken_characters": 37,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3516,
+      "previous_segment_ids": [
+        "C03S041"
+      ],
+      "continuity": {
+        "in": "C03S050先收完「回书生三分脸，他把装笔这边护住走开；林默看一眼银钱，随手把台面归齐」，用当前人物朝向、视线和道具归属接C03S051的「回书生三分脸，他把装笔这边护住走开；林默看一眼银钱，随手把台面归齐」。下一段在同侧轴进入新动作。",
+        "out": "C03S051先收完「28mm从店内向门，夜街已空，林默把木门拉实，插好插销，灯在伸手处照清门边」，用当前人物朝向、视线和道具归属接C03S052的「28mm从店内向门，夜街已空，林默把木门拉实，插好插销，灯在伸手处照清门边」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S052",
+      "title": "二两三支不用蘸墨的笔／拉上门，账过五百两／拉上门，账过五百两／把今天的钱放进木箱／把今天的钱放进木箱／新增笔记：情报与公门",
+      "path": "segment_52_765-780s",
+      "chapter_start_seconds": 765,
+      "chapter_end_seconds": 780,
+      "global_start_seconds": 2325,
+      "global_end_seconds": 2340,
+      "source_ranges": [
+        [
+          505,
+          0,
+          85
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "清点账目时我自己都吓了一跳：今天一天就进账三百一十七两，加上前六天的，这趟苏州落点，拢共入账五百二十多两。金银都塞进后仓的木箱子里，沉甸甸的，拎着都费劲，却让人心里踏实。",
+          "line": 505,
+          "column_start": 1,
+          "column_end": 85,
+          "recording_id": "505:0-85",
+          "start": 0.2,
+          "end": 14.55,
+          "pace": 5.56,
+          "id": "C03S052-D01"
+        }
+      ],
+      "spoken_characters": 76,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3586,
+      "previous_segment_ids": [
+        "C03S041",
+        "C03S042"
+      ],
+      "continuity": {
+        "in": "C03S051先收完「28mm从店内向门，夜街已空，林默把木门拉实，插好插销，灯在伸手处照清门边」，用当前人物朝向、视线和道具归属接C03S052的「28mm从店内向门，夜街已空，林默把木门拉实，插好插销，灯在伸手处照清门边」。下一段在同侧轴进入新动作。",
+        "out": "C03S052先收完「侧拍他两臂用力试挪，箱沿只离地一点又放回，肩在落地后卸力，短短吸一口气」，用当前人物朝向、视线和道具归属接C03S053的「匹配柜台台边，老板掏小本摊开，圆珠笔落在标题处，室内LED照着一小片纸」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S053",
+      "title": "拉上门，账过五百两／把今天的钱放进木箱／把今天的钱放进木箱／新增笔记：情报与公门／把今天的钱放进木箱／新增笔记：情报与公门／新增笔记：情报与公门／新增笔记：什么能进后仓",
+      "path": "segment_53_780-795s",
+      "chapter_start_seconds": 780,
+      "chapter_end_seconds": 795,
+      "global_start_seconds": 2340,
+      "global_end_seconds": 2355,
+      "source_ranges": [
+        [
+          507,
+          0,
+          24
+        ],
+        [
+          508,
+          0,
+          15
+        ],
+        [
+          510,
+          0,
+          29
+        ],
+        [
+          511,
+          0,
+          29
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我坐在收银台后面，掏出小本子，就着灯光一条条写：",
+          "line": 507,
+          "column_start": 1,
+          "column_end": 24,
+          "recording_id": "507:0-24",
+          "start": 0.2,
+          "end": 4.66,
+          "pace": 4.92,
+          "id": "C03S053-D01"
+        },
+        {
+          "role": "book",
+          "channel": "林默／原文笔记画外",
+          "text": "信息、情报可作为交易对价，双方认可即可触发补货刷新。",
+          "line": 510,
+          "column_start": 4,
+          "column_end": 29,
+          "recording_id": "510:3-29",
+          "start": 4.78,
+          "end": 9.67,
+          "pace": 4.92,
+          "id": "C03S053-D02"
+        },
+        {
+          "role": "book",
+          "channel": "林默／原文笔记画外",
+          "text": "暴力禁令对官兵、差役等公门身份同样生效，无特权豁免。",
+          "line": 511,
+          "column_start": 4,
+          "column_end": 29,
+          "recording_id": "511:3-29",
+          "start": 9.67,
+          "end": 14.55,
+          "pace": 4.92,
+          "id": "C03S053-D03"
+        }
+      ],
+      "spoken_characters": 67,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3585,
+      "previous_segment_ids": [
+        "C03S042",
+        "C03S043"
+      ],
+      "continuity": {
+        "in": "C03S052先收完「侧拍他两臂用力试挪，箱沿只离地一点又放回，肩在落地后卸力，短短吸一口气」，用当前人物朝向、视线和道具归属接C03S053的「匹配柜台台边，老板掏小本摊开，圆珠笔落在标题处，室内LED照着一小片纸」。下一段在同侧轴进入新动作。",
+        "out": "C03S053先收完「整理动作末端到可接状态。同一张规则页的前两条已经写好」，用当前人物朝向、视线和道具归属接C03S054的「整理动作末端到可接状态。同一张规则页的前两条已经写好」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S054",
+      "title": "把今天的钱放进木箱／新增笔记：情报与公门／新增笔记：情报与公门／新增笔记：什么能进后仓／新增笔记：感知者待验证／猜测：危险时刷应急品／猜测：危险时刷应急品／猜测：回家的线索",
+      "path": "segment_54_795-810s",
+      "chapter_start_seconds": 795,
+      "chapter_end_seconds": 810,
+      "global_start_seconds": 2355,
+      "global_end_seconds": 2370,
+      "source_ranges": [
+        [
+          512,
+          0,
+          34
+        ],
+        [
+          513,
+          0,
+          46
+        ]
+      ],
+      "audio": [
+        {
+          "role": "book",
+          "channel": "林默／原文笔记画外",
+          "text": "古代人工器物、字画、陶瓷等无法进入后仓区域，仅金银货币可存放。",
+          "line": 512,
+          "column_start": 4,
+          "column_end": 34,
+          "recording_id": "512:3-34",
+          "start": 0.2,
+          "end": 6.43,
+          "pace": 4.5,
+          "id": "C03S054-D01"
+        },
+        {
+          "role": "book",
+          "channel": "林默／原文笔记画外",
+          "text": "存在 “感知者”：部分特殊人群（道士、修士等）对空间异常感知更强，记忆留存情况待验证。",
+          "line": 513,
+          "column_start": 4,
+          "column_end": 46,
+          "recording_id": "513:3-46",
+          "start": 6.43,
+          "end": 14.26,
+          "pace": 4.5,
+          "id": "C03S054-D02"
+        }
+      ],
+      "spoken_characters": 61,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3340,
+      "previous_segment_ids": [
+        "C03S043",
+        "C03S044"
+      ],
+      "continuity": {
+        "in": "C03S053先收完「整理动作末端到可接状态。同一张规则页的前两条已经写好」，用当前人物朝向、视线和道具归属接C03S054的「整理动作末端到可接状态。同一张规则页的前两条已经写好」。下一段在同侧轴进入新动作。",
+        "out": "C03S054先收完「桌面斜俯，笔移至猜测小标题下，写第一条，手指把簿页拉近看」，用当前人物朝向、视线和道具归属接C03S055的「桌面斜俯，笔移至猜测小标题下，写第一条，手指把簿页拉近看」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S055",
+      "title": "新增笔记：感知者待验证／猜测：危险时刷应急品／猜测：危险时刷应急品／猜测：回家的线索／猜测：危险时刷应急品／猜测：回家的线索／店还没走，店主先巡一遍",
+      "path": "segment_55_810-825s",
+      "chapter_start_seconds": 810,
+      "chapter_end_seconds": 825,
+      "global_start_seconds": 2370,
+      "global_end_seconds": 2385,
+      "source_ranges": [
+        [
+          515,
+          0,
+          9
+        ],
+        [
+          517,
+          0,
+          40
+        ],
+        [
+          518,
+          0,
+          36
+        ]
+      ],
+      "audio": [
+        {
+          "role": "book",
+          "channel": "林默／原文笔记画外",
+          "text": "高风险场景（战乱、灾害）下，大额交易概率刷出应急类物品（急救包、信号弹等）。",
+          "line": 517,
+          "column_start": 3,
+          "column_end": 40,
+          "recording_id": "517:2-40",
+          "start": 0.2,
+          "end": 7.1,
+          "pace": 4.5,
+          "id": "C03S055-D01"
+        },
+        {
+          "role": "book",
+          "channel": "林默／原文笔记画外",
+          "text": "回家的线索，或许和 “感知者” 有关，或许和刷出的特殊等级物品有关。",
+          "line": 518,
+          "column_start": 3,
+          "column_end": 36,
+          "recording_id": "518:2-36",
+          "start": 7.1,
+          "end": 13.35,
+          "pace": 4.5,
+          "id": "C03S055-D02"
+        }
+      ],
+      "spoken_characters": 57,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3173,
+      "previous_segment_ids": [
+        "C03S044",
+        "C03S045"
+      ],
+      "continuity": {
+        "in": "C03S054先收完「桌面斜俯，笔移至猜测小标题下，写第一条，手指把簿页拉近看」，用当前人物朝向、视线和道具归属接C03S055的「桌面斜俯，笔移至猜测小标题下，写第一条，手指把簿页拉近看」。下一段在同侧轴进入新动作。",
+        "out": "C03S055先收完「焦点移向老板眼睛，他在句尾的空白处盯一拍，远处门框只有一线蓝色轮廓」，用当前人物朝向、视线和道具归属接C03S056的「切台面侧近，合本，左手抽开收银抽屉，将小本塞入最里侧，随手合回」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S056",
+      "title": "猜测：危险时刷应急品／猜测：回家的线索／店还没走，店主先巡一遍",
+      "path": "segment_56_825-840s",
+      "chapter_start_seconds": 825,
+      "chapter_end_seconds": 840,
+      "global_start_seconds": 2385,
+      "global_end_seconds": 2400,
+      "source_ranges": [
+        [
+          520,
+          0,
+          17
+        ],
+        [
+          522,
+          0,
+          14
+        ],
+        [
+          524,
+          0,
+          38
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "写完我把本子合上，塞进抽屉最里面。",
+          "line": 520,
+          "column_start": 1,
+          "column_end": 17,
+          "recording_id": "520:0-17",
+          "start": 0.2,
+          "end": 3.69,
+          "pace": 4.53,
+          "id": "C03S056-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "还有不到一个时辰就到子夜了。",
+          "line": 522,
+          "column_start": 1,
+          "column_end": 14,
+          "recording_id": "522:0-14",
+          "start": 3.69,
+          "end": 6.68,
+          "pace": 4.53,
+          "id": "C03S056-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我起身在店里转了一圈，检查门窗，又扫了一眼货架上剩下的货品。下一站会是哪儿？",
+          "line": 524,
+          "column_start": 1,
+          "column_end": 38,
+          "recording_id": "524:0-64",
+          "start": 6.68,
+          "end": 14.55,
+          "pace": 4.53,
+          "id": "C03S056-D03"
+        }
+      ],
+      "spoken_characters": 62,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3309,
+      "previous_segment_ids": [
+        "C03S045"
+      ],
+      "continuity": {
+        "in": "C03S055先收完「焦点移向老板眼睛，他在句尾的空白处盯一拍，远处门框只有一线蓝色轮廓」，用当前人物朝向、视线和道具归属接C03S056的「切台面侧近，合本，左手抽开收银抽屉，将小本塞入最里侧，随手合回」。下一段在同侧轴进入新动作。",
+        "out": "C03S056先收完「拉到架缝，他先看门外的黑，然后收眼放下手，留最后一句悬在静灯下」，用当前人物朝向、视线和道具归属接C03S057的「拉到架缝，他先看门外的黑，然后收眼放下手，留最后一句悬在静灯下」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S057",
+      "title": "店还没走，店主先巡一遍／从冷柜取一罐冰啤酒／在明朝喝冰啤酒",
+      "path": "segment_57_840-855s",
+      "chapter_start_seconds": 840,
+      "chapter_end_seconds": 855,
+      "global_start_seconds": 2400,
+      "global_end_seconds": 2415,
+      "source_ranges": [
+        [
+          524,
+          38,
+          64
+        ],
+        [
+          526,
+          0,
+          4
+        ],
+        [
+          528,
+          0,
+          41
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "是繁华都城，还是荒郊野外？是太平盛世，还是战火纷飞？",
+          "line": 524,
+          "column_start": 39,
+          "column_end": 64,
+          "recording_id": "524:0-64",
+          "start": 0.2,
+          "end": 5.45,
+          "pace": 4.5,
+          "id": "C03S057-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "不知道。",
+          "line": 526,
+          "column_start": 1,
+          "column_end": 4,
+          "recording_id": "526:0-4",
+          "start": 5.45,
+          "end": 6.24,
+          "pace": 4.5,
+          "id": "C03S057-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我从货架上拿了罐冰啤酒 —— 也不知道便利店的电是哪儿来的，冰柜永远冻得结结实实。",
+          "line": 528,
+          "column_start": 1,
+          "column_end": 41,
+          "recording_id": "528:0-60",
+          "start": 6.24,
+          "end": 14.31,
+          "pace": 4.5,
+          "id": "C03S057-D03"
+        }
+      ],
+      "spoken_characters": 60,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3186,
+      "previous_segment_ids": [
+        "C03S046"
+      ],
+      "continuity": {
+        "in": "C03S056先收完「拉到架缝，他先看门外的黑，然后收眼放下手，留最后一句悬在静灯下」，用当前人物朝向、视线和道具归属接C03S057的「拉到架缝，他先看门外的黑，然后收眼放下手，留最后一句悬在静灯下」。下一段在同侧轴进入新动作。",
+        "out": "C03S057先收完「整理动作末端到可接状态。冰啤酒已开且在老板手里，刚朝门框走」，用当前人物朝向、视线和道具归属接C03S058的「整理动作末端到可接状态。冰啤酒已开且在老板手里，刚朝门框走」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S058",
+      "title": "店还没走，店主先巡一遍／从冷柜取一罐冰啤酒／在明朝喝冰啤酒／从冷柜取一罐冰啤酒／在明朝喝冰啤酒／靠着门框听打更",
+      "path": "segment_58_855-870s",
+      "chapter_start_seconds": 855,
+      "chapter_end_seconds": 870,
+      "global_start_seconds": 2415,
+      "global_end_seconds": 2430,
+      "source_ranges": [
+        [
+          528,
+          41,
+          60
+        ],
+        [
+          530,
+          0,
+          32
+        ],
+        [
+          532,
+          0,
+          9
+        ],
+        [
+          534,
+          0,
+          22
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "拉开拉环，泡沫涌出来，带着熟悉的麦香。",
+          "line": 528,
+          "column_start": 42,
+          "column_end": 60,
+          "recording_id": "528:0-60",
+          "start": 0.2,
+          "end": 3.42,
+          "pace": 5.38,
+          "id": "C03S058-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "三个月前我绝对想不到，自己有一天会在明朝苏州的便利店里喝冰啤酒。",
+          "line": 530,
+          "column_start": 1,
+          "column_end": 32,
+          "recording_id": "530:0-32",
+          "start": 3.42,
+          "end": 9.17,
+          "pace": 5.38,
+          "id": "C03S058-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "说起来也挺魔幻的。",
+          "line": 532,
+          "column_start": 1,
+          "column_end": 9,
+          "recording_id": "532:0-9",
+          "start": 9.17,
+          "end": 10.77,
+          "pace": 5.38,
+          "id": "C03S058-D03"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我靠在门框上，喝了一口，冰凉的液体滑过喉咙。",
+          "line": 534,
+          "column_start": 1,
+          "column_end": 22,
+          "recording_id": "534:0-53",
+          "start": 10.77,
+          "end": 14.55,
+          "pace": 5.38,
+          "id": "C03S058-D04"
+        }
+      ],
+      "spoken_characters": 73,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3317,
+      "previous_segment_ids": [
+        "C03S046",
+        "C03S047"
+      ],
+      "continuity": {
+        "in": "C03S057先收完「整理动作末端到可接状态。冰啤酒已开且在老板手里，刚朝门框走」，用当前人物朝向、视线和道具归属接C03S058的「整理动作末端到可接状态。冰啤酒已开且在老板手里，刚朝门框走」。下一段在同侧轴进入新动作。",
+        "out": "C03S058先收完「门内35mm侧近，老板后肩靠门框，啤酒抬到唇边喝一口，吞咽后才放下」，用当前人物朝向、视线和道具归属接C03S059的「以罐作前景移焦门外苏州夜，梆子声从看不到的街另一头传过来，灯下青石微亮」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S059",
+      "title": "从冷柜取一罐冰啤酒／在明朝喝冰啤酒／靠着门框听打更／靠着门框听打更／省了这些麻烦，还是想回去／烤串、没看完的剧、出租屋",
+      "path": "segment_59_870-885s",
+      "chapter_start_seconds": 870,
+      "chapter_end_seconds": 885,
+      "global_start_seconds": 2430,
+      "global_end_seconds": 2445,
+      "source_ranges": [
+        [
+          534,
+          22,
+          53
+        ],
+        [
+          536,
+          0,
+          55
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "外面是沉沉的夜色，远处传来打更的梆子声，一下一下，敲得人心静。",
+          "line": 534,
+          "column_start": 23,
+          "column_end": 53,
+          "recording_id": "534:0-53",
+          "start": 0.2,
+          "end": 5.36,
+          "pace": 5.56,
+          "id": "C03S059-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "其实这样的日子也不算差。每天都有新鲜事，见不同的人，卖不同的货，不用看老板脸色，不用还房贷，不用挤早高峰地铁。",
+          "line": 536,
+          "column_start": 1,
+          "column_end": 55,
+          "recording_id": "536:0-55",
+          "start": 5.36,
+          "end": 14.55,
+          "pace": 5.56,
+          "id": "C03S059-D02"
+        }
+      ],
+      "spoken_characters": 75,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3262,
+      "previous_segment_ids": [
+        "C03S047",
+        "C03S048"
+      ],
+      "continuity": {
+        "in": "C03S058先收完「门内35mm侧近，老板后肩靠门框，啤酒抬到唇边喝一口，吞咽后才放下」，用当前人物朝向、视线和道具归属接C03S059的「以罐作前景移焦门外苏州夜，梆子声从看不到的街另一头传过来，灯下青石微亮」。下一段在同侧轴进入新动作。",
+        "out": "C03S059先收完「50mm老板靠门框保持上一段位置，肩自然放低，指尖慢转罐身，低声内心说完日常的变化」，用当前人物朝向、视线和道具归属接C03S060的「从门边侧脸缓近，第一处短联想用烤串炭火边缘与罐口亮点匹配，随即回到他手里的啤酒」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S060",
+      "title": "靠着门框听打更／省了这些麻烦，还是想回去／烤串、没看完的剧、出租屋／省了这些麻烦，还是想回去／烤串、没看完的剧、出租屋／闭着眼等子夜／熟悉的低嗡又来了",
+      "path": "segment_60_885-900s",
+      "chapter_start_seconds": 885,
+      "chapter_end_seconds": 900,
+      "global_start_seconds": 2445,
+      "global_end_seconds": 2460,
+      "source_ranges": [
+        [
+          538,
+          0,
+          10
+        ],
+        [
+          540,
+          0,
+          42
+        ],
+        [
+          542,
+          0,
+          16
+        ],
+        [
+          544,
+          0,
+          25
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "但…… 还是想回去。",
+          "line": 538,
+          "column_start": 1,
+          "column_end": 10,
+          "recording_id": "538:0-10",
+          "start": 0.2,
+          "end": 1.43,
+          "pace": 6.0,
+          "id": "C03S060-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "想回去吃楼下的烤串，想回去刷没看完的剧，想回去躺在自己的出租屋里，睡个没人催的懒觉。",
+          "line": 540,
+          "column_start": 1,
+          "column_end": 42,
+          "recording_id": "540:0-42",
+          "start": 1.43,
+          "end": 8.07,
+          "pace": 6.0,
+          "id": "C03S060-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我把啤酒喝光，空罐子扔进垃圾桶。",
+          "line": 542,
+          "column_start": 1,
+          "column_end": 16,
+          "recording_id": "542:0-16",
+          "start": 8.07,
+          "end": 10.59,
+          "pace": 6.0,
+          "id": "C03S060-D03"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "快了。规则摸得越来越清楚，总有一天能找到回去的路。",
+          "line": 544,
+          "column_start": 1,
+          "column_end": 25,
+          "recording_id": "544:0-25",
+          "start": 10.59,
+          "end": 14.55,
+          "pace": 6.0,
+          "id": "C03S060-D04"
+        }
+      ],
+      "spoken_characters": 80,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3420,
+      "previous_segment_ids": [
+        "C03S048",
+        "C03S049"
+      ],
+      "continuity": {
+        "in": "C03S059先收完「50mm老板靠门框保持上一段位置，肩自然放低，指尖慢转罐身，低声内心说完日常的变化」，用当前人物朝向、视线和道具归属接C03S060的「从门边侧脸缓近，第一处短联想用烤串炭火边缘与罐口亮点匹配，随即回到他手里的啤酒」。下一段在同侧轴进入新动作。",
+        "out": "C03S060先收完「从窄侧拉到店内宽景，门窗全闭、货架仍明晰，老板静等，袖缘有极小呼吸起伏」，用当前人物朝向、视线和道具归属接C03S061的「从窄侧拉到店内宽景，门窗全闭、货架仍明晰，老板静等，袖缘有极小呼吸起伏」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S061",
+      "title": "省了这些麻烦，还是想回去／烤串、没看完的剧、出租屋／闭着眼等子夜／熟悉的低嗡又来了／闭着眼等子夜／熟悉的低嗡又来了／熟悉的低嗡又来了／下一站，别太乱",
+      "path": "segment_61_900-915s",
+      "chapter_start_seconds": 900,
+      "chapter_end_seconds": 915,
+      "global_start_seconds": 2460,
+      "global_end_seconds": 2475,
+      "source_ranges": [
+        [
+          546,
+          0,
+          19
+        ],
+        [
+          548,
+          0,
+          21
+        ],
+        [
+          550,
+          0,
+          36
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我坐在收银台后面，闭上眼睛，静静等着。",
+          "line": 546,
+          "column_start": 1,
+          "column_end": 19,
+          "recording_id": "546:0-19",
+          "start": 0.2,
+          "end": 3.71,
+          "pace": 4.91,
+          "id": "C03S061-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "子时三刻刚过，店里的灯光突然开始剧烈闪烁。",
+          "line": 548,
+          "column_start": 1,
+          "column_end": 21,
+          "recording_id": "548:0-21",
+          "start": 3.71,
+          "end": 7.76,
+          "pace": 4.91,
+          "id": "C03S061-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "熟悉的眩晕感袭来，耳边是低沉的嗡嗡声，眼前的货架、收银台都开始变得模糊。",
+          "line": 550,
+          "column_start": 1,
+          "column_end": 36,
+          "recording_id": "550:0-54",
+          "start": 7.76,
+          "end": 14.55,
+          "pace": 4.91,
+          "id": "C03S061-D03"
+        }
+      ],
+      "spoken_characters": 67,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3343,
+      "previous_segment_ids": [
+        "C03S049",
+        "C03S050"
+      ],
+      "continuity": {
+        "in": "C03S060先收完「从窄侧拉到店内宽景，门窗全闭、货架仍明晰，老板静等，袖缘有极小呼吸起伏」，用当前人物朝向、视线和道具归属接C03S061的「从窄侧拉到店内宽景，门窗全闭、货架仍明晰，老板静等，袖缘有极小呼吸起伏」。下一段在同侧轴进入新动作。",
+        "out": "C03S061先收完「快速切到侧脸与攥台前的手，空间往画心收再松开，脸的神色从不适变成认出已发生」，用当前人物朝向、视线和道具归属接C03S062的「切紧台沿，老板双手扣住木沿，指节顺着颠簸逐渐发紧，保持台面坐姿和手的位置」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S062",
+      "title": "闭着眼等子夜／熟悉的低嗡又来了／熟悉的低嗡又来了／下一站，别太乱／熟悉的低嗡又来了／下一站，别太乱／睁眼先听到车马",
+      "path": "segment_62_915-930s",
+      "chapter_start_seconds": 915,
+      "chapter_end_seconds": 930,
+      "global_start_seconds": 2475,
+      "global_end_seconds": 2490,
+      "source_ranges": [
+        [
+          550,
+          36,
+          54
+        ],
+        [
+          552,
+          0,
+          3
+        ],
+        [
+          554,
+          0,
+          26
+        ],
+        [
+          556,
+          0,
+          13
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "空间像是被揉成了一团，又猛地舒展开。",
+          "line": 550,
+          "column_start": 37,
+          "column_end": 54,
+          "recording_id": "550:0-54",
+          "start": 0.2,
+          "end": 3.94,
+          "pace": 4.5,
+          "id": "C03S062-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "来了。",
+          "line": 552,
+          "column_start": 1,
+          "column_end": 3,
+          "recording_id": "552:0-3",
+          "start": 3.94,
+          "end": 4.5,
+          "pace": 4.5,
+          "id": "C03S062-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我抓紧了桌沿，心里默念：下一站，可别是太乱的地方啊。",
+          "line": 554,
+          "column_start": 1,
+          "column_end": 26,
+          "recording_id": "554:0-26",
+          "start": 4.5,
+          "end": 9.7,
+          "pace": 4.5,
+          "id": "C03S062-D03"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "白光猛地亮起，又瞬间暗下。",
+          "line": 556,
+          "column_start": 1,
+          "column_end": 13,
+          "recording_id": "556:0-13",
+          "start": 9.7,
+          "end": 12.33,
+          "pace": 4.5,
+          "id": "C03S062-D04"
+        }
+      ],
+      "spoken_characters": 51,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3322,
+      "previous_segment_ids": [
+        "C03S050",
+        "C03S051"
+      ],
+      "continuity": {
+        "in": "C03S061先收完「快速切到侧脸与攥台前的手，空间往画心收再松开，脸的神色从不适变成认出已发生」，用当前人物朝向、视线和道具归属接C03S062的「切紧台沿，老板双手扣住木沿，指节顺着颠簸逐渐发紧，保持台面坐姿和手的位置」。下一段在同侧轴进入新动作。",
+        "out": "C03S062先收完「白光亮一下达到遮住画面后立即落黑；尽量短，不在中间插别处人物或景色」，用当前人物朝向、视线和道具归属接C03S063的「白光亮一下达到遮住画面后立即落黑；尽量短，不在中间插别处人物或景色」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S063",
+      "title": "熟悉的低嗡又来了／下一站，别太乱／睁眼先听到车马／睁眼先听到车马／高髻与步摇穿过门前／从圆领袍看到宽街尽头",
+      "path": "segment_63_930-945s",
+      "chapter_start_seconds": 930,
+      "chapter_end_seconds": 945,
+      "global_start_seconds": 2490,
+      "global_end_seconds": 2505,
+      "source_ranges": [
+        [
+          558,
+          0,
+          85
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "等我再睁开眼的时候，耳边已经没有了打更声，取而代之的是隐约的马蹄声、车轮声，还有此起彼伏的叫卖声。空气里飘着尘土、胭脂、烤饼和淡淡的香料味，比苏州的空气更热闹，也更厚重。",
+          "line": 558,
+          "column_start": 1,
+          "column_end": 85,
+          "recording_id": "558:0-85",
+          "start": 0.2,
+          "end": 14.55,
+          "pace": 5.47,
+          "id": "C03S063-D01"
+        }
+      ],
+      "spoken_characters": 75,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3549,
+      "previous_segment_ids": [
+        "C03S051",
+        "C03S052"
+      ],
+      "continuity": {
+        "in": "C03S062先收完「白光亮一下达到遮住画面后立即落黑；尽量短，不在中间插别处人物或景色」，用当前人物朝向、视线和道具归属接C03S063的「白光亮一下达到遮住画面后立即落黑；尽量短，不在中间插别处人物或景色」。下一段在同侧轴进入新动作。",
+        "out": "C03S063先收完「镜头随主角抬头稍向门推，窄景已有烤饼摊的蒸汽和人群衣边；主角的脸停在能视见门外的位置」，用当前人物朝向、视线和道具归属接C03S064的「镜头随主角抬头稍向门推，窄景已有烤饼摊的蒸汽和人群衣边；主角的脸停在能视见门外的位置」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S064",
+      "title": "睁眼先听到车马／高髻与步摇穿过门前／从圆领袍看到宽街尽头／高髻与步摇穿过门前／从圆领袍看到宽街尽头／从圆领袍看到宽街尽头／城楼上两个字：长安",
+      "path": "segment_64_945-960s",
+      "chapter_start_seconds": 945,
+      "chapter_end_seconds": 960,
+      "global_start_seconds": 2505,
+      "global_end_seconds": 2520,
+      "source_ranges": [
+        [
+          560,
+          0,
+          8
+        ],
+        [
+          562,
+          0,
+          68
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我抬头看向门外。",
+          "line": 560,
+          "column_start": 1,
+          "column_end": 8,
+          "recording_id": "560:0-8",
+          "start": 0.2,
+          "end": 1.75,
+          "pace": 4.89,
+          "id": "C03S064-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "街上车水马龙，女子们穿着艳丽的齐胸襦裙，头上戴着高高的花钗与步摇，摇摇晃晃走过；男子们穿着圆领袍，腰间挂着玉佩、蹀躞带，牵着马擦肩而过。",
+          "line": 562,
+          "column_start": 1,
+          "column_end": 68,
+          "recording_id": "562:0-102",
+          "start": 1.75,
+          "end": 14.55,
+          "pace": 4.89,
+          "id": "C03S064-D02"
+        }
+      ],
+      "spoken_characters": 67,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3491,
+      "previous_segment_ids": [
+        "C03S052",
+        "C03S053"
+      ],
+      "continuity": {
+        "in": "C03S063先收完「镜头随主角抬头稍向门推，窄景已有烤饼摊的蒸汽和人群衣边；主角的脸停在能视见门外的位置」，用当前人物朝向、视线和道具归属接C03S064的「镜头随主角抬头稍向门推，窄景已有烤饼摊的蒸汽和人群衣边；主角的脸停在能视见门外的位置」。下一段在同侧轴进入新动作。",
+        "out": "C03S064先收完「往街心的宽景轻推，远处城楼压在天空下，近车从画侧离开，视线能一路走到城楼匾额」，用当前人物朝向、视线和道具归属接C03S065的「往街心的宽景轻推，远处城楼压在天空下，近车从画侧离开，视线能一路走到城楼匾额」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S065",
+      "title": "高髻与步摇穿过门前／从圆领袍看到宽街尽头／从圆领袍看到宽街尽头／城楼上两个字：长安／从圆领袍看到宽街尽头／城楼上两个字：长安／林记奇珍铺／第一位长安客人会是谁",
+      "path": "segment_65_960-975s",
+      "chapter_start_seconds": 960,
+      "chapter_end_seconds": 975,
+      "global_start_seconds": 2520,
+      "global_end_seconds": 2535,
+      "source_ranges": [
+        [
+          562,
+          68,
+          102
+        ],
+        [
+          564,
+          0,
+          34
+        ],
+        [
+          566,
+          0,
+          7
+        ],
+        [
+          568,
+          0,
+          15
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "远处的街道宽阔得能并行十几辆马车，行道树整整齐齐，尽头是巍峨的城楼。",
+          "line": 562,
+          "column_start": 69,
+          "column_end": 102,
+          "recording_id": "562:0-102",
+          "start": 0.2,
+          "end": 6.07,
+          "pace": 5.51,
+          "id": "C03S065-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "城楼上挂着一块巨大的黑底金字匾额，隔着老远都能看清那两个端庄的大字：",
+          "line": 564,
+          "column_start": 1,
+          "column_end": 34,
+          "recording_id": "564:0-34",
+          "start": 6.07,
+          "end": 12.01,
+          "pace": 5.51,
+          "id": "C03S065-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我挑了挑眉，忍不住吹了声口哨。",
+          "line": 568,
+          "column_start": 1,
+          "column_end": 15,
+          "recording_id": "568:0-15",
+          "start": 12.01,
+          "end": 14.55,
+          "pace": 5.51,
+          "id": "C03S065-D03"
+        }
+      ],
+      "spoken_characters": 76,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3425,
+      "previous_segment_ids": [
+        "C03S053",
+        "C03S054"
+      ],
+      "continuity": {
+        "in": "C03S064先收完「往街心的宽景轻推，远处城楼压在天空下，近车从画侧离开，视线能一路走到城楼匾额」，用当前人物朝向、视线和道具归属接C03S065的「往街心的宽景轻推，远处城楼压在天空下，近车从画侧离开，视线能一路走到城楼匾额」。下一段在同侧轴进入新动作。",
+        "out": "C03S065先收完「切老板半身，他挑眉吹一个短口哨，眼沿城楼收回一点，依次听原内心两短句」，用当前人物朝向、视线和道具归属接C03S066的「切老板半身，他挑眉吹一个短口哨，眼沿城楼收回一点，依次听原内心两短句」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S066",
+      "title": "从圆领袍看到宽街尽头／城楼上两个字：长安／林记奇珍铺／第一位长安客人会是谁／林记奇珍铺／第一位长安客人会是谁／第一位长安客人会是谁",
+      "path": "segment_66_975-990s",
+      "chapter_start_seconds": 975,
+      "chapter_end_seconds": 990,
+      "global_start_seconds": 2535,
+      "global_end_seconds": 2550,
+      "source_ranges": [
+        [
+          570,
+          0,
+          6
+        ],
+        [
+          572,
+          0,
+          10
+        ],
+        [
+          574,
+          0,
+          45
+        ],
+        [
+          576,
+          0,
+          7
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "哟，盛唐啊。",
+          "line": 570,
+          "column_start": 1,
+          "column_end": 6,
+          "recording_id": "570:0-6",
+          "start": 0.2,
+          "end": 1.27,
+          "pace": 4.5,
+          "id": "C03S066-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "这下，可真有得玩了。",
+          "line": 572,
+          "column_start": 1,
+          "column_end": 10,
+          "recording_id": "572:0-10",
+          "start": 1.27,
+          "end": 3.23,
+          "pace": 4.5,
+          "id": "C03S066-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我低头看了眼柜台上的木招牌，原本的 “林记杂货” 四个字，已经悄悄变成了 “林记奇珍铺”。",
+          "line": 574,
+          "column_start": 1,
+          "column_end": 45,
+          "recording_id": "574:0-45",
+          "start": 3.23,
+          "end": 11.26,
+          "pace": 4.5,
+          "id": "C03S066-D03"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "得，入乡随俗。",
+          "line": 576,
+          "column_start": 1,
+          "column_end": 7,
+          "recording_id": "576:0-7",
+          "start": 11.26,
+          "end": 12.55,
+          "pace": 4.5,
+          "id": "C03S066-D04"
+        }
+      ],
+      "spoken_characters": 52,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3435,
+      "previous_segment_ids": [
+        "C03S054",
+        "C03S055"
+      ],
+      "continuity": {
+        "in": "C03S065先收完「切老板半身，他挑眉吹一个短口哨，眼沿城楼收回一点，依次听原内心两短句」，用当前人物朝向、视线和道具归属接C03S066的「切老板半身，他挑眉吹一个短口哨，眼沿城楼收回一点，依次听原内心两短句」。下一段在同侧轴进入新动作。",
+        "out": "C03S066先收完「85mm俯近，牌上是「林记奇珍铺」；用台面同角度的一闪短回想带过原牌「林记杂货」，回到新字。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S067的「85mm俯近，牌上是「林记奇珍铺」；用台面同角度的一闪短回想带过原牌「林记杂货」，回到新字。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。"
+      }
+    },
+    {
+      "id": "C03S067",
+      "title": "林记奇珍铺／第一位长安客人会是谁／第一位长安客人会是谁",
+      "path": "segment_67_990-1005s",
+      "chapter_start_seconds": 990,
+      "chapter_end_seconds": 1005,
+      "global_start_seconds": 2550,
+      "global_end_seconds": 2565,
+      "source_ranges": [
+        [
+          578,
+          0,
+          18
+        ],
+        [
+          580,
+          0,
+          42
+        ],
+        [
+          582,
+          0,
+          20
+        ]
+      ],
+      "audio": [
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "我伸了个懒腰，抓起抹布擦了擦收银台。",
+          "line": 578,
+          "column_start": 1,
+          "column_end": 18,
+          "recording_id": "578:0-18",
+          "start": 0.2,
+          "end": 3.71,
+          "pace": 4.81,
+          "id": "C03S067-D01"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "长安，大唐。公主、权贵、胡商、诗人…… 想想就知道，这地方的生意，肯定比苏州还好做。",
+          "line": 580,
+          "column_start": 1,
+          "column_end": 42,
+          "recording_id": "580:0-42",
+          "start": 3.71,
+          "end": 10.77,
+          "pace": 4.81,
+          "id": "C03S067-D02"
+        },
+        {
+          "role": "story",
+          "channel": "林默／第一人称旁白或内心",
+          "text": "就是不知道，第一个走进店里的，会是谁呢？",
+          "line": 582,
+          "column_start": 1,
+          "column_end": 20,
+          "recording_id": "582:0-20",
+          "start": 10.77,
+          "end": 14.55,
+          "pace": 4.81,
+          "id": "C03S067-D03"
+        }
+      ],
+      "spoken_characters": 64,
+      "shot_count": 4,
+      "prompt_characters_excluding_whitespace": 3391,
+      "previous_segment_ids": [
+        "C03S055"
+      ],
+      "continuity": {
+        "in": "C03S066先收完「85mm俯近，牌上是「林记奇珍铺」；用台面同角度的一闪短回想带过原牌「林记杂货」，回到新字。按这拍先后转移重心和道具」，用当前人物朝向、视线和道具归属接C03S067的「85mm俯近，牌上是「林记奇珍铺」；用台面同角度的一闪短回想带过原牌「林记杂货」，回到新字。按这拍先后转移重心和道具」。下一段在同侧轴进入新动作。",
+        "out": "C03S067末句收完，落在「整理动作末端到可接状态。切在第一位客人出现之前，停于附件最后一句」。按原文转场到盛唐长安西市东北角・林记奇珍铺，以「柜台到门边用一条低平的移镜，先交代林默被外间气味引过去」起镜，光向和环境声随场景切换。"
+      }
+    }
+  ]
+}

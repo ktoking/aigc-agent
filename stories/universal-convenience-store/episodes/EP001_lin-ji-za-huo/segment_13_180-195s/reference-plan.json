@@ -1,0 +1,140 @@
+{
+  "segment": "C01S013",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 0.76,
+      "image_path": "frames/c01s019-mid-frame.png",
+      "prompt": "frames/source-notes/c01s019-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "6e63af6cffc0e97623af1e2231ad40d974e1b098b013ff82a9e92db6ece7cd41",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S019",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_19_270-285s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 3 is continuity for the thin floral-water glass bottle if it is visible there. Do not copy its framing or background figures.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. 50mm eye-level two-plane medium close-up in the modern aisle. Same pink noblewoman opens her eyes slightly and asks a quick eager question towards off-axis Lin whose dark teal sleeve or shoulder is near edge left. Keep right palm hovering by her chest; the same slender pale-green glass floral-water bottle is still standing on the shelving to her left. No money, product transfer or extra people. Soft shelf gradients and neutral flat LED lighting.",
+          "references": [
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_19_270-285s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-89791603-e134-441f-96b9-fd0cf09aaf67.png"
+        }
+      },
+      "previous_segment": "C01S011",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_11_150-165s/frames/c01s019-mid-frame.png",
+      "action": "鼻尖轻动后她站向店主询问。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 4.9,
+      "image_path": "frames/c01s019-last-frame.png",
+      "prompt": "frames/source-notes/c01s019-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "8483c16dfefd67b9fc325825ee0f05d2c85607a95cc3375938458645fd3c429e",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S019",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_19_270-285s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 4 is continuity for the thin floral-water glass bottle if it is visible there. Do not copy its framing or background figures.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 50mm from Lin's side in same aisle. Lin's exact dark teal sleeve and one natural hand arrive at the shelf. His fingers begin closing around the body of the single slender faceted pale green glass floral water bottle still in the bay; the bottle's off-white screw cap is still closed. Pink-clad woman watches from one step back, with her empty hands visible. Focus in midground where hand contacts glass. No act of passing it yet, no silver or snack packs in anyone's hand.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_19_270-285s/frames/mid-frame.png"
+          ],
+          "source_filename": "exec-2aa8329f-74d4-4180-bfb1-c9c4a4b100b7.png"
+        }
+      },
+      "previous_segment": "C01S012",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_12_165-180s/frames/c01s019-last-frame.png",
+      "action": "老板伸手握瓶身。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 5.25,
+      "image_path": "frames/c01s020-first-frame.png",
+      "prompt": "frames/source-notes/c01s020-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "aa330ae222e07bc5f944c2d61d8c3fb90a7c4b8ddacd87786f99a28c0bd9beed",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S020",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_20_285-300s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. 50mm over pink shoulder into aisle, Lin holds the slender faceted clear glass bottle of light-green floral water upright near chest height, one hand steady around glass body, fingers of the other just starting to turn the pale off-white screw cap. Exact shop outfit. Camera sees Lin's composed face, two distinct wrist positions, modern shelf. No extra hands, no blue bottle, no goods besides this single bottle in hand.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-0926c464-dc26-4c8f-904b-30155d608f33.png"
+        }
+      },
+      "previous_segment": "C01S012",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_12_165-180s/frames/c01s020-first-frame.png",
+      "action": "林默手指转开盖扣。",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 11.36,
+      "image_path": "frames/c01s020-mid-frame.png",
+      "prompt": "frames/source-notes/c01s020-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "f8ccc9a3af2d0d21bce7f60ae25c29d83078d1083c5d3612f2985b602c234b91",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S020",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_20_285-300s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is the same adult Ming customer in pale muted pink silk with an unobtrusive red hair ribbon. Use only the visible fraction specified.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 4 is continuity for the thin floral-water glass bottle if it is visible there. Do not copy its framing or background figures.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. If explicitly shown in this frame, first-visit attendants number exactly two: a plain gray-olive-coded maid and a plain slate-blue-coded maid. A close or insert frame can omit them. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. 75mm hands-and-glass detail of the one passing action, gray modern shelf softly behind. The open tall slender faceted glass floral-water bottle, pale-green liquid, tiny unreadable cream paper label, mouth bare, passes from Lin's dark teal cuff at left into pink lady's fingers at right. Hands offset left and right, open space between fingers in naturally plausible grip. Her hand supports lower glass, his releases the neck. Off-white cap held by Lin's other hand if in crop. One bottle, no spilling, no dropper, no sniff or application yet.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_15_210-225s/frames/last-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_20_285-300s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-9fa4d452-b5d7-4b69-9839-7b1d401ca60b.png"
+        }
+      },
+      "previous_segment": "C01S012",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_12_165-180s/frames/c01s020-mid-frame.png",
+      "action": "粉裙在玻璃标识的同一侧接过。",
+      "order": 4,
+      "input_order": 4
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s019-mid-frame.png",
+    "frames/c01s019-last-frame.png",
+    "frames/c01s020-first-frame.png",
+    "frames/c01s020-mid-frame.png"
+  ]
+}

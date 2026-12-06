@@ -1,0 +1,125 @@
+{
+  "segment": "C01S007",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 1.96,
+      "image_path": "frames/c01s010-mid-frame.png",
+      "prompt": "frames/source-notes/c01s010-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "02636ad633d067776a38949ec572fd23f5c303562d34aeb1465a27af7cbc0e2b",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S010",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_10_135-150s/frames/mid-frame.png"
+      },
+      "previous_segment": "C01S006",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_06_75-90s/frames/c01s010-mid-frame.png",
+      "action": "升至半身，林默略微转肩并扫视货架、后仓与店门，站姿跟在现代熬夜那次同一人。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 5.01,
+      "image_path": "frames/c01s010-last-frame.png",
+      "prompt": "frames/source-notes/c01s010-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "ad2537629404a8c3a6cb87b3727d657c81bd1d48c155fd5ba56b14ff4d4c3ffb",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S010",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_10_135-150s/frames/last-frame.png"
+      },
+      "previous_segment": "C01S006",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_06_75-90s/frames/c01s010-last-frame.png",
+      "action": "续住「升至半身，林默略微转肩并扫视货架、后仓与店门，站姿跟在现代熬夜那次同一人」的空间位置。接完成后的重心，手或视线继续落定。留出下一段进画方向和商品所在位置。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 5.01,
+      "image_path": "frames/c01s011-first-frame.png",
+      "prompt": "frames/source-notes/c01s011-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "cec7374a7a8416ddb781474e08f5a3f5323938751007749c87ee940c79643c96",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S011",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_11_150-165s/frames/first-frame.png"
+      },
+      "previous_segment": "C01S006",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_06_75-90s/frames/c01s011-first-frame.png",
+      "action": "相机从柜沿预留给空位置，店主把手撑在能继续做生意的位置，看门外的时间更久一点。",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 10.91,
+      "image_path": "frames/c01s011-mid-frame.png",
+      "prompt": "frames/source-notes/c01s011-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "21c0a0b40023151aeb3b5d4a7eaf9c0e869af33677d8b0744721d2a2ddd77cd6",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S011",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_11_150-165s/frames/mid-frame.png"
+      },
+      "previous_segment": "C01S007",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_07_90-105s/frames/c01s011-mid-frame.png",
+      "action": "台边斜俯今天的零钱，纸和几枚银子处在两个光区，林默用指腹将银子推齐。",
+      "order": 4,
+      "input_order": 4
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 14.8,
+      "image_path": "frames/c01s011-last-frame.png",
+      "prompt": "frames/source-notes/c01s011-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "5649731e0a893e6449f1e0e31b942f0da1dc2d7f31fb6da4f772457f2d15f039",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S011",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_11_150-165s/frames/last-frame.png"
+      },
+      "previous_segment": "C01S007",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_07_90-105s/frames/c01s011-last-frame.png",
+      "action": "横移到半箱盐汽水、已经售掉一部分的红烧牛肉面排场；不在架上虚构二十包都是存货。",
+      "order": 5,
+      "input_order": 5
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s010-mid-frame.png",
+    "frames/c01s010-last-frame.png",
+    "frames/c01s011-first-frame.png",
+    "frames/c01s011-mid-frame.png",
+    "frames/c01s011-last-frame.png"
+  ]
+}

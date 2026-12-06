@@ -1,0 +1,82 @@
+{
+  "source": {
+    "path": "source/original-script.txt",
+    "sha256": "34580259fa7985077a71251c6aa76e45f863a7a6bc91860ec1ecb01ee7617e9d",
+    "chapter_count": 7,
+    "body_line_count": 543
+  },
+  "aspect_ratio": "16:9",
+  "segment_seconds": 15,
+  "segment_count": 319,
+  "total_seconds": 4785,
+  "episodes": [
+    {
+      "chapter": 1,
+      "title": "第一章 林记杂货",
+      "path": "EP001_lin-ji-za-huo",
+      "segment_count": 43,
+      "start": 0,
+      "end": 645
+    },
+    {
+      "chapter": 2,
+      "title": "第二章 仙火与倭乱夜",
+      "path": "EP002_immortal-flame",
+      "segment_count": 61,
+      "start": 645,
+      "end": 1560
+    },
+    {
+      "chapter": 3,
+      "title": "第三章 清货日与跳转时",
+      "path": "EP003_last-day-in-suzhou",
+      "segment_count": 67,
+      "start": 1560,
+      "end": 2565
+    },
+    {
+      "chapter": 4,
+      "title": "第四章 西市开张",
+      "path": "EP004_west-market-opens",
+      "segment_count": 32,
+      "start": 2565,
+      "end": 3045
+    },
+    {
+      "chapter": 5,
+      "title": "第五章 贵女登门",
+      "path": "EP005_princess-visits",
+      "segment_count": 37,
+      "start": 3045,
+      "end": 3600
+    },
+    {
+      "chapter": 6,
+      "title": "第六章 玄寂僧与宫市使",
+      "path": "EP006_monk-and-palace",
+      "segment_count": 44,
+      "start": 3600,
+      "end": 4260
+    },
+    {
+      "chapter": 7,
+      "title": "第七章 雨中小风波",
+      "path": "EP007_rain-at-the-door",
+      "segment_count": 35,
+      "start": 4260,
+      "end": 4785
+    }
+  ],
+  "previous_segment_count": 268,
+  "spoken_characters_sum": 20074,
+  "minimum_spoken_characters": 27,
+  "maximum_spoken_characters": 80,
+  "version": "sentence-continuity-segment-05",
+  "image_inventory": {
+    "ready_segments": 26,
+    "ready_images": 113,
+    "alternate_images": 7,
+    "pending_images": 878
+  },
+  "unchanged_opening_segments": 4
+}

@@ -1,0 +1,146 @@
+{
+  "segment": "C01S005",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 0.0,
+      "image_path": "frames/c01s008-first-frame.png",
+      "prompt": "frames/source-notes/c01s008-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "1491cc2342af54739bf8c367f572e3ee013dc455b046782b563167eaf64546b8",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S008",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/first-frame.png"
+      },
+      "previous_segment": "C01S005",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_05_60-75s/frames/c01s008-first-frame.png",
+      "action": "移过一排零食，某一个实在的空隔露出层板后缘，旁边仍有正常进深。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 7.4,
+      "image_path": "frames/c01s008-mid-frame.png",
+      "prompt": "frames/source-notes/c01s008-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "e8caffa2d1f48d4d1b91f353124ce380f2ec4f34d91cdfe138c2738391587883",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S008",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/mid-frame.png"
+      },
+      "previous_segment": "C01S005",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_05_60-75s/frames/c01s008-mid-frame.png",
+      "action": "短切已交换银钱的柜台，再回同格看补好画面，旁列塑料与包装的反光在空位变厚时才出现。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 10.27,
+      "image_path": "frames/c01s008-last-frame.png",
+      "prompt": "frames/source-notes/c01s008-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "fe8a5fc315374e40aba087123d904d3f63eaf942a31d53fa8e8f482d3dece827",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S008",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_08_105-120s/frames/last-frame.png"
+      },
+      "previous_segment": "C01S005",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_05_60-75s/frames/c01s008-last-frame.png",
+      "action": "退回林默视线，停在相同空格附近，新出现的货只给见格斗以外的日常反应。",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 11.51,
+      "image_path": "frames/c01s009-first-frame.png",
+      "prompt": "frames/source-notes/c01s009-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "d78f29cae0b6e3df943d3bd5bb9d2ee2b2d273c2040b9fe433eb5e504bfc7ce8",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S009",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_09_120-135s/frames/first-frame.png"
+      },
+      "previous_segment": "C01S005",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_05_60-75s/frames/c01s009-first-frame.png",
+      "action": "斜俯同一柜台，纹理不同的银、金与铜稳在店内，画外的古董字画模糊停在另一侧。",
+      "order": 4,
+      "input_order": 4
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 14.8,
+      "image_path": "frames/c01s009-last-frame.png",
+      "prompt": "frames/source-notes/c01s009-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "847f2ee5d7c7220b60c8f11a1a480be12cd2fb5537c6d6986388b8898ef73cfe",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S009",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_09_120-135s/frames/last-frame.png"
+      },
+      "previous_segment": "C01S006",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_06_75-90s/frames/c01s009-last-frame.png",
+      "action": "接「近景过一次真钱的落点，竖框把室内中性光和外头暖白墙同时分层」已经发生后的状态。表演延伸到眼线去向、握紧或释放、脚位稳定与道具归属，保留当前机位的继续动作。在同一个动作末端改看对象的状态…",
+      "order": 5,
+      "input_order": 5
+    }
+  ],
+  "alternate_references": [
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 13.36,
+      "image_path": "frames/alternate/c01s009-mid-frame.png",
+      "prompt": "frames/source-notes/c01s009-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "5453f9342cf3a4eda0b44cc2940aa5d97ce8d10fbfaebbd17d87d35211d0d9e2",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S009",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_09_120-135s/frames/mid-frame.png"
+      },
+      "previous_segment": "C01S006",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_06_75-90s/frames/c01s009-mid-frame.png",
+      "action": "近景过一次真钱的落点，竖框把室内中性光和外头暖白墙同时分层。"
+    }
+  ],
+  "ready_image_paths": [
+    "frames/c01s008-first-frame.png",
+    "frames/c01s008-mid-frame.png",
+    "frames/c01s008-last-frame.png",
+    "frames/c01s009-first-frame.png",
+    "frames/c01s009-last-frame.png"
+  ]
+}

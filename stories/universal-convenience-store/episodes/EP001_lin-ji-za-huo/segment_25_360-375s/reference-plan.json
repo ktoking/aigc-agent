@@ -1,0 +1,203 @@
+{
+  "segment": "C01S025",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 0.93,
+      "image_path": "frames/c01s036-mid-frame.png",
+      "prompt": "frames/source-notes/c01s036-mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "5e35e962f49b0de5bc93988899cf0b221fbb66cebc01da1ef8404dcd0bfc3b84",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S036",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_36_525-540s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 4 is the established current props and lighting, especially the thermos if visible. Do not copy shot framing.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. 50mm eye-level reverse close medium on Zhang Smith in the same spot. His broad face pauses, chin pulls back a little in surprise on hearing recognition, then he asks how Lin knows. No exaggerated animation, apron shoulder naturally draped, short beard and charcoal headwrap exact. Lin's dark shoulder soft in frame, hands relaxed.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_36_525-540s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-30e0f797-e7f0-4680-82f3-bc46cff6d937.png"
+        }
+      },
+      "previous_segment": "C01S022",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_22_315-330s/frames/c01s036-mid-frame.png",
+      "action": "局部读真实口型和眼角收紧。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 3.29,
+      "image_path": "frames/c01s036-last-frame.png",
+      "prompt": "frames/source-notes/c01s036-last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "27ca21d513d3cfb6c9f3827bf354a46ee65c291811fac83ff0adf90f2c698af0",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S036",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_36_525-540s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 3 is the established current props and lighting, especially the thermos if visible. Do not copy shot framing.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 35mm low medium near counter edge for a future steam match. Focus on fine upward thread of faint real vapor from the same 21-cm brushed silver flask upright on steel checkout, narrow cap on counter beside it, faces farther out-of-focus, Lin steady and Zhang paused. Neutral indoor LEDs, no ritual or energy VFX.",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_36_525-540s/frames/mid-frame.png"
+          ],
+          "source_filename": "exec-d0e5ca54-9f6d-4a91-bd25-126c0850c2a7.png"
+        }
+      },
+      "previous_segment": "C01S022",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_22_315-330s/frames/c01s036-last-frame.png",
+      "action": "现时台上一缕杯气。",
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 3.63,
+      "image_path": "frames/c01s037-first-frame.png",
+      "prompt": "frames/source-notes/c01s037-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "56032fdd0052afd20bfc73eeb84ebaaf8ee0c93d7265f69e950975fc38fb0af2",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S037",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_37_540-555s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Lin Mo's same reserved face, short black hair and dark teal outfit. Use only the visible fraction specified.\nReference 2 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 3 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nReference 4 is the established current props and lighting, especially the thermos if visible. Do not copy shot framing.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. Present timeline. 45mm counter-level near close; open brushed-silver thermos lip and a tiny pale backlit wisp centered over the store counter, matching previous steam but with lower frame and shallower field. Lin and Zhang's brown shoulder merely soft edges. No other person, no noodles yet.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_36_525-540s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-609851f1-3d70-4555-a58c-0ae565850b15.png"
+        }
+      },
+      "previous_segment": "C01S022",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_22_315-330s/frames/c01s037-first-frame.png",
+      "action": "现时台上一缕杯气。",
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "徒弟吃泡面回忆",
+      "time_seconds": 13.01,
+      "image_path": "frames/apprentice-flashback.png",
+      "prompt": "apprentice-flashback.md",
+      "status": "PENDING_IMAGE",
+      "order": 4
+    }
+  ],
+  "alternate_references": [
+    {
+      "role": "苏州府阊门・林记杂货／动作转折帧",
+      "time_seconds": 9.43,
+      "image_path": "frames/alternate/c01s037-mid-frame.png",
+      "prompt": "frames/source-notes/c01s037-mid-frame.md",
+      "status": "REVIEW",
+      "width": 1664,
+      "height": 936,
+      "sha256": "216b1622486ae3ebe71dcc5de58db5083eb67b111bf6e0a006908ae0d4d64d83",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S037",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_37_540-555s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 8.5s. Recent memory with daylight from the same Ming shop entrance. 50mm tight scene on pale thin steam now rising from a factory paper instant-noodle cup already opened, red and cream colors, no readable brand, block of hydrated noodles and bamboo chopsticks. The bowl sits on small bench/table beside the inside wall, LED remains present. A young ADULT smith apprentice in ash-brown plain Ming work tunic seen through soft upper field. Do not show Zhang Smith or thermos in this flashback.",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-51224c56-9930-47f6-8802-a8246534bafa.png"
+        }
+      },
+      "previous_segment": "C01S022",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_22_315-330s/frames/alternate/c01s037-mid-frame.png",
+      "action": "接「以蒸汽匹配到从前的泡面碗」已经发生后的状态。表演延伸到眼线去向、握紧或释放、脚位稳定与道具归属，保留当前机位的继续动作。在同一个动作末端改看对象的状态或当事人反应，最终保持身体朝向与物…",
+      "review_note": "回忆镜头中的人物造型接近林默，待改为张铁匠徒弟。"
+    },
+    {
+      "role": "苏州府阊门・林记杂货／尾帧",
+      "time_seconds": 12.84,
+      "image_path": "frames/alternate/c01s037-last-frame.png",
+      "prompt": "frames/source-notes/c01s037-last-frame.md",
+      "status": "REVIEW",
+      "width": 1664,
+      "height": 936,
+      "sha256": "82cabe9ab0342b7d9d2bf82735771cff4059a2da13a7c0101bf21f0024e38eaa",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S037",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_37_540-555s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 14.8s. 55mm mid close from inside shop looking along wall past gray modern shelf. The same new young adult apprentice, 20-ish, lean face in plain ash-brown distinct from stocky Zhang's clothes, sits at shop's simple indoor bench, speaking absently while lifting chopsticks a little above modern red-and-cream paper noodle cup. No other character needed. Scattered daylight induces the impression of a different day, no steam flood or memory split. Historically plausible apprentice clothes inside modern shop.",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-7066771b-0868-4d12-94b0-6352b1713f93.png"
+        }
+      },
+      "previous_segment": "C01S022",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_22_315-330s/frames/alternate/c01s037-last-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「此前一名成年年轻匠人坐着边吃边比划，具体原声用林默第一人称转述」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作…",
+      "review_note": "回忆镜头错用了林默的造型，待改为张铁匠徒弟。"
+    },
+    {
+      "role": "苏州府阊门・林记杂货／首帧",
+      "time_seconds": 13.01,
+      "image_path": "frames/alternate/c01s038-first-frame.png",
+      "prompt": "frames/source-notes/c01s038-first-frame.md",
+      "status": "REVIEW",
+      "width": 1664,
+      "height": 936,
+      "sha256": "88fb861fcc389204ca46de8b626b75749e76f990dead1570aeca1f5ee1e2485e",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S038",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_38_555-570s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Reference 1 is Zhang Smith identical face, dark cloth headwrap, asymmetrical brown work clothing and hammer holster. Do not transfer any other subjects, poses or the studio setting.\nReference 2 is the established modern interior and story continuity. Study fixtures and costuming only. Build a fresh view following the camera below. Crop out anyone not called for.\nIndependent, single landscape movie frame for an original animated film. Frame aspect 16:9. Semi-realistic cinematic 3D CG with adult subtly stylized faces, recognizable forms and physically plausible materials. No collage, repeated character, caption, letters floating in the shot, guide or watermark. Modern store consists of a solid rectangular modern interior with no open wall, windows and historic street visible only where the specified camera can plausibly face the far wooden doorway. Action and item possession have to match exactly the point in time. Use shot geometry below as primary.\nScene specification: 0s. Continuation of recent memory. 50mm side over table looking toward seated 20-year-old slim ash-brown Ming smith apprentice. Lean adult face grimaces as he recalls the cost and tips two chopsticks slightly toward opened red-and-cream paper noodle cup, washed daylight. Modern steel shelf behind one side, no customers, no elder Zhang on screen.",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_01_00-15s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-dff449f6-7931-43a5-9b18-bb6511be9ad2.png"
+        }
+      },
+      "previous_segment": "C01S023",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_23_330-345s/frames/alternate/c01s038-first-frame.png",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「此前一名成年年轻匠人坐着边吃边比划，具体原声用林默第一人称转述」，这一镜读身体重心的移动，不重新起势。继续前拍同一动作…",
+      "review_note": "回忆镜头错用了林默的造型，待改为张铁匠徒弟。"
+    }
+  ],
+  "ready_image_paths": [
+    "frames/c01s036-mid-frame.png",
+    "frames/c01s036-last-frame.png",
+    "frames/c01s037-first-frame.png"
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "segment": "C01S006",
+  "format": "16:9",
+  "duration_seconds": 15,
+  "references": [
+    {
+      "role": "客人离店过肩",
+      "time_seconds": 3.14,
+      "image_path": "frames/c01s010-first-frame.png",
+      "prompt": "frames/source-notes/c01s010-first-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "342b0060d5060d21ba97525d8d05d1e8a0569da041beb56d18cb12bf20fcf447",
+      "provider": "ImageGen",
+      "origin": {
+        "segment": "C01S010",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP001_lin-ji-za-huo/segment_10_135-150s/frames/first-frame.png"
+      },
+      "previous_segment": "C01S006",
+      "previous_image_path": "episodes/EP001_lin-ji-za-huo/segment_06_75-90s/frames/alternate/c01s010-first-frame.png",
+      "action": "过肩望出门，匿名旧客沿巷向远处走，店中较明亮，店招被门沿自然遮去一半。",
+      "order": 1,
+      "input_order": 1
+    },
+    {
+      "role": "回望巷口",
+      "time_seconds": 5.8,
+      "image_path": "frames/look-back-frame.png",
+      "prompt": "look-back-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "2f7a722572ca1fb88dfc955afd83e44536af22d8c740af48fd7e780cda52f476",
+      "provider": "ImageGen",
+      "action": "同一位灰褐衣客人走过街角后回头，右肩仍背麻布包，左手扶住露出红纸包一角的小布袋。",
+      "generation": {
+        "source_filename": "exec-7ec21a42-c42a-4f98-b328-849c21214154.png",
+        "prompt": "Single continuous cinematic 16:9 film still, C01S006 L02 at 5.8 seconds. Semi-realistic cinematic Chinese 3D anime CG, authentic material and restrained expressions. Reference image 1 is the outgoing Ming visitor, the middle-distance man facing away in the center of the outdoor lane, with a small black topknot, dark warm gray plain wrap jacket cinched with a slate sash, gray leggings, and a pale coarse flax bundle over his right shoulder. Continue that man's wardrobe and period, not the modern clerk in the image. A few hours later the same adult customer is two corners away on a clean Ming Suzhou flagstone street beside a white plaster wall and gray tiles. 50 mm waist-up to thigh three-quarter side camera, foreground left a soft edge of plaster, diagonal row of modest tiles and passers farther back right. He has stopped halfway through a step going camera right, looks back over his left shoulder uncertainly, mouth closed, weight still on the lead leg. His left hand has lightly pulled up the folded opening of the small flax parcel in front of his left hip, showing at most a sliver of a muted brick-red rectangular sealed grocery packet. Right shoulder still bears the same larger flax bundle. Clean warm slanted side daylight with a modest shift in shadow direction, darker eave on the wall. Street is physically distant from the convenience shop. No clerk, no modern building, no shop sign, no panels, magic effects, subtitles, logos, words, or watermark. Different camera angle and scale from reference. The scene is a single frame.",
+        "references": [
+          "c01s010-first-frame.png"
+        ]
+      },
+      "order": 2,
+      "input_order": 2
+    },
+    {
+      "role": "确认买过的东西",
+      "time_seconds": 8.5,
+      "image_path": "frames/mid-frame.png",
+      "prompt": "mid-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "a6e853fa0d92bc3b521b3c9ae9f38880b3d9c95df0be10ff22d3e3ff3e6cb7d1",
+      "provider": "ImageGen",
+      "action": "75mm 腰间特写。客人从同一小布袋提起红纸细绳包裹，包裹底部还在袋里。",
+      "generation": {
+        "source_filename": "exec-3199efdc-fa06-4b19-b739-4b67c85ea7b7.png",
+        "prompt": "C01S006 L03 at 8.5 seconds. Make ONE wide landscape 16:9 cinematic film still with the same semi-realistic high-end Chinese 3D animated film rendering as input. Reference 1 fixes the actor, sleeve color, warm late daylight, white plaster locality and the small brick-red square paper-wrapped package with fine cream string visible inside his small pale linen bag. Change framing completely to a 75 mm downward-angled waist-and-hands insert, cropped from mid chest to hips, with no face needed. At this later beat he has stopped searching and looks down out of frame. The very same gray-brown woven left sleeve with doubled pale cuff and one natural hand gently lifts the very same palm-sized low brick-red packet just enough out of the existing pale flax bag, keeping the bottom in the bag, index and thumb supported at separated edges, no reaching into another person's hand. The packet is a modern neatly made grocery item wrapped in simple red stock with the thin cream crossing string seen in the reference, no letters, glue seams or label. His right hand only holds the existing shoulder strap near his neckline if visible at the top edge; no spare hands. The packet and the bag are key focus, old white wall and flat flagstones diagonally out of focus, a distant Ming pedestrian sleeve softly moving beyond. Preserve modest warm daylight direction and understated color. No convenience shop, electronics, sign, mirror, flashback effect, graphic or subtitles, no extra object in his hand. Tight scene insert, not a crop of Reference 1.",
+        "references": [
+          "exec-7ec21a42-c42a-4f98-b328-849c21214154.png"
+        ]
+      },
+      "order": 3,
+      "input_order": 3
+    },
+    {
+      "role": "回柜台尾帧",
+      "time_seconds": 14.8,
+      "image_path": "frames/last-frame.png",
+      "prompt": "last-frame.md",
+      "status": "GENERATED",
+      "width": 1664,
+      "height": 936,
+      "sha256": "3268b25a1a0fee218c02194fe0e8c27c775ba9f8034c5b42f692d54cbf86c3d2",
+      "provider": "ImageGen",
+      "action": "林默从门外收回目光，一只手落在钢柜沿，另一只手低握原来的扫码枪，眼线转向画左货架接 07。",
+      "generation": {
+        "source_filename": "exec-1ad7dd44-5fe6-40f7-8143-a7532e5b4ab0.png",
+        "prompt": "One cinematic landscape 16:9 frame for C01S006 L04 at 14.8 seconds. Reference 1 anchors the exact face, clothes, retail setup, counter and rectangular wooden door frame with Ming day exterior. Reference 2 is continuity for the next beat, the handheld scanner and how Lin Mo is about to turn toward the shelf on camera left. Use the same twenty-eight-year-old male protagonist Lin Mo, identical tousled black hair and clean jaw, dark teal thin jacket, gray crew-neck undershirt. Use a distinct 50mm eye-level medium shot a small step farther inside, looking from near the checkout display diagonally across the real steel countertop. His upper body is full in the central-left frame, now upright behind the same countertop. He has just looked away from the street, eyes down and slightly toward screen left, shoulders just beginning their left turn, mouth closed and composed. Rest his one empty hand visibly on the counter's nearest edge as he settles, while the other relaxed hand keeps the same black barcode scanner low above the counter near his waist. Both wrists anatomically clear. He has not yet reached for the merchandise in Reference 2. Camera begins on same side of axis, keep the flat-lit cooler and shelves on left, a single cool rectangular LED up top, black point-of-sale monitor at center right, and deep warm sunlight glimpsed only through a narrow solid wooden frame on right. Distant Suzhou flagstones and white walls remain only outside; a few distant pedestrians softly dissolved, no prominent departing customer. Frame below the shop sign so there are no prominent written words. A slight suggestion of the old cash and documents from the previous beat may remain beneath the bottom crop; do not add any money or object in his hands beside scanner. High quality cinematic 3D anime CG with semi-real adult style and real optics. Uncluttered foreground, no subtitles, watermark, signage in view, duplicated arms, magic, or split screen.",
+        "references": [
+          "c01s010-first-frame.png",
+          "c01s010-mid-frame.png"
+        ]
+      },
+      "order": 4,
+      "input_order": 4
+    }
+  ],
+  "alternate_references": [],
+  "ready_image_paths": [
+    "frames/c01s010-first-frame.png",
+    "frames/look-back-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
+}
