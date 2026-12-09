@@ -9,6 +9,7 @@
 - `robot-dream-ban/`：《机器人禁止做梦》
 - `hunt-yesterday-self/`：《猎杀昨日的我》
 - `wanxiang-store/`：《万象便利店》（一集 10 分钟、一个朝代，非 60 秒四段格式）
+- [《好久不见》](long-time-no-see/README.md)（男主第一视角现实情感短剧，v2 四集完结）
 
 ## 新增 story
 
