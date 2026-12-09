@@ -8,6 +8,7 @@
 - `last-mile-robot/`：《请不要攻击送餐机器人》
 - `robot-dream-ban/`：《机器人禁止做梦》
 - `hunt-yesterday-self/`：《猎杀昨日的我》
+- [《好久不见》](long-time-no-see/README.md)（男主第一视角现实情感短剧，v2 四集完结）
 
 ## 新增 story
 
