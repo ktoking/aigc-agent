@@ -8,26 +8,92 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "0c0025b749d68919cb87406a12b3652f980438e63c2e1496392772927105ff12",
+      "provider": "ImageGen",
+      "action": "在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「50mm老板正侧面略推，他看一眼收进的钱，营业笑停了半拍，注意力重新回到小姐脸上」，这一镜读身体重心的移动，不重新起势。",
+      "origin": {
+        "segment": "C02S028",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_28_405-420s/frames/first-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n申时的现代店内，粉裙姑娘是活泼的表妹，湖蓝暗花襦裙的蓝衣小姐是端庄的表姐，佩赤金点翠钗；随从为两位年长嬷嬷与四名成年丫鬟。只在目标拍需要时露出随从，不要每张都排成列。林默脸型衣色延续。日化区花露水用第一章同类淡青绿色玻璃瓶体；小镜、膏盒和素袋分别到剧情要求时才出镜。\n镜头 C02S028 八十二两和下次再来／她问回头客，店主想试规则／她问回头客，店主想试规则／她问回头客，店主想试规则／自热米饭、黄桃与尼龙绳。段内 0 秒，首帧，50mm · 同侧中近景或明确的视线反应。\n这一张要拍：在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「50mm老板正侧面略推，他看一眼收进的钱，营业笑停了半拍，注意力重新回到小姐脸上」，这一镜读身体重心的移动，不重新起势。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：这是个测试记忆规则的好机会。\n\n“说不准。” 我笑着打哈哈，“我这铺子四处走，有缘自会再见。”\n\n她有些失望，但也没多问，带着人走了。\n\n等人走远了，我靠在柜台上翻账本。\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_13_180-195s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/c01s021-mid-frame.png"
+          ],
+          "source_filename": "exec-64bb132e-0755-4ba9-996d-2b4731ced21e.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "4160f8f0a9feed5e1bd99281bd03f4b094180c535ece8dd83db127bb755b5bbf",
+      "provider": "ImageGen",
+      "action": "接「反打双人，老板笑着应付，左手从柜台上收回；蓝衣小姐听到无准信，手在裙边折住一角」已经发生后的状态。表演延伸到眼线去向、握紧或释放、脚位稳定与道具归属，保留当前机位的继续动作。",
+      "origin": {
+        "segment": "C02S028",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_28_405-420s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n申时的现代店内，粉裙姑娘是活泼的表妹，湖蓝暗花襦裙的蓝衣小姐是端庄的表姐，佩赤金点翠钗；随从为两位年长嬷嬷与四名成年丫鬟。只在目标拍需要时露出随从，不要每张都排成列。林默脸型衣色延续。日化区花露水用第一章同类淡青绿色玻璃瓶体；小镜、膏盒和素袋分别到剧情要求时才出镜。\n镜头 C02S028 八十二两和下次再来／她问回头客，店主想试规则／她问回头客，店主想试规则／她问回头客，店主想试规则／自热米饭、黄桃与尼龙绳。段内 8.5 秒，动作转折帧，50mm · 同侧中近景或明确的视线反应。\n这一张要拍：接「反打双人，老板笑着应付，左手从柜台上收回；蓝衣小姐听到无准信，手在裙边折住一角」已经发生后的状态。表演延伸到眼线去向、握紧或释放、脚位稳定与道具归属，保留当前机位的继续动作。\n上一拍仅用于理解连续性：在已经建立的这组位置上持续动作。让肩、眼和手依次接力。延续的动作是「50mm老板正侧面略推，他看一眼收进的钱，营业笑停了半拍，注意力重新回到小姐脸上」，这一镜读身体重心的移动，不重新起势。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：这是个测试记忆规则的好机会。\n\n“说不准。” 我笑着打哈哈，“我这铺子四处走，有缘自会再见。”\n\n她有些失望，但也没多问，带着人走了。\n\n等人走远了，我靠在柜台上翻账本。\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_13_180-195s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/c01s021-mid-frame.png"
+          ],
+          "source_filename": "exec-78a7aae6-138b-448a-87fe-6f55d5952870.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "c60bbc3c1e9b163fa023d3a9c2d99b0d77ae5c1e748225e7f2800a008baeda82",
+      "provider": "ImageGen",
+      "action": "从柜台账本向侧移，老板靠台翻页，看完总数，树影在门外轻轻移动。",
+      "origin": {
+        "segment": "C02S028",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_28_405-420s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n只有林默在店内，客人已经离开。根据目标拍选择收银台、同一货架或逐渐入暮的窗外苏州街道。叙述中的推测只通过人物表情和目光表达。\n镜头 C02S028 八十二两和下次再来／她问回头客，店主想试规则／她问回头客，店主想试规则／她问回头客，店主想试规则／自热米饭、黄桃与尼龙绳。段内 14.8 秒，尾帧，35mm · 环境中景。\n这一张要拍：从柜台账本向侧移，老板靠台翻页，看完总数，树影在门外轻轻移动。\n上一拍仅用于理解连续性：接「反打双人，老板笑着应付，左手从柜台上收回；蓝衣小姐听到无准信，手在裙边折住一角」已经发生后的状态。表演延伸到眼线去向、握紧或释放、脚位稳定与道具归属，保留当前机位的继续动作。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：这是个测试记忆规则的好机会。\n\n“说不准。” 我笑着打哈哈，“我这铺子四处走，有缘自会再见。”\n\n她有些失望，但也没多问，带着人走了。\n\n等人走远了，我靠在柜台上翻账本。\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/first-frame.png"
+          ],
+          "source_filename": "exec-fc0d0ea4-02f2-42df-b843-5b8fc44dd4a9.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }
