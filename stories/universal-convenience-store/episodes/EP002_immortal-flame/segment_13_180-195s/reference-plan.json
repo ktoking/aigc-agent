@@ -8,26 +8,95 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "831d9e4f12e90dbb8e681b44236d33e14c32c4d7e59c8e9e946e67a595b4a60d",
+      "provider": "ImageGen",
+      "action": "28mm柜台向外，申时门影偏长。粉裙姑娘先掀帘，湖蓝小姐跟一步；两嬷嬷四丫鬟顺门宽分开停靠。",
+      "origin": {
+        "segment": "C02S013",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_13_180-195s/frames/first-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n申时的现代店内，粉裙姑娘是活泼的表妹，湖蓝暗花襦裙的蓝衣小姐是端庄的表姐，佩赤金点翠钗；随从为两位年长嬷嬷与四名成年丫鬟。只在目标拍需要时露出随从，不要每张都排成列。林默脸型衣色延续。日化区花露水用第一章同类淡青绿色玻璃瓶体；小镜、膏盒和素袋分别到剧情要求时才出镜。\n总共八位成年女客，粉裙先行、蓝裙在后，只有全景才看齐两位年长嬷嬷和四名丫鬟，清楚区分两位主要女性。\n镜头 C02S013 两件货都留着／表姐，就是这儿／表姐，就是这儿。段内 0 秒，首帧，28mm · 带前景和背景层次的环境宽景。\n这一张要拍：28mm柜台向外，申时门影偏长。粉裙姑娘先掀帘，湖蓝小姐跟一步；两嬷嬷四丫鬟顺门宽分开停靠。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：下午申时，店门又被掀开了。\n\n上午那个粉裙富家小姐又来了，身后还跟着个穿湖蓝色暗花襦裙的姑娘，头上簪着赤金点翠的钗子，步态端庄，一看身份就不一般。\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/c01s021-mid-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_42_615-630s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-287da422-fef1-4722-bb60-3bdd89e9774d.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "edc01e1112f37e0f9452db6b230194f7ffda78ef3ca9a2ebee7ec92e07d5ead0",
+      "provider": "ImageGen",
+      "action": "横向跟粉裙姑娘快步跳进日化道，手指落向台面上方的花露水，脸回过来找表姐。",
+      "origin": {
+        "segment": "C02S013",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_13_180-195s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n申时的现代店内，粉裙姑娘是活泼的表妹，湖蓝暗花襦裙的蓝衣小姐是端庄的表姐，佩赤金点翠钗；随从为两位年长嬷嬷与四名成年丫鬟。只在目标拍需要时露出随从，不要每张都排成列。林默脸型衣色延续。日化区花露水用第一章同类淡青绿色玻璃瓶体；小镜、膏盒和素袋分别到剧情要求时才出镜。\n总共八位成年女客，粉裙先行、蓝裙在后，只有全景才看齐两位年长嬷嬷和四名丫鬟，清楚区分两位主要女性。\n镜头 C02S013 两件货都留着／表姐，就是这儿／表姐，就是这儿。段内 8.5 秒，动作转折帧，35mm · 同侧中近景或明确的视线反应。\n这一张要拍：横向跟粉裙姑娘快步跳进日化道，手指落向台面上方的花露水，脸回过来找表姐。\n上一拍仅用于理解连续性：延续「28mm柜台向外，申时门影偏长。粉裙姑娘先掀帘，湖蓝小姐跟一步；两嬷嬷四丫鬟顺门宽分开停靠」所在的位置和受力关系。此处换到同侧近景，仅看接触、目光接住对方或道具状态变化，保持手上的东西原位。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：下午申时，店门又被掀开了。\n\n上午那个粉裙富家小姐又来了，身后还跟着个穿湖蓝色暗花襦裙的姑娘，头上簪着赤金点翠的钗子，步态端庄，一看身份就不一般。\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_13_180-195s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/c01s021-mid-frame.png",
+            "episodes/EP001_lin-ji-za-huo/segment_42_615-630s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-6ed18aea-0084-46bf-a55e-dade71ff80d1.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "a1bdf86d7112c6624339648d50237cb682bf8402177c66b1c3eec0c0ed0ea2c3",
+      "provider": "ImageGen",
+      "action": "落在双人中景，粉裙姑娘停在瓶列侧边，湖蓝小姐跨到LED光区下，脚步放慢，目光向上走。",
+      "origin": {
+        "segment": "C02S013",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_13_180-195s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n申时的现代店内，粉裙姑娘是活泼的表妹，湖蓝暗花襦裙的蓝衣小姐是端庄的表姐，佩赤金点翠钗；随从为两位年长嬷嬷与四名成年丫鬟。只在目标拍需要时露出随从，不要每张都排成列。林默脸型衣色延续。日化区花露水用第一章同类淡青绿色玻璃瓶体；小镜、膏盒和素袋分别到剧情要求时才出镜。\n总共八位成年女客，粉裙先行、蓝裙在后，只有全景才看齐两位年长嬷嬷和四名丫鬟，清楚区分两位主要女性。\n镜头 C02S013 两件货都留着／表姐，就是这儿／表姐，就是这儿。段内 14.8 秒，尾帧，75mm · 物件近景与人物反应。\n这一张要拍：落在双人中景，粉裙姑娘停在瓶列侧边，湖蓝小姐跨到LED光区下，脚步放慢，目光向上走。\n上一拍仅用于理解连续性：横向跟粉裙姑娘快步跳进日化道，手指落向台面上方的花露水，脸回过来找表姐。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：下午申时，店门又被掀开了。\n\n上午那个粉裙富家小姐又来了，身后还跟着个穿湖蓝色暗花襦裙的姑娘，头上簪着赤金点翠的钗子，步态端庄，一看身份就不一般。\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_13_180-195s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/c01s021-mid-frame.png"
+          ],
+          "source_filename": "exec-62eb4fd0-688c-482c-be19-418959f555b1.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }

@@ -8,26 +8,93 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "e67629caf7a38a5ab91f4c713f5d4144e67dc8c3c5bed8415221b9322628c9b9",
+      "provider": "ImageGen",
+      "action": "落在双人中景，粉裙姑娘停在瓶列侧边，湖蓝小姐跨到LED光区下，脚步放慢，目光向上走。",
+      "origin": {
+        "segment": "C02S014",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_14_195-210s/frames/first-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n申时的现代店内，粉裙姑娘是活泼的表妹，湖蓝暗花襦裙的蓝衣小姐是端庄的表姐，佩赤金点翠钗；随从为两位年长嬷嬷与四名成年丫鬟。只在目标拍需要时露出随从，不要每张都排成列。林默脸型衣色延续。日化区花露水用第一章同类淡青绿色玻璃瓶体；小镜、膏盒和素袋分别到剧情要求时才出镜。\n镜头 C02S014 两件货都留着／表姐，就是这儿／表姐，就是这儿／表姐，就是这儿／表姐，就是这儿／手伸进无烟的灯光。段内 0 秒，首帧，75mm · 物件近景与人物反应。\n这一张要拍：落在双人中景，粉裙姑娘停在瓶列侧边，湖蓝小姐跨到LED光区下，脚步放慢，目光向上走。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：旁边两个嬷嬷、四个丫鬟，阵仗摆得足足的。\n\n“表姐，就是这儿！” 粉裙姑娘蹦蹦跳跳地先进来，指着日化区的花露水，“你看！就是这个清露，比你那瓶西域进贡的蔷薇露还好闻！”\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_13_180-195s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/c01s021-mid-frame.png"
+          ],
+          "source_filename": "exec-3832a3fe-e39a-45d3-8214-0869b0b3acaf.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "a92120a29bfd45d343c13e913733fd29248d53b3b5e069a699dc39c27d205a6f",
+      "provider": "ImageGen",
+      "action": "整理动作末端到可接状态。蓝衣小姐进入灯下；两嬷嬷和四丫鬟保持人数。",
+      "origin": {
+        "segment": "C02S014",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_14_195-210s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n申时的现代店内，粉裙姑娘是活泼的表妹，湖蓝暗花襦裙的蓝衣小姐是端庄的表姐，佩赤金点翠钗；随从为两位年长嬷嬷与四名成年丫鬟。只在目标拍需要时露出随从，不要每张都排成列。林默脸型衣色延续。日化区花露水用第一章同类淡青绿色玻璃瓶体；小镜、膏盒和素袋分别到剧情要求时才出镜。\n镜头 C02S014 两件货都留着／表姐，就是这儿／表姐，就是这儿／表姐，就是这儿／表姐，就是这儿／手伸进无烟的灯光。段内 8.5 秒，动作转折帧，50mm · 半身或侧中近景。\n这一张要拍：整理动作末端到可接状态。蓝衣小姐进入灯下；两嬷嬷和四丫鬟保持人数。\n上一拍仅用于理解连续性：落在双人中景，粉裙姑娘停在瓶列侧边，湖蓝小姐跨到LED光区下，脚步放慢，目光向上走。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：旁边两个嬷嬷、四个丫鬟，阵仗摆得足足的。\n\n“表姐，就是这儿！” 粉裙姑娘蹦蹦跳跳地先进来，指着日化区的花露水，“你看！就是这个清露，比你那瓶西域进贡的蔷薇露还好闻！”\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_13_180-195s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/c01s021-mid-frame.png"
+          ],
+          "source_filename": "exec-709de0b2-a9e9-4b65-84fc-2df9169a0e79.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "1c4fcf8987f691878ec6ac72349d6c1470846379314d48defa2540755301b136",
+      "provider": "ImageGen",
+      "action": "延续「整理动作末端到可接状态。蓝衣小姐进入灯下；两嬷嬷和四丫鬟保持人数」所在的位置和受力关系。此处换到同侧近景，仅看接触、目光接住对方或道具状态变化，保持手上的东西原位。",
+      "origin": {
+        "segment": "C02S014",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_14_195-210s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越动画正片资产，电影感3D动漫CG，单一16:9横屏电影帧。成年东亚角色温和动漫化，哑光肤色、真实光学材质、干净大形、无字幕、水印、拼贴、UI或过量微纹理。参考只用来锁角色和布景，按本拍重新取景，不把参考中无关的人物、杯子或道具带进新画面。现代便利店布置固定：从店里看向外，左前为收银台，右侧门内墙是木长凳，右前日化，左中食品与冰柜，右后五金，后墙中央后仓，灰钢货架、中性LED、干燥整洁；窗门外是嘉靖三十四年苏州阊门，白墙乌瓦青石路。林默28岁短黑发、墨青外套和米灰内搭。\n申时的现代店内，粉裙姑娘是活泼的表妹，湖蓝暗花襦裙的蓝衣小姐是端庄的表姐，佩赤金点翠钗；随从为两位年长嬷嬷与四名成年丫鬟。只在目标拍需要时露出随从，不要每张都排成列。林默脸型衣色延续。日化区花露水用第一章同类淡青绿色玻璃瓶体；小镜、膏盒和素袋分别到剧情要求时才出镜。\n镜头 C02S014 两件货都留着／表姐，就是这儿／表姐，就是这儿／表姐，就是这儿／表姐，就是这儿／手伸进无烟的灯光。段内 14.8 秒，尾帧，75mm · 物件近景与人物反应。\n这一张要拍：延续「整理动作末端到可接状态。蓝衣小姐进入灯下；两嬷嬷和四丫鬟保持人数」所在的位置和受力关系。此处换到同侧近景，仅看接触、目光接住对方或道具状态变化，保持手上的东西原位。\n上一拍仅用于理解连续性：整理动作末端到可接状态。蓝衣小姐进入灯下；两嬷嬷和四丫鬟保持人数。\n原稿上下文仅用于校准人物与道具，画面只对应目标动作：旁边两个嬷嬷、四个丫鬟，阵仗摆得足足的。\n\n“表姐，就是这儿！” 粉裙姑娘蹦蹦跳跳地先进来，指着日化区的花露水，“你看！就是这个清露，比你那瓶西域进贡的蔷薇露还好闻！”\n把动作冻结成一刻，焦点明确。前景遮挡和背景景深服务镜头。画足关键轮廓，不要呈现文字解说。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_13_180-195s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_14_195-210s/frames/c01s021-mid-frame.png"
+          ],
+          "source_filename": "exec-3c52838e-b4a8-4742-b7a9-5743b9eb5833.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }

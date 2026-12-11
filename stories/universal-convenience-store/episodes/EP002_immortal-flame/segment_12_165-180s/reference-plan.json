@@ -8,26 +8,91 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "692b1b5945c1dddfebbd9f2f4310ffadaade99810c158f8a46d3fd9618384ab5",
+      "provider": "ImageGen",
+      "action": "切胸前近景，密封包与黑筒并排入画，拇指在包上压平一个折角。",
+      "origin": {
+        "segment": "C02S012",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_12_165-180s/frames/first-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n这组段落仅林默是主体。货架新出现黑色柱状手电，磨砂铝外观，关闭时无光；另一件是完整封口的小号米灰急救包，有布提耳。两件尺寸均约一掌，背包是深色帆布。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。\n本拍：C02S012，段内 0 秒，首帧。等效 50mm · 关系中近景。交代动作起点，截取开拍时刻，景深和空间都能读懂。\n画面动作：切胸前近景，密封包与黑筒并排入画，拇指在包上压平一个折角。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：急救包里的碘伏、纱布、云南白药，在这缺医少药的古代，那就是救命的东西。 我赶紧把两样东西塞进后仓的背包里 —— 这是我的 “保命存货”，打死都不卖。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-73f9467b-9927-4cde-ab30-b0226d2cc883.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "5153898294371a732266bd6df808c4d0fcfdd5050840f18d002ce84ebd1cba9a",
+      "provider": "ImageGen",
+      "action": "同一动作继续。前一拍的动作已经起势。用手与物件之间的距离变化、嘴型或听者眼神标出推进。",
+      "origin": {
+        "segment": "C02S012",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_12_165-180s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n这组段落仅林默是主体。货架新出现黑色柱状手电，磨砂铝外观，关闭时无光；另一件是完整封口的小号米灰急救包，有布提耳。两件尺寸均约一掌，背包是深色帆布。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。\n本拍：C02S012，段内 8.5 秒，动作转折帧。等效 50mm · 环境中景。成像在动作或反应的转折点，突出接触、受力、物件变化或一位明确的人物反应。\n画面动作：同一动作继续。前一拍的动作已经起势。用手与物件之间的距离变化、嘴型或听者眼神标出推进。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：急救包里的碘伏、纱布、云南白药，在这缺医少药的古代，那就是救命的东西。 我赶紧把两样东西塞进后仓的背包里 —— 这是我的 “保命存货”，打死都不卖。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-6d087d01-48e9-4d04-8b76-e853f91a8c7c.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "663e6c8d40c7e43959b3f13abd37efa4f790488c0cf9d79e7911ec3e260a657f",
+      "provider": "ImageGen",
+      "action": "28mm柜台向外，申时门影偏长。粉裙姑娘先掀帘，湖蓝小姐跟一步；两嬷嬷四丫鬟顺门宽分开停靠。",
+      "origin": {
+        "segment": "C02S012",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_12_165-180s/frames/last-frame.png",
+        "generation": {
+          "prompt": "Generate one new landscape 16:9 cinematic 3D anime CG film still for 万能便利店. Same semi-realistic adult Chinese faces, natural optical perspective and clean composed materials, same clothes/period as the listed style references. Single scene, no layout or overlaid text. The supplied images are look references only. Wide 28mm from behind the checkout counter toward the threshold in golden late-afternoon sun. The main action ONLY is the pink-gowned cousin raising one edge of a pale curtain and stepping inside; the dignified blue-gowned cousin directly behind her, two older maids and four young attendants divided between the doorway edges. Keep the counter a thin foreground edge; Lin Mo, backpack and first aid kit are outside the frame. Ming 1555 white walls outside, modern steel aisle to one side.",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_14_195-210s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png"
+          ],
+          "source_filename": "exec-79370b71-d4e2-4992-ad9b-0db1e14b522f.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }
