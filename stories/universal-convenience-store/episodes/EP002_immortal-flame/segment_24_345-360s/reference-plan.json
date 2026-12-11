@@ -8,26 +8,94 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "b5cda4beaccf0280fbdcdac7a06f121b9bd6b7d0a50f849f1ed7d79f3e634884",
+      "provider": "ImageGen",
+      "action": "切店主和小姐的近侧双人，他从低格拿一包，屈膝再靠过去把声量压低，包始终封好。",
+      "origin": {
+        "segment": "C02S024",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_24_345-360s/frames/first-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于本章同场光线与蓝衣表姐、粉裙表妹的定妆；图2用于蓝衣表姐的脸、衣冠与饰品；图3用于粉裙表妹的脸、发饰和服装；图4用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n粉裙表妹着粉缎襦裙和红丝穗，蓝衣表姐着湖蓝暗花襦裙和赤金点翠钗。全景按剧本可见两嬷嬷、四丫鬟，近景留画外。淡青绿透明花露水瓶、细框圆镜、桃色矮膏盒与不透明日用品只在目标动作需要时出现。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 蓝衣小姐。湖蓝暗花襦裙、赤金点翠钗，先站稳再开口，多用整条肩线转向。 嬷嬷。两位年长妇人，灰褐、暗棕明制便服，近处的灰褐衣嬷嬷质问价格。 苏州丫鬟。首日到店两位，蓝衣小姐来时随行四名丫鬟；首访质疑由前位丫鬟开口。灰绿与素青等低饱和衣色。\n本拍：C02S024，段内 0 秒，首帧。等效 75mm · 物件近景与人物反应。交代动作起点，截取开拍时刻，景深和空间都能读懂。\n画面动作：切店主和小姐的近侧双人，他从低格拿一包，屈膝再靠过去把声量压低，包始终封好。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：我货架最下层摆着几包日用款，用不透明袋子装着。她好奇问是什么，我凑过去压低声音： 女子月事专用的绵巾，比布巾软和，吸水不渗，干净还方便，用完就扔，不用洗。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_14_195-210s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-aee7ec73-0830-4109-9655-32d6b819f37f.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "53bba833f58b18b1f2a537ac825e13ed43ff68601fe835dfb70c266e64ceab5f",
+      "provider": "ImageGen",
+      "action": "同一动作继续。前一拍的动作已经起势。用手与物件之间的距离变化、嘴型或听者眼神标出推进。",
+      "origin": {
+        "segment": "C02S024",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_24_345-360s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Generate one new landscape 16:9 cinematic 3D anime CG film still for 万能便利店. Same semi-realistic adult Chinese faces, natural optical perspective and clean composed materials, same clothes/period as the listed style references. Single scene, no layout or overlaid text. The supplied images are look references only. Intimate side medium close shot from a little below eye level of two adults in the shop. In DARK LAKE BLUE silk Ming robe, with the reference gold hairpin and same face, the female customer leans her ear a little toward Lin Mo in dark teal jacket. He crouches beside the low shelf and quietly explains one sealed plain off-white wrapped package held at chest level. Her blush is subtle. Pink cousin and audience are outside the shot. Close natural eyelines, no typography or other products in focus.",
+          "references": [
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-8d1950db-6102-4092-a78f-6dc8232fef46.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "866dcd72162d483497d94a8d7d04be9eb77199bb609f9bbebb2705eaadced6df",
+      "provider": "ImageGen",
+      "action": "整理动作末端到可接状态。一包放两人之间，蓝衣小姐耳根开始红。",
+      "origin": {
+        "segment": "C02S024",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_24_345-360s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于本章同场光线与蓝衣表姐、粉裙表妹的定妆；图2用于蓝衣表姐的脸、衣冠与饰品；图3用于粉裙表妹的脸、发饰和服装；图4用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n粉裙表妹着粉缎襦裙和红丝穗，蓝衣表姐着湖蓝暗花襦裙和赤金点翠钗。全景按剧本可见两嬷嬷、四丫鬟，近景留画外。淡青绿透明花露水瓶、细框圆镜、桃色矮膏盒与不透明日用品只在目标动作需要时出现。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 蓝衣小姐。湖蓝暗花襦裙、赤金点翠钗，先站稳再开口，多用整条肩线转向。 苏州丫鬟。首日到店两位，蓝衣小姐来时随行四名丫鬟；首访质疑由前位丫鬟开口。灰绿与素青等低饱和衣色。\n本拍：C02S024，段内 14.8 秒，尾帧。等效 75mm · 物件近景与人物反应。截到末尾动作已经收稳的一瞬，可从同一侧轴改用角色视线或物件特写，手的位置要能接上下一段。\n画面动作：整理动作末端到可接状态。一包放两人之间，蓝衣小姐耳根开始红。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：我货架最下层摆着几包日用款，用不透明袋子装着。她好奇问是什么，我凑过去压低声音： 女子月事专用的绵巾，比布巾软和，吸水不渗，干净还方便，用完就扔，不用洗。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_14_195-210s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-7b3e4884-3b3a-4a27-8e83-3d2b4744b5ac.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }

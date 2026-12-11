@@ -8,26 +8,96 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "0f422c05c3a003f1e5716601bcea73ea63ee3bc9db54a1760a77c2aa7eb02f9c",
+      "provider": "ImageGen",
+      "action": "桌高横移逐包带过最终的三只素袋；抬至老板眉梢，他接过丫鬟伸来的包装纸，其他人照常收东西。",
+      "origin": {
+        "segment": "C02S026",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_26_375-390s/frames/first-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于本章同场光线与蓝衣表姐、粉裙表妹的定妆；图2用于蓝衣表姐的脸、衣冠与饰品；图3用于粉裙表妹的脸、发饰和服装；图4用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n粉裙表妹着粉缎襦裙和红丝穗，蓝衣表姐着湖蓝暗花襦裙和赤金点翠钗。全景按剧本可见两嬷嬷、四丫鬟，近景留画外。淡青绿透明花露水瓶、细框圆镜、桃色矮膏盒与不透明日用品只在目标动作需要时出现。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 蓝衣小姐。湖蓝暗花襦裙、赤金点翠钗，先站稳再开口，多用整条肩线转向。 苏州丫鬟。首日到店两位，蓝衣小姐来时随行四名丫鬟；首访质疑由前位丫鬟开口。灰绿与素青等低饱和衣色。\n本拍：C02S026，段内 0 秒，首帧。等效 50mm · 半身或侧中近景。交代动作起点，截取开拍时刻，景深和空间都能读懂。\n画面动作：桌高横移逐包带过最终的三只素袋；抬至老板眉梢，他接过丫鬟伸来的包装纸，其他人照常收东西。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：我挑了挑眉。看来古代贵女在这事儿上，是真舍得花钱。 最后算总账的时候，连香带镜子再加上杂七杂八的，一共八十二两银子。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_14_195-210s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-ef87edbb-edc3-4841-b4f8-3cf209cf7c93.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "fe8a13d4f43ba98f679dadb323a876c8fc5a73785e95f042bc41342a2cefbf64",
+      "provider": "ImageGen",
+      "action": "沿台面推到丫鬟递银票的手，指尖略抖，林默指腹压住票角，小姐示意货物收牢。",
+      "origin": {
+        "segment": "C02S026",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_26_375-390s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于本章同场光线与蓝衣表姐、粉裙表妹的定妆；图2用于蓝衣表姐的脸、衣冠与饰品；图3用于粉裙表妹的脸、发饰和服装；图4用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n粉裙表妹着粉缎襦裙和红丝穗，蓝衣表姐着湖蓝暗花襦裙和赤金点翠钗。全景按剧本可见两嬷嬷、四丫鬟，近景留画外。淡青绿透明花露水瓶、细框圆镜、桃色矮膏盒与不透明日用品只在目标动作需要时出现。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 蓝衣小姐。湖蓝暗花襦裙、赤金点翠钗，先站稳再开口，多用整条肩线转向。 苏州丫鬟。首日到店两位，蓝衣小姐来时随行四名丫鬟；首访质疑由前位丫鬟开口。灰绿与素青等低饱和衣色。\n本拍：C02S026，段内 8.5 秒，动作转折帧。等效 75mm · 物件近景与人物反应。成像在动作或反应的转折点，突出接触、受力、物件变化或一位明确的人物反应。\n画面动作：沿台面推到丫鬟递银票的手，指尖略抖，林默指腹压住票角，小姐示意货物收牢。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：我挑了挑眉。看来古代贵女在这事儿上，是真舍得花钱。 最后算总账的时候，连香带镜子再加上杂七杂八的，一共八十二两银子。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_14_195-210s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-df4ddb31-23a6-45ab-850c-f580ba427614.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "fae848f46d591ce7543ccd11460b9524ed331f042eb05edc56860c10aa1ed1e5",
+      "provider": "ImageGen",
+      "action": "同一动作继续。接完成后的重心，手或视线继续落定。留出下一段进画方向和商品所在位置。",
+      "origin": {
+        "segment": "C02S026",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_26_375-390s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于本章同场光线与蓝衣表姐、粉裙表妹的定妆；图2用于蓝衣表姐的脸、衣冠与饰品；图3用于粉裙表妹的脸、发饰和服装；图4用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n粉裙表妹着粉缎襦裙和红丝穗，蓝衣表姐着湖蓝暗花襦裙和赤金点翠钗。全景按剧本可见两嬷嬷、四丫鬟，近景留画外。淡青绿透明花露水瓶、细框圆镜、桃色矮膏盒与不透明日用品只在目标动作需要时出现。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 蓝衣小姐。湖蓝暗花襦裙、赤金点翠钗，先站稳再开口，多用整条肩线转向。 苏州丫鬟。首日到店两位，蓝衣小姐来时随行四名丫鬟；首访质疑由前位丫鬟开口。灰绿与素青等低饱和衣色。\n本拍：C02S026，段内 14.8 秒，尾帧。等效 75mm · 物件近景与人物反应。截到末尾动作已经收稳的一瞬，可从同一侧轴改用角色视线或物件特写，手的位置要能接上下一段。\n画面动作：同一动作继续。接完成后的重心，手或视线继续落定。留出下一段进画方向和商品所在位置。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：我挑了挑眉。看来古代贵女在这事儿上，是真舍得花钱。 最后算总账的时候，连香带镜子再加上杂七杂八的，一共八十二两银子。",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_14_195-210s/frames/first-frame.png",
+            "assets/characters/suzhou-blue-lady/turnaround.png",
+            "assets/characters/suzhou-pink-lady/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-ea28cd29-ac1e-4419-a7e1-9164e9d91e22.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }
