@@ -8,26 +8,89 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "b4ed7b62a6e59c91b84fb444d48fc7bfa6cd33976f7bde1f01955f26e857bd16",
+      "provider": "ImageGen",
+      "action": "35mm固定门外纵深，他一挥手，四个跟班纷纷找回脚步，随他沿巷子跑远。",
+      "origin": {
+        "segment": "C02S043",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_43_630-645s/frames/first-frame.png",
+        "generation": {
+          "prompt": "One cinematic 3D anime CG 16:9 widescreen keyframe from deep inside the wooden threshold looking almost straight out. Width and same dark blue-hour Suzhou lane and period costumes from reference (its Lin Mo figure is not in the new frame). Exactly five men (brown-clothed leader, four companions) already fleeing away down the dry flagstone lane; their backs turned, now all a safe way down the street. Shallow wood edge at side of frame, no store counter, shopkeeper, first aid pouch, weapons or other storyline actions at this moment.",
+          "references": [
+            "episodes/EP002_immortal-flame/segment_42_615-630s/frames/last-frame.png"
+          ],
+          "source_filename": "exec-cf8791ea-ddf6-46e8-9af0-28978e0d4770.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "752f514b87736196b94bbe3f9310c27833af3b7d492bbca0b8108beec52c6927",
+      "provider": "ImageGen",
+      "action": "侧中景，老板边把包放到柜台内侧边说完，差役撑住凳沿试着站起。",
+      "origin": {
+        "segment": "C02S043",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_43_630-645s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州街巷・天擦黑。青石与白墙在冷蓝灰天色中分层，LED照亮门内一尺，已在店内的人轮廓仍干净；店门口无可见实体力墙。\n光线随目标动作从淡暖店外到蓝灰暮色，白LED由同一室内照出。差役为成年男子黑发束起、脸清瘦、蓝灰明制号衣和靛灰布腰带；若在画中负伤，只以穿着上的箭羽轮廓、很小的深色干渍或纱布交代，别露伤口。刀疤脸右颊旧疤、深褐短衣，跟班正好四个，按分镜决定是否入画，用克制、无接触的架势表现幻想悬念；门槛上无可见力墙，店木门只按动作开合。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 受伤差役。蓝灰号衣，面色白，背上维持同一箭位和深暗衣渍。包扎后出现纱布，血迹留衣面。 刀疤脸头目。深褐短衣，右颊旧疤，另外四名跟班保持各自位置，合计五人。 街客与随行者。按当前门外时地选择民服、货担、过街人或随行小厮；保留衣色区分，走自己的路线。\n本拍：C02S043，段内 8.5 秒，动作转折帧。等效 75mm · 物件近景与人物反应。成像在动作或反应的转折点，突出接触、受力、物件变化或一位明确的人物反应。\n画面动作：侧中景，老板边把包放到柜台内侧边说完，差役撑住凳沿试着站起。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：我关上门，转身就看见那差役目瞪口呆地看着我，嘴张得能塞下个鸡蛋。 老、老板…… 您是仙人下凡吗？ 少废话。  我收拾着急救包， 还有两刻钟就戌时了，到点我就打烊。你赶紧走，晚了会被扔出去。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-21035209-058a-4703-aa78-b6d154e37a5c.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "2d647c145fa05d71bb5f9eb17c0d54be4634ecf15be4fec9ccf2d77fe488a2d2",
+      "provider": "ImageGen",
+      "action": "沿柜台低位跟差役撑起身体，他用右手从怀里摸出一锭银子，重重落在客侧台面。",
+      "origin": {
+        "segment": "C02S043",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_43_630-645s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州街巷・天擦黑。青石与白墙在冷蓝灰天色中分层，LED照亮门内一尺，已在店内的人轮廓仍干净；店门口无可见实体力墙。\n光线随目标动作从淡暖店外到蓝灰暮色，白LED由同一室内照出。差役为成年男子黑发束起、脸清瘦、蓝灰明制号衣和靛灰布腰带；若在画中负伤，只以穿着上的箭羽轮廓、很小的深色干渍或纱布交代，别露伤口。刀疤脸右颊旧疤、深褐短衣，跟班正好四个，按分镜决定是否入画，用克制、无接触的架势表现幻想悬念；门槛上无可见力墙，店木门只按动作开合。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 受伤差役。蓝灰号衣，面色白，背上维持同一箭位和深暗衣渍。包扎后出现纱布，血迹留衣面。 刀疤脸头目。深褐短衣，右颊旧疤，另外四名跟班保持各自位置，合计五人。 街客与随行者。按当前门外时地选择民服、货担、过街人或随行小厮；保留衣色区分，走自己的路线。\n本拍：C02S043，段内 14.8 秒，尾帧。等效 35mm · 环境中景。截到末尾动作已经收稳的一瞬，可从同一侧轴改用角色视线或物件特写，手的位置要能接上下一段。\n画面动作：沿柜台低位跟差役撑起身体，他用右手从怀里摸出一锭银子，重重落在客侧台面。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：我关上门，转身就看见那差役目瞪口呆地看着我，嘴张得能塞下个鸡蛋。 老、老板…… 您是仙人下凡吗？ 少废话。  我收拾着急救包， 还有两刻钟就戌时了，到点我就打烊。你赶紧走，晚了会被扔出去。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-361aeadc-ffbe-46e6-8174-e49b84d60a80.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }
