@@ -8,26 +8,91 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "d4b14c6c5af69181ef3388aaee2e29727441597003c3b50a3342b3da46baa166",
+      "provider": "ImageGen",
+      "action": "35mm低机位沿青石巷退拍，张铁匠提满布袋冲向店门，袋底随步子重重扫过腿侧。",
+      "origin": {
+        "segment": "C02S001",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_01_00-15s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Generate a genuinely new single landscape 16:9 cinematic 3D anime CG film still for the second chapter of a Chinese time-travel convenience store series. Reference image is for Zhang the blacksmith's character identity, clothing, and matte, restrained semi-realistic 3D finish only. Follow this opening shot: Ming China, 1555 Suzhou near Changmen Gate, low 35mm camera looking along a clean dry bluish flagstone lane, plaster white walls and dark tiled roofs receding along a canal, warm late-morning daylight. Zhang, sturdy square-jawed forty-year-old Chinese man with short dark facial hair and a topknot wrapped in plain dark headcloth, wearing a clean brown cross-collared period outer jacket for this visit, hurries toward the wood-framed entrance to a little store. One heavy, full plain cloth drawstring bag swings low at his thigh in his nearer hand. Store door shows a subtle glimpse of contemporary convenience-store illumination inside and a plain cloth curtain. Zhang is the subject; Lin Mo is out of frame. Natural gait, natural hand grip, cinematic perspective, rich shadows with soft realistic bounce, clean forms, composed beyond the far edges for 16:9, no montage, no writing, no watermarks.",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png"
+          ],
+          "source_filename": "exec-bd51f33f-98fd-4ec9-91e1-ebe7c785fc5b.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "597f830f11264cb8f8f4cd8b7915a591d19ff7f761a23507d88251406b40aca2",
+      "provider": "ImageGen",
+      "action": "切柜台侧面，张铁匠跨门直抵客侧，肩先沉下把布袋往台面倒，袋口垮下，银锭滚向林默。把动作冻结在袋口已经翻在柜面、银锭刚散开一瞬；铁匠仍握布袋，林默在柜台另一侧。",
+      "origin": {
+        "segment": "C02S001",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_01_00-15s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于张铁匠脸、粗眉、短髭、头布；本场换整洁褐色外褂；图2用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图3用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n张铁匠在客侧，林默在柜台内侧。装银的是朴素土褐布袋，银锭是明代银元宝。交易只有一只光滑拉丝不锈钢圆饭碗，无把手、无筷子。银子与钢碗按该镜进展出场。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 张铁匠。四十岁上下，方颌、粗眉、短髭和宽肩。首访半边膀子裸露，围裙带少量铁屑，腰间铁锤；第七日送礼时同脸换整洁外褂。\n本拍：C02S001，段内 8.5 秒，动作转折帧。等效 50mm · 关系中近景。成像在动作或反应的转折点，突出接触、受力、物件变化或一位明确的人物反应。\n画面动作：切柜台侧面，张铁匠跨门直抵客侧，肩先沉下把布袋往台面倒，袋口垮下，银锭滚向林默。把动作冻结在袋口已经翻在柜面、银锭刚散开一瞬；铁匠仍握布袋，林默在柜台另一侧。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：张铁匠走后不到半柱香的工夫，店外就传来了急促的脚步声。他拎着个鼓鼓囊囊的粗布袋子冲进来，脑门儿上全是汗，一进门就把袋子往柜台上一倒，白花花的银锭子滚了一片。",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-6fcb424e-e40e-423e-b02a-094c9bc457f7.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "559665a83c3419fc600d38094e6843a1c2c3470751fe0e247149c4b84ee117bf",
+      "provider": "ImageGen",
+      "action": "横移跟一锭银子在林默指尖前停稳，抬到铁匠汗亮的脸，他撑着桌沿缓回一口气。银锭已停稳，收住撒落的动作。焦点是扶住柜沿的铁匠脸和汗，柜台前景见林默指尖与停稳的一锭；表现重力与喘息。",
+      "origin": {
+        "segment": "C02S001",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_01_00-15s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于张铁匠脸、粗眉、短髭、头布；本场换整洁褐色外褂；图2用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图3用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n苏州府阊门・林记杂货。嘉靖三十四年，白墙乌瓦、青石栈道及临河人流；门外日光比室内中性LED暖一档，货架格的暗部保留层次。\n张铁匠在客侧，林默在柜台内侧。装银的是朴素土褐布袋，银锭是明代银元宝。交易只有一只光滑拉丝不锈钢圆饭碗，无把手、无筷子。银子与钢碗按该镜进展出场。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。 张铁匠。四十岁上下，方颌、粗眉、短髭和宽肩。首访半边膀子裸露，围裙带少量铁屑，腰间铁锤；第七日送礼时同脸换整洁外褂。\n本拍：C02S001，段内 14.8 秒，尾帧。等效 50mm · 同侧中近景或明确的视线反应。截到末尾动作已经收稳的一瞬，可从同一侧轴改用角色视线或物件特写，手的位置要能接上下一段。\n画面动作：横移跟一锭银子在林默指尖前停稳，抬到铁匠汗亮的脸，他撑着桌沿缓回一口气。银锭已停稳，收住撒落的动作。焦点是扶住柜沿的铁匠脸和汗，柜台前景见林默指尖与停稳的一锭；表现重力与喘息。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：张铁匠走后不到半柱香的工夫，店外就传来了急促的脚步声。他拎着个鼓鼓囊囊的粗布袋子冲进来，脑门儿上全是汗，一进门就把袋子往柜台上一倒，白花花的银锭子滚了一片。",
+          "references": [
+            "assets/characters/zhang-smith/turnaround.png",
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-3fdc929f-3d98-435f-ac78-fbbf8fef1dab.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }
