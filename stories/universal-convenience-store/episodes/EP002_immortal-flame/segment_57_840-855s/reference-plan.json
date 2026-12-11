@@ -8,26 +8,88 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "0aa43f02c09b5ff7e4e92ba8a1c7bf57fa5ed79eca1d98e61be9ac4db0aae40d",
+      "provider": "ImageGen",
+      "action": "切后仓门边，接同一双手把原盒放进同一背包，肩朝柜台退回，盒从此留包内。",
+      "origin": {
+        "segment": "C02S057",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_57_840-855s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Generate one new landscape 16:9 cinematic 3D anime CG film still for 万能便利店. Same semi-realistic adult Chinese faces, natural optical perspective and clean composed materials, same clothes/period as the listed style references. Single scene, no layout or overlaid text. The supplied images are look references only. Night in stockroom, local quiet practical light, close-up of Lin Mo's dark-teal jacket sleeves and hands lowering the same palm-sized SILVER brushed metal hinged tin with rounded corners into an open dark canvas backpack set on a wooden crate. It is clearly metal, NO cardboard box, no writing. Depth behind is the warm wood back-room entrance and subtle storefront LED spill. Hands have natural anatomy.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-50d67eac-ce14-4caa-9efc-4d73c0e4474e.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "df084e984ac50c85a6d09ae14835a88538f3979592838abf14f6d90c76cb7338",
+      "provider": "ImageGen",
+      "action": "切后仓门边，接同一双手把原盒放进同一背包，肩朝柜台退回，盒从此留包内。",
+      "origin": {
+        "segment": "C02S057",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_57_840-855s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "Generate one new landscape 16:9 cinematic 3D anime CG film still for 万能便利店. Same semi-realistic adult Chinese faces, natural optical perspective and clean composed materials, same clothes/period as the listed style references. Single scene, no layout or overlaid text. The supplied images are look references only. Close-up of the top of the open dark canvas backpack on a wooden crate in the dark convenience store backroom. Lin Mo's right hand seats one partially visible palm-sized SILVER metal hinged case with rounded corners into the bag, left hand lightly holds the fabric opening. Cool indoor light grazes the metal edge so it cannot be mistaken for cardboard or leather. Three-quarter case above the zipper line, no front checkout counter in shot.",
+          "references": [
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-a72bb774-744b-4f42-ad54-d42cf95b6173.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "d573922bb44679ab90fe0eebd63b0a51331cb6bcd29174a582210906e07b2c22",
+      "provider": "ImageGen",
+      "action": "整理动作末端到可接状态。信号弹进包、尼龙绳留货架、黄桃罐头留柜台。",
+      "origin": {
+        "segment": "C02S057",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_57_840-855s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n便利店・打烊和深夜。深巷外保留微弱冷光，LED随打烊暗一度；柜台抄写区有一个主要明部，冷柜侧面的冷白边仍稳定。\n同一夜里，柜台开放一罐黄桃，旁边是小本和普通笔，台下或画外是深色帆布背包。暗蓝室外和中性LED保持分隔。回忆与当下取其中一次明确切点，单一连续镜头。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。\n本拍：C02S057，段内 14.8 秒，尾帧。等效 50mm · 关系中近景。截到末尾动作已经收稳的一瞬，可从同一侧轴改用角色视线或物件特写，手的位置要能接上下一段。\n画面动作：整理动作末端到可接状态。信号弹进包、尼龙绳留货架、黄桃罐头留柜台。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：这玩意儿…… 是普通交易能刷出来的？还是说，因为今天遇到了倭寇，触发了什么 “危险场景加成”？ 我把信号弹翻来覆去看了半天，没研究出什么名堂，只好先塞进背包里。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-23ffd705-0212-4e30-82b2-f4e59ba0997b.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }

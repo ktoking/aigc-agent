@@ -8,26 +8,87 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "fe483ee8b239a8b6baac8fbd8c28ff2d85990ae6ad8848f255f133c03982d064",
+      "provider": "ImageGen",
+      "action": "由小本近景抬到老板低脸，保持原声。用同位置的柜台门框切出三国谯郡、盛唐洛阳和北宋汴梁三张短动态主观印象。从同一门框只看见北宋汴梁之夜的一幅回忆，桥栏和夜市纸灯，店内门框维持同一位置。",
+      "origin": {
+        "segment": "C02S054",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_54_795-810s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Generate one new landscape 16:9 cinematic 3D anime CG film still for 万能便利店. Same semi-realistic adult Chinese faces, natural optical perspective and clean composed materials, same clothes/period as the listed style references. Single scene, no layout or overlaid text. Choose only the Northern Song Bianliang memory: eye-level POV through the same wood doorway, warm golden rows of stalls, paper lanterns and far side of the stone bridge visible over a night market. Modern store doorjamb edges hold a thin neutral LED edge framing the ancient crowd; inside counter and Lin Mo are out of view. A single continuous landscape, not a collage, dry stone paving.",
+          "references": [],
+          "source_filename": "exec-0268419c-1344-4bca-857d-9b363c5bedfd.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "7aa13f8e2d797b0c36b22d7d10f8b91aecd24be1e53d449df7df8b363673278a",
+      "provider": "ImageGen",
+      "action": "锁住50mm老板侧脸，他望一下被月光切过的门框，没等到任何答复，手把笔轻轻放下。",
+      "origin": {
+        "segment": "C02S054",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_54_795-810s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n便利店・打烊和深夜。深巷外保留微弱冷光，LED随打烊暗一度；柜台抄写区有一个主要明部，冷柜侧面的冷白边仍稳定。\n同一夜里，柜台开放一罐黄桃，旁边是小本和普通笔，台下或画外是深色帆布背包。暗蓝室外和中性LED保持分隔。回忆与当下取其中一次明确切点，单一连续镜头。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。\n本拍：C02S054，段内 8.5 秒，动作转折帧。等效 50mm · 同侧中近景或明确的视线反应。成像在动作或反应的转折点，突出接触、受力、物件变化或一位明确的人物反应。\n画面动作：锁住50mm老板侧脸，他望一下被月光切过的门框，没等到任何答复，手把笔轻轻放下。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：三个月了，我连人带店穿越了四个地方，从三国谯郡到盛唐洛阳，再到北宋汴梁，现在又是明朝苏州。每次都是毫无征兆地来，七天后又毫无征兆地走。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-64c6fb4e-c193-4ffb-83fd-3ced147b642d.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "99db6cc3c13e7f3430a58c9f79d412576734baed200fb6027a9a1d5c216c871f",
+      "provider": "ImageGen",
+      "action": "同一动作继续。接完成后的重心，手或视线继续落定。留出下一段进画方向和商品所在位置。",
+      "origin": {
+        "segment": "C02S054",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_54_795-810s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n便利店・打烊和深夜。深巷外保留微弱冷光，LED随打烊暗一度；柜台抄写区有一个主要明部，冷柜侧面的冷白边仍稳定。\n同一夜里，柜台开放一罐黄桃，旁边是小本和普通笔，台下或画外是深色帆布背包。暗蓝室外和中性LED保持分隔。回忆与当下取其中一次明确切点，单一连续镜头。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。\n本拍：C02S054，段内 14.8 秒，尾帧。等效 50mm · 同侧中近景或明确的视线反应。截到末尾动作已经收稳的一瞬，可从同一侧轴改用角色视线或物件特写，手的位置要能接上下一段。\n画面动作：同一动作继续。接完成后的重心，手或视线继续落定。留出下一段进画方向和商品所在位置。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：三个月了，我连人带店穿越了四个地方，从三国谯郡到盛唐洛阳，再到北宋汴梁，现在又是明朝苏州。每次都是毫无征兆地来，七天后又毫无征兆地走。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-72b07113-b9d4-43f9-bb39-9c6c6a2b259e.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }

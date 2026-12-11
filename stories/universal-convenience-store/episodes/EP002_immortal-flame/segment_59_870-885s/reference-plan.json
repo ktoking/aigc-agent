@@ -8,26 +8,90 @@
       "time_seconds": 0.0,
       "image_path": "frames/first-frame.png",
       "prompt": "first-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 1
+      "status": "GENERATED",
+      "order": 1,
+      "width": 1664,
+      "height": 936,
+      "sha256": "749f96d9f4d5f64af6d2605e3efd2aa110238147c7ab5085f23606127e8e9d31",
+      "provider": "ImageGen",
+      "action": "玻璃倒影里老板眼皮向下一压，匹配切现代盘点架，保留门边到货架的行走方向。只拍匹配切过后的当代盘点架短印象，以架端和林默的模糊侧影作视觉记忆，不叠回苏州街景。",
+      "origin": {
+        "segment": "C02S059",
+        "role": "首帧",
+        "segment_time_seconds": 0.0,
+        "image_path": "episodes/EP002_immortal-flame/segment_59_870-885s/frames/first-frame.png",
+        "generation": {
+          "prompt": "Generate one new landscape 16:9 cinematic 3D anime CG film still for 万能便利店. Same semi-realistic adult Chinese faces, natural optical perspective and clean composed materials, same clothes/period as the listed style references. Single scene, no layout or overlaid text. The supplied images are look references only. A memory of twenty-first-century inventory. Oblique evening shot of orderly utilitarian steel inventory shelving, modern cardboard cartons and unbranded products, long strip LEDs reflected in frosted glass. Lin Mo dark teal jacket is a soft small side figure by the aisle entering from the same side. Frame mirrors the upright lines of an earlier storefront window. No antique buildings, blue-night Suzhou, peach can, notebook, or writing in this flashback.",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-127f271f-b649-455d-89ec-3c515f739cd6.png"
+        }
+      },
+      "input_order": 1
     },
     {
       "role": "动作转折帧",
       "time_seconds": 8.5,
       "image_path": "frames/mid-frame.png",
       "prompt": "mid-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 2
+      "status": "GENERATED",
+      "order": 2,
+      "width": 1664,
+      "height": 936,
+      "sha256": "c9dccb481c0a1024b7c895bc562923a169c9aeef8fa16480c51866ecdecf0a1d",
+      "provider": "ImageGen",
+      "action": "刀疤脸停在门外的短促反光一闪，马上切回苏州现实，他的指尖松开窗木。回到苏州现实的当下，林默放松搭在窗木上的指尖，回忆中的来人不再出现。",
+      "origin": {
+        "segment": "C02S059",
+        "role": "动作转折帧",
+        "segment_time_seconds": 8.5,
+        "image_path": "episodes/EP002_immortal-flame/segment_59_870-885s/frames/mid-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n便利店・打烊和深夜。深巷外保留微弱冷光，LED随打烊暗一度；柜台抄写区有一个主要明部，冷柜侧面的冷白边仍稳定。\n同一夜里，柜台开放一罐黄桃，旁边是小本和普通笔，台下或画外是深色帆布背包。暗蓝室外和中性LED保持分隔。回忆与当下取其中一次明确切点，单一连续镜头。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。\n本拍：C02S059，段内 8.5 秒，动作转折帧。等效 50mm · 同侧中近景或明确的视线反应。成像在动作或反应的转折点，突出接触、受力、物件变化或一位明确的人物反应。\n画面动作：刀疤脸停在门外的短促反光一闪，马上切回苏州现实，他的指尖松开窗木。回到苏州现实的当下，林默放松搭在窗木上的指尖，回忆中的来人不再出现。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：三个月前我还在为全勤奖熬夜盘点，抱怨顾客难缠、工资太低。现在倒好，天天跟不同朝代的人做生意，见了王公贵族，也见了贩夫走卒，连倭寇都撞上了。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-d77fc019-a0f9-490d-a96b-c4d8ce277c51.png"
+        }
+      },
+      "input_order": 2
     },
     {
       "role": "尾帧",
       "time_seconds": 14.8,
       "image_path": "frames/last-frame.png",
       "prompt": "last-frame.md",
-      "status": "PENDING_IMAGE",
-      "order": 3
+      "status": "GENERATED",
+      "order": 3,
+      "width": 1664,
+      "height": 936,
+      "sha256": "9cc15a1110bbee95443db3108ba0fd0dbe404540fa8980aa133672272b0a4db2",
+      "provider": "ImageGen",
+      "action": "刀疤脸停在门外的短促反光一闪，马上切回苏州现实，他的指尖松开窗木。比中帧拉开，林默已经把手放下来，从空窗转身，冷光留在脸侧。",
+      "origin": {
+        "segment": "C02S059",
+        "role": "尾帧",
+        "segment_time_seconds": 14.8,
+        "image_path": "episodes/EP002_immortal-flame/segment_59_870-885s/frames/last-frame.png",
+        "generation": {
+          "prompt": "用途：原创穿越漫剧《万能便利店》正片关键帧。输出一张横屏16:9全出血电影剧照。沿参考图的写实度与镜头感，成年东亚角色半写实电影感3D动漫CG、干净大形、自然表情和人体、柔和真实光学、哑光肤质、控反射和景深。店内维持现代格局，从店内朝外看，左前为收银台，右侧门内墙木长凳，右前日化，左中食品与玻璃门冰柜，右后五金，后墙中央后仓，灰钢货架与天花中性LED。古代门外为明嘉靖三十四年苏州阊门，白墙、黑瓦、青石，木门窗与布门帘。林默28岁，短黑发，墨青外套和米灰内搭，保持定妆辨识度。当前镜头没有的人和道具留画外，真实握姿、清楚五官、无字幕、水印、边框、拼贴和UI。\n视觉参考：图1用于EP001 店面空间、布光和电影质感，忽略该帧的动作与陈设临时小物；图2用于林默脸、发型、衣服。按目标动作重新取景；参考里的角色只在该拍动作需要时出镜。\n便利店・打烊和深夜。深巷外保留微弱冷光，LED随打烊暗一度；柜台抄写区有一个主要明部，冷柜侧面的冷白边仍稳定。\n同一夜里，柜台开放一罐黄桃，旁边是小本和普通笔，台下或画外是深色帆布背包。暗蓝室外和中性LED保持分隔。回忆与当下取其中一次明确切点，单一连续镜头。\n本段人物：林默。二十八岁上下，黑色短发，平眉、干净下颌，墨青色薄外套、米灰内搭，眼神有夜班留下的疲惫。不同朝代沿用同一面孔与衣色。\n本拍：C02S059，段内 14.8 秒，尾帧。等效 50mm · 同侧中近景或明确的视线反应。截到末尾动作已经收稳的一瞬，可从同一侧轴改用角色视线或物件特写，手的位置要能接上下一段。\n画面动作：刀疤脸停在门外的短促反光一闪，马上切回苏州现实，他的指尖松开窗木。比中帧拉开，林默已经把手放下来，从空窗转身，冷光留在脸侧。\n原声上下文只帮助辨别人物关系、剧情和道具，按上述画面动作单独取一瞬：三个月前我还在为全勤奖熬夜盘点，抱怨顾客难缠、工资太低。现在倒好，天天跟不同朝代的人做生意，见了王公贵族，也见了贩夫走卒，连倭寇都撞上了。",
+          "references": [
+            "episodes/EP001_lin-ji-za-huo/segment_43_630-645s/frames/last-frame.png",
+            "assets/characters/lin-mo/turnaround.png"
+          ],
+          "source_filename": "exec-3a503019-7950-484b-8982-0b13d172bdeb.png"
+        }
+      },
+      "input_order": 3
     }
   ],
   "alternate_references": [],
-  "ready_image_paths": []
+  "ready_image_paths": [
+    "frames/first-frame.png",
+    "frames/mid-frame.png",
+    "frames/last-frame.png"
+  ]
 }
